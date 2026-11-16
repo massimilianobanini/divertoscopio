@@ -95,7 +95,7 @@ Per giocare, puoi scrivere per esempio:
 
 oppure:
 
-> **Iniziamo. Sono un giocatore esperto. Voglio giocare con Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0).**
+> **Iniziamo. Sono un giocatore esperto. Voglio giocare con Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0).**
 
 Per un Master:
 
@@ -144,7 +144,7 @@ Se ChatGPT non riesce a leggere il repository, apri [`BOOTSTRAP.md`](BOOTSTRAP.m
 
 ## Stato
 
-Questa è la versione **Public Stress Test V0.3**, aperta all’uso autonomo pubblico e alla raccolta di evidenza reale senza invito o preregistrazione. La catena runtime attiva usa una **baseline V0.3.2** più i **delta V0.3.3, V0.3.4, V0.3.5 e V0.3.6**. La baseline deriva da failure osservati nel pilot e include anche due estensioni sperimentali bounded da validare durante il test: **Comic Patch V0.1** e **Image-on-demand / Text-first**. Irrigidisce inoltre integrità dei dadi, semantica dei natural 1/20 in 5E, provenienza dell'inventario e affidabilità di progressione/level-up, inclusi i passaggi di fase nelle avventure pubblicate. La V0.3.3 aggiunge **Ending Mode / Foreshadowing Governor** e **OOC / Table-Talk Pause Contract**. La V0.3.4 aggiunge hardening su **false choice/causal attribution**, **active opposition**, **fail-forward scope** e **system-dependent prep floor**. La V0.3.5 aggiunge **causal twist / reveal integrity** e **approach-first check ecology**, per evitare retcon usati come sorpresa e varietà artificiale dei check. La V0.3.6 aggiunge **emotional dynamics**: valued experience ≠ positive affect, emotional affordance, emotional stakes guadagnati, aftermath space, sacrifice/legacy e contrast/recovery senza manipolazione emotiva. Il progetto è sperimentale: non tutte le modalità, i sistemi e le funzioni sono già stati provati allo stesso livello. Il repository include un vertical pubblico per D&D 5e 2014 / SRD 5.1 e adapter candidati separati per D&D 2024 / SRD 5.2.1 e Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0), così sistema ed edizione possono restare espliciti e non contaminarsi fra loro. I limiti attualmente conosciuti sono in [`KNOWN-LIMITATIONS.md`](KNOWN-LIMITATIONS.md).
+Questa è la versione **Public Stress Test V0.3**, aperta all’uso autonomo pubblico e alla raccolta di evidenza reale senza invito o preregistrazione. La catena runtime attiva usa una **baseline V0.3.2** più i **delta V0.3.3, V0.3.4, V0.3.5 e V0.3.6**. La baseline deriva da failure osservati nel pilot e include anche due estensioni sperimentali bounded da validare durante il test: **Comic Patch V0.1** e **Image-on-demand / Text-first**. Irrigidisce inoltre integrità dei dadi, semantica dei natural 1/20 in 5E, provenienza dell'inventario e affidabilità di progressione/level-up, inclusi i passaggi di fase nelle avventure pubblicate. La V0.3.3 aggiunge **Ending Mode / Foreshadowing Governor** e **OOC / Table-Talk Pause Contract**. La V0.3.4 aggiunge hardening su **false choice/causal attribution**, **active opposition**, **fail-forward scope** e **system-dependent prep floor**. La V0.3.5 aggiunge **causal twist / reveal integrity** e **approach-first check ecology**, per evitare retcon usati come sorpresa e varietà artificiale dei check. La V0.3.6 aggiunge **emotional dynamics**: valued experience ≠ positive affect, emotional affordance, emotional stakes guadagnati, aftermath space, sacrifice/legacy e contrast/recovery senza manipolazione emotiva. Il progetto è sperimentale: non tutte le modalità, i sistemi e le funzioni sono già stati provati allo stesso livello. Il repository include un vertical pubblico per D&D 5e 2014 / SRD 5.1 e adapter candidati separati per D&D 2024 / SRD 5.2.1 e Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0), così sistema ed edizione possono restare espliciti e non contaminarsi fra loro. I limiti attualmente conosciuti sono in [`KNOWN-LIMITATIONS.md`](KNOWN-LIMITATIONS.md).
 
 **Aggiornamento funzionale pubblico — 08/10/2026.** Sono ora presenti, come contratti *implementati ma da validare in actual play*, la generazione anti-ripetizione di «Scegli tutto tu», le **milestone come default circoscritto** a una nuova avventura originale D&D 2014 completamente delegata, la **chiusura ricorsiva di avventure e capitoli successivi** (H5A), e rafforzamenti operativi P0/P1: **distinguere indizi che spiegano da piste che fanno proseguire**, **preparare solo le modifiche necessarie a un'avventura**, **preservare vittorie locali significative**, **trasporre scenari mantenendone le funzioni giocabili** e **assegnare ricompense guadagnate e pertinenti**. I controlli documentali non assicurano che un modello li esegua sempre. Per una fotografia aggiornata di **cosa è disponibile e cosa è effettivamente provato**, consulta [Limiti attuali — stato 08/10/2026](KNOWN-LIMITATIONS.md); non leggere gli stress test storici come verifiche della versione odierna.
 
@@ -198,7 +198,15 @@ Il repository pubblico **non contiene il testo di avventure commerciali** né ma
 
 Per il supporto 5E viene usato anche il **System Reference Document 5.1 (SRD 5.1)**, pubblicato da Wizards of the Coast con licenza **CC BY 4.0** e attribuito in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
 
-Il supporto **Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0)** è basato sul **Daggerheart System Reference Document 2.0** e rimanda alla **Darrington Press Community Gaming License 2.0 (DPCGL)**. Non ripubblica Campaign Frame o testo proprietario non qualificato come Public Game Content. **Verifica legale ancora aperta:** non è stata confermata l'applicabilità dei formati di distribuzione consentiti dalla DPCGL a un adapter testuale usato da un assistente AI e pubblicato su GitHub. La presenza dell'attribuzione non equivale a conformità certificata. Condizioni, fonti e stato della verifica: [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
+**Denominazione editoriale dell'adapter Daggerheart:** «Adapter sperimentale non ufficiale, affinato sulla base dei feedback dei giocatori». L'affinamento riguarda l'analisi delle criticità segnalate dalla community; non equivale a una validazione del risultato con giocatori reali.
+
+Il Divertoscopio include un adapter sperimentale non ufficiale per il sistema Daggerheart™, sviluppato prendendo come riferimento il **Daggerheart System Reference Document 2.0** e le procedure originali del Divertoscopio.
+
+I materiali provenienti dallo SRD 2.0 e i relativi adattamenti sono soggetti alle condizioni applicabili della **Darrington Press Community Gaming License 2.0 (DPCGL)**.
+
+Il repository non ripubblica i manuali completi, i Campaign Frame o altri contenuti proprietari esclusi dalla licenza.
+
+Per fonti, attribuzioni, marchi e condizioni di utilizzo consulta [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
 
 Se vuoi lavorare con precisione scena per scena su un'avventura commerciale, fornisci alla tua AI il materiale che possiedi legalmente oppure una fonte a cui possa accedere legittimamente. Senza quel materiale, il Divertoscopio deve limitarsi a conoscenze generali, fonti pubblicamente accessibili, esperienze della community e proposte dichiarate come tali.
 
@@ -227,7 +235,7 @@ Se vuoi lavorare con precisione scena per scena su un'avventura commerciale, for
 - [`library/MASTER-CRAFT-TOOLBOX.md`](library/MASTER-CRAFT-TOOLBOX.md) — toolbox Master-facing: prep pigra, PNG, improvvisazione, combattimento, Sessione Zero, one-shot, feedback e altre tecniche recuperate on-demand.
 - [`adapters/5e-srd51/ADAPTER.md`](adapters/5e-srd51/ADAPTER.md) — regole e procedure specifiche per 5E/SRD 5.1.
 - [`adapters/5e-srd521/ADAPTER.md`](adapters/5e-srd521/ADAPTER.md) — adapter candidato separato per le regole 2024 / SRD 5.2.1.
-- [`adapters/dh-srd20/ADAPTER.md`](adapters/dh-srd20/ADAPTER.md) — adapter candidato per Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0).
+- [`adapters/dh-srd20/ADAPTER.md`](adapters/dh-srd20/ADAPTER.md) — adapter candidato per Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0).
 - [`feedback/FEEDBACK-AND-METRICS.md`](feedback/FEEDBACK-AND-METRICS.md) — come raccogliere riscontri e migliorare le versioni successive.
 - [`KNOWN-LIMITATIONS.md`](KNOWN-LIMITATIONS.md) — ciò che è ancora poco testato o non validato.
 - [`CREDITS-AND-INSPIRATIONS.md`](CREDITS-AND-INSPIRATIONS.md) — distingue fonti con contributo documentato alla ricerca da ispirazioni, community e interlocutori considerati.

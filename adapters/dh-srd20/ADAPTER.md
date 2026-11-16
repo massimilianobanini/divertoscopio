@@ -1,9 +1,17 @@
 # System Adapter — SRD 2.0 / Public Stress Test V0.3
 
-Questo adapter è progettato per usare il Divertoscopio con **Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0)** e indica la compatibilità in modo descrittivo. Non è materiale ufficiale, né approvato o sponsorizzato da Darrington Press o Critical Role. L'applicabilità dei formati di distribuzione previsti dalla DPCGL 2.0 a un adapter AI pubblicato su GitHub è ancora oggetto di verifica: vedi `THIRD-PARTY-NOTICES.md`.
+Questo adapter sperimentale non ufficiale è progettato per utilizzare il Divertoscopio con Daggerheart™, prendendo come riferimento lo SRD 2.0 e le relative errata ufficiali.
+
+L'adapter integra procedure originali del Divertoscopio, sviluppate e affinate attraverso l'analisi delle criticità e dei suggerimenti condivisi dai giocatori.
+
+Il Divertoscopio è un progetto indipendente, non affiliato, sponsorizzato o approvato da Critical Role o Darrington Press.
+
+Fonti e condizioni di utilizzo dei materiali di terzi sono riportate in [`THIRD-PARTY-NOTICES.md`](../../THIRD-PARTY-NOTICES.md).
+
+**Denominazione editoriale:** «Adapter sperimentale non ufficiale, affinato sulla base dei feedback dei giocatori». La dicitura richiama l'analisi di criticità e suggerimenti documentati nel progetto e non implica un playtest comparativo già completato.
 
 Stato: **CANDIDATE / PUBLIC TEST**  
-Obiettivo: permettere a giocatori e Master di usare il Divertoscopio con Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0) in modo più fedele al ruleset, con meno contaminazione da D&D e meno carico cognitivo.
+Obiettivo: permettere a giocatori e Master di usare il Divertoscopio con Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0) in modo più fedele al ruleset, con meno contaminazione da D&D e meno carico cognitivo.
 
 ## 0. Fonte pubblica e licenza
 
@@ -601,11 +609,11 @@ Se emerge un errore di regole o di continuità, segnalalo con la situazione e il
 
 Giocatore:
 
-> Iniziamo. Voglio giocare con Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0).
+> Iniziamo. Voglio giocare con Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0).
 
 Master:
 
-> Iniziamo. Sono un Master. Aiutami a preparare o masterare una sessione usando Daggerheart™ (adapter compatibile non ufficiale, SRD 2.0).
+> Iniziamo. Sono un Master. Aiutami a preparare o masterare una sessione usando Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0).
 
 Se l'utente specifica già il sistema, non chiederglielo di nuovo.
 

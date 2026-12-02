@@ -200,3 +200,12 @@ Per i limiti documentati e lo stato di validazione consulta [KNOWN-LIMITATIONS.m
 ---
 
 *Guida facoltativa del Public Stress Test: non modifica runtime, supporto dichiarato, modalità di gioco o [Ultra-Garanzia del Prezzo Negativo](ULTRA-GARANZIA.md). Condizioni dell'eventuale richiesta da €1 e disponibilità della fase si verificano soltanto nei [termini ufficiali](ULTRA-GARANZIA.md) e nel [registro pubblico](ULTRA-GARANZIA-REGISTRO.md).*
+
+
+### Ripresa rapida e mappe
+Scrivi «Riprendiamo» e fornisci il checkpoint: non devi rifare il menu iniziale. «Pausa» non conclude l’avventura; «Salva» prepara un checkpoint, non implica scrittura automatica su Drive. Se usi una mappa salva revisione, piano, quote, scala, posizioni, effetti e conoscenze con lo stato; non condividere il checkpoint Master. «Mostra mappa», «centrami», «misura da A a B», «torniamo al testo» sono richieste naturali. Il visualizzatore offline è una fotografia dello stato noto, non un VTT in tempo reale.
+
+**Aiuti durante il gioco:** chiedi liberamente «Cosa so fare?», «Dove sono?», «Salva la partita», «Correggi questo errore». Non serve imparare comandi. Nel visualizzatore offline puoi selezionare elementi e preparare una richiesta da copiare in chat; non viene eseguita automaticamente.
+
+## Scopri le funzioni senza studiare questa guida
+Parla normalmente. Puoi scrivere «Aiuto» o «Cosa posso chiederti?» mentre giochi o prepari una partita. Il Divertoscopio mostra pochi esempi adatti alla situazione, senza far passare tempo nella storia. Se non conosci i giochi, puoi chiedere «Quale gioco fa per me?» o confrontare due nomi; [qui trovi gli esempi dei giochi disponibili](QUALE-GDR-SCEGLIERE.md). Per una partita lunga salva anche gli aiuti già mostrati o rifiutati e le preferenze, se disponibili. Non occorre leggere questa pagina prima di giocare.

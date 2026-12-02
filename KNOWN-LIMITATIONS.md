@@ -298,3 +298,9 @@ Questi rischi vanno verificati con actual play, correction burden, FUN e Desire 
 
 ## Mappa del dungeon — PEE V0.1 (sperimentale)
 Per un dungeon puoi scegliere tra narrazione testuale rapida e mappa grafica sperimentale. La grafica può aumentare il tempo di risposta; non è promessa una latenza specifica. Il prototipo Python originale genera una griglia a stanze quadrate e una vista SVG delle stanze note, con porte, percorso e checkpoint; non è un VTT, non gestisce geometrie arbitrarie o multipiano, non è ancora validato in sessioni ChatGPT indipendenti. La disponibilità degli strumenti dipende dalla chat. Se non è possibile eseguirlo, il Master continua con testo/grafo o uno schema dichiarato non verificato dal motore. La grafica resta facoltativa e non cambia i termini dell'Ultra-Garanzia. Dettagli: [PEE](modules/PEE.md).
+
+
+## Delta candidato, non stato pubblico attuale
+PEE V0.4D e quickstart UX sono candidati: suite locale Python, non actual play indipendente, non prova del caricamento selettivo in ChatGPT né compatibilità nativa VTT. I profili tattici specifici restano circoscritti; la soglia 65% richiede gate e approvazione.
+
+**Visualizzatore UX2 candidato:** selezioni, misure e bozze funzionano soltanto nella mappa salvata autorizzata; non sono sincronizzazione, validazione di movimento o risoluzione di incantesimi. La scoperta progressiva delle funzioni è un contratto conversazionale da validare con utenti.

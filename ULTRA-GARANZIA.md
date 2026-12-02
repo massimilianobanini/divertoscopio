@@ -4,6 +4,8 @@ Versione dei termini: **UGPN-PUBLIC-1.0** — applicabile ai nuovi test iniziati
 Stato: **Public Stress Test / sperimentale**  
 Data aggiornamento: **03/10/2026**
 
+**Versione successiva:** [UGPN-PUBLIC-1.1](ULTRA-GARANZIA-1.1.md) contiene il nuovo limite sui contenuti di terzi. Non è ancora applicabile: fino alla data di attivazione indicata nel registro restano in vigore i presenti termini 1.0.
+
 ## In 30 secondi
 
 - Il Divertoscopio è gratuito e il repository è pubblico.

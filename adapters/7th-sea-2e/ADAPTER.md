@@ -1,5 +1,7 @@
 # 7th Sea — profilo seconda edizione Core
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Procedure originali circoscritte e assistenza per le regole non accertate; non una riproduzione o un motore RAW completo.
 
 ## Master → Giocatore: informazione iniziale, una sola volta

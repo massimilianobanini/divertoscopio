@@ -1,5 +1,7 @@
 PUBLIC STRESS TEST V0.3 — SYSTEM ADAPTER: 5E / SRD 5.1
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 SCOPO  
 Collegare il Fun-First Core a un ruleset 5E basato sul System Reference Document 5.1 (SRD 5.1) senza trasformare il Core in un manuale e senza mischiare versioni o fonti.
 

@@ -1,5 +1,7 @@
 # CANDIDATE — SYSTEM ADAPTER: 5E / SRD 5.2.1
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 **Status:** public candidate / experimental / not yet validated to the same level as the existing SRD 5.1 vertical.
 
 ## Scope

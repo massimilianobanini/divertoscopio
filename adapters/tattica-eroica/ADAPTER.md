@@ -1,5 +1,7 @@
 # Tattica eroica — nome provvisorio
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Regolamento originale sperimentale, distinto dal gioco commerciale di riferimento.
 
 ## Avvio (opzione autonoma, non Draw Steel)

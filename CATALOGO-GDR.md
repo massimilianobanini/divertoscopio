@@ -40,3 +40,8 @@ Per i percorsi effettivi consulta [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md). La dis
 | Passione e tradimenti | Originale | Regolamento originale autonomo, non Pasión de las Pasiones RAW. |
 
 Scegli un sistema con nome ed edizione dopo il gate, oppure «Altro» nel menu rapido. Nessuna sostituzione implicita. La valutazione della fedeltà resta distinta dall’accesso al profilo.
+
+
+Per avvio rapido specifico e scelta guidata consulta [SYSTEM-QUICKSTARTS.md](SYSTEM-QUICKSTARTS.md). La soglia candidata 65% vale soltanto per profili realmente giocabili dopo gate e approvazione; i percorsi assistiti indicano la modalità reale, non una percentuale autonoma.
+
+Per capire le differenze attraverso esempi di gioco, consulta [Quale gioco di ruolo scegliere?](QUALE-GDR-SCEGLIERE.md), solo quando l’utente chiede consiglio o vuole confrontare i giochi. Le schede dei 33 profili sono collegate dalla guida; nessuna nuova scelta obbligatoria.

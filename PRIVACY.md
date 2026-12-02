@@ -166,7 +166,7 @@ Nei limiti previsti dal GDPR puoi chiedere accesso, rettifica, cancellazione, li
 
 Puoi proporre reclamo al Garante o all’autorità competente.
 
-Le decisioni di qualificazione/pagamento vengono revisionate da una persona.
+Le decisioni di qualificazione/pagamento vengono revisionate da una persona. Solo dopo l'entrata in vigore di UGPN-PUBLIC-1.1, per i test soggetti a tale versione può essere registrata la versione applicabile e, solo se necessario, una motivazione minima della verifica del limite sui diritti di terzi. Nessun nuovo obbligo di motivazione o richiesta di manuali.
 
 ## 12. Accountability e riesame
 

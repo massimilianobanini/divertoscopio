@@ -1,5 +1,7 @@
 # Blades in the Dark — profilo base 2017 / SRD
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Supporto sperimentale basato su materiale di riferimento aperto entro il perimetro dichiarato; non copertura integrale o validazione indipendente.
 
 ## Master → Giocatore: informazione iniziale, una sola volta

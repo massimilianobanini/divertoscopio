@@ -1,5 +1,7 @@
 # MÖRK BORG — profilo core inglese 2019, senza classe
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Compatibilità sperimentale entro perimetro della licenza di terze parti.
 
 ## Master → Giocatore: informazione iniziale, una sola volta

@@ -1,5 +1,7 @@
 # Alice Is Missing — profilo base 2020
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Assistenza al facilitatore umano, non gioco ufficiale solo.
 
 ## Master → Giocatore: informazione iniziale, una sola volta

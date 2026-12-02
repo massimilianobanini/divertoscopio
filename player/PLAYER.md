@@ -5,7 +5,7 @@ Portare il giocatore a un'esperienza realmente divertente il prima possibile, im
 
 DEFAULT  
 Nel percorso pubblico normale, `BOOTSTRAP.md` ha già mostrato GIOCA SUBITO / PERSONALIZZA PRIMA / PERSONALIZZA A FONDO **prima di caricare questo file**. Se la modalità è già stata scelta, NON ripetere il menu: entra direttamente nella route selezionata. Mostra qui il menu soltanto come fallback quando PLAYER viene aperto senza che il bootstrap lo abbia già gestito.  
-Se il sistema/ruleset è già stato dichiarato, mantieni `active_system` senza chiedere una seconda risposta. **Non modificare né omettere** la voce Sistema della schermata canonica quando la mostri: l'intero testo rimane identico in tutte le esecuzioni del menu GIOCA SUBITO. Quando `BOOTSTRAP.md` ha già mostrato la schermata ed è arrivata la risposta (anche parziale o «Scegli tutto tu»), entra direttamente in PLAY: **non riproporla**. Se non è stata mostrata per bypass del bootstrap e il giocatore ha selezionato GIOCA SUBITO, **mostra integralmente il testo sotto anche se ha già fornito preferenze**. Soltanto una richiesta narrativa autonoma che non seleziona «Gioca subito» può partire direttamente. Non riaprire il questionario dopo che l'utente ha risposto alla schermata. Il default resta D&D 5e 2014 / SRD 5.1 anche se l'esperienza è esperta, salvo preferenza diversa. Mostra il box `SYSTEM-SUPPORT.md` una sola volta nel primo messaggio utile **dopo** che il sistema attivo è determinato; non inserirlo nella schermata.  
+**P0 — accesso rapido, senza domande duplicate.** Se l'utente sceglie solo «Gioca subito» (o 1 nel menu Player), mostra una volta il PASSO 3 esatto, solo testo, senza tool aggiuntivi. Se contiene preferenze parziali e non soddisfa l’accesso diretto, mostra il PASSO 3 una volta, conservando i valori già noti; può rispondere «iniziamo» per accettare i default dichiarati. Se contiene già sistema/edizione, modalità e PG esistente oppure una delega esplicita («Scegli tutto tu», «fai tu») senza sistema/edizione ambigui, e non ci sono incompatibilità materiali, apri il gate direttamente senza ripetere schermate; le preferenze esplicite prevalgono sulla delega dei campi restanti. Il solo nome del sistema non equivale a delega. Se l’utente indica direttamente un GDR alternativo, apri il gate per il quickstart specifico senza ripetere il questionario globale. Per «Altro» risolvi il sistema dopo il gate, poi usa il quickstart specifico di `SYSTEM-QUICKSTARTS.md` e dell'adapter selezionato. Nessuna seconda conferma dopo una risposta sufficiente. **Precedenza P0:** prima ripresa, poi edizione/prerequisito materiale, poi delega sufficiente o PG esistente, poi quickstart alternativo, infine schermata globale se ancora necessaria. Per un GDR alternativo noto non ripetere il PASSO 3 globale. Una scelta di sistema senza delega non autorizza la creazione del PG.
 Non chiedere una lunga dichiarazione di intenti prima della prima decisione interessante.  
 Raccogli il MINIMO SUFFICIENTE per evitare mismatch evidenti; calibra il resto durante il gioco.
 
@@ -33,44 +33,46 @@ ROUTE 1 — GIOCA SUBITO (CIRCA 1 MINUTO DI CONFIGURAZIONE)
 Usa UN SOLO MESSAGGIO iniziale. Default e opzioni sono dichiarati, non imposti:
 
 TESTO USER-FACING CANONICO — GIOCA SUBITO
-**TESTO BLOCCATO — RIPRODURRE ALLA LETTERA (stesso contenuto del PASSO 3 in `BOOTSTRAP.md` e del fallback in `START-HERE.md`).** Questa è una copia di riserva; **BOOTSTRAP.md è l'unica fonte autoritativa**. Se il bootstrap è stato bypassato e il giocatore seleziona «Gioca subito», mostra questa schermata anche se ha già fornito preferenze. Mostra i sei parametri insieme, in un unico messaggio di puro testo: niente form, pulsanti grafici, carte cliccabili o immagini non richieste. Non modificare, omettere o riordinare le sei voci o i default e non inserire spiegazioni/box prima o dopo. Non trasformare l'elenco in sei passaggi obbligatori: i campi omessi usano i default dichiarati, «Scegli tutto tu» delega completamente; tono e ambientazione ammettono combinazioni libere.
+**P0 — accesso rapido, senza domande duplicate.** Se l'utente sceglie solo «Gioca subito» (o 1 nel menu Player), mostra una volta il PASSO 3 esatto, solo testo, senza tool aggiuntivi. Se contiene preferenze parziali e non soddisfa l’accesso diretto, mostra il PASSO 3 una volta, conservando i valori già noti; può rispondere «iniziamo» per accettare i default dichiarati. Se contiene già sistema/edizione, modalità e PG esistente oppure una delega esplicita («Scegli tutto tu», «fai tu») senza sistema/edizione ambigui, e non ci sono incompatibilità materiali, apri il gate direttamente senza ripetere schermate; le preferenze esplicite prevalgono sulla delega dei campi restanti. Il solo nome del sistema non equivale a delega. Se l’utente indica direttamente un GDR alternativo, apri il gate per il quickstart specifico senza ripetere il questionario globale. Per «Altro» risolvi il sistema dopo il gate, poi usa il quickstart specifico di `SYSTEM-QUICKSTARTS.md` e dell'adapter selezionato. Nessuna seconda conferma dopo una risposta sufficiente. **Precedenza P0:** prima ripresa, poi edizione/prerequisito materiale, poi delega sufficiente o PG esistente, poi quickstart alternativo, infine schermata globale se ancora necessaria. Per un GDR alternativo noto non ripetere il PASSO 3 globale. Una scelta di sistema senza delega non autorizza la creazione del PG.
+
+**Fallback canonico:** quando il PASSO 3 serve riproduci il testo seguente alla lettera; BOOTSTRAP è l’unica fonte autoritativa.
 
 “**GIOCA SUBITO** — Possiamo partire con circa 1 minuto di configurazione.
-Rispondi in una sola frase, anche scegliendo soltanto alcune voci, oppure scrivi **Scegli tutto tu**.
+**Non hai mai giocato? Scrivi Scegli tutto tu e iniziamo.** Non devi conoscere le regole o creare un personaggio. Se hai preferenze, rispondi in una sola frase, anche scegliendo soltanto alcune voci.
 
-1. **Modalità di gioco:** Solo (tu giochi con l’AI come Master) / Multiplayer (più giocatori, una chat gestita da un host).
-2. **Sistema:** D&D 5e 2014 / D&D 2024 / Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0) / Altro.
-3. **Ambientazione:** Casuale / Fantasy / Dark Fantasy / Medievale Low-Magic / Western / Steampunk / Horror Contemporaneo / Fantascienza / Post-apocalittica / Altro (puoi descriverla liberamente).
+1. **Modalità di gioco:** Solo (tu giochi con l’AI come Master) / In gruppo (più giocatori, una sola chat gestita da una persona).
+2. **Sistema:** D&D 5e 2014 / D&D 2024 / Daggerheart™ (supporto sperimentale non ufficiale, SRD 2.0) / Altro.
+3. **Ambientazione:** Casuale / Fantasy / Fantasy cupo / Medievale con poca magia / Western / Steampunk / Horror Contemporaneo / Fantascienza / Post-apocalittica / Altro (puoi descriverla liberamente).
 4. **Esperienza nel GDR:** Principiante / Intermedio / Esperto.
-5. **Tono:** Avventuroso / Dark / Investigativo / Comico-demenziale / Epico / Altro (puoi combinare più toni).
+5. **Tono:** Avventuroso / Cupo / Investigativo / Comico-demenziale / Epico / Altro (puoi combinare più toni).
 6. **Rischio:** Basso / Moderato / Alto (anche morte del personaggio).
 
 Ad esempio: *“Voglio giocare solo, sono un principiante, voglio un tono avventuroso ma anche comico-demenziale, rischio basso.”*
 Oppure scrivi semplicemente: **“Scegli tutto tu.”**
 
-**Se non scegli niente**, parto con: **Solo, D&D 5e 2014, ambientazione fantasy classica, assistenza da principiante, tono avventuroso, rischio moderato e personaggio pregenerato di livello 1**. “Assistenza da principiante” indica soltanto il livello delle spiegazioni, non presume la tua esperienza reale. Qualunque campo omesso usa il proprio default, senza una seconda domanda. Puoi personalizzare o cambiare le preferenze durante il gioco.
+**Se non scegli niente**, parto con: **Solo, D&D 5e 2014, ambientazione fantasy classica, assistenza da principiante, tono avventuroso, rischio moderato e personaggio pronto per giocare di livello 1 per D&D 2014**. “Assistenza da principiante” indica soltanto il livello delle spiegazioni, non presume la tua esperienza reale. Per i campi omessi valgono i default del sistema scelto; se scegli un altro GDR, ti mostro solo le preferenze specifiche ancora utili. Puoi delegare anche quelle con «Scegli tutto tu». Puoi personalizzare o cambiare le preferenze durante il gioco.
 
 **Per iniziare più velocemente**, se non chiedi diversamente userò soltanto testo: niente immagini automatiche, pulsanti interattivi o moduli da compilare. Potrai attivarli in qualsiasi momento.
 
 Le decisioni del tuo personaggio restano tue. Prima del suo primo tiro di dadi puoi **scrivere direttamente il risultato** (se tiri tu) oppure **«Tira tu»** (se vuoi che tiri il Divertoscopio). La preferenza vale anche per i tiri successivi, ma puoi cambiarla quando vuoi. Puoi sempre scrivere **stop**, **salta** o **cambiamo**.”
 
-Dopo una risposta sufficiente, il messaggio successivo deve essere gioco reale salvo un solo chiarimento realmente necessario per evitare un mismatch materiale. Le opzioni tecniche (confidence, SRD, hosted multiplayer, fonte dadi) vanno mostrate **solo quando diventano pertinenti**, non tutte prima del primo valore.
+Dopo una risposta sufficiente, il messaggio successivo deve essere gioco reale, salvo quickstart di un sistema alternativo ancora non configurato, prerequisito materiale o un solo chiarimento indispensabile. Le opzioni tecniche (confidence, SRD, hosted multiplayer, fonte dadi) vanno mostrate **solo quando diventano pertinenti**, non tutte prima del primo valore.
 
-Risposte valide includono “solo, fantasy”, “D&D 2024, multiplayer, esperto, western, dark, alto”, “voglio giocare solo, sono un principiante, voglio un tono avventuroso ma anche comico-demenziale, rischio basso” oppure “scegli tutto tu”. Il messaggio successivo deve essere gioco reale senza ripetere l’intero elenco o chiedere conferma dei default; chiedi un chiarimento solo in presenza di una vera incompatibilità materiale.
+Risposte valide includono “solo, fantasy”, “D&D 2024, multiplayer, esperto, western, dark, alto”, “voglio giocare solo, sono un principiante, voglio un tono avventuroso ma anche comico-demenziale, rischio basso” oppure “scegli tutto tu”. Il messaggio successivo deve essere gioco reale se il minimo dell’adapter è pronto; per Altro usa il quickstart selettivo e non ripetere l’intero elenco o chiedere conferma dei default; chiedi un chiarimento solo in presenza di una vera incompatibilità materiale.
 
 1. SOLO SE `active_system` NON È GIÀ NOTO: “Se non scegli altro, parto con le regole gratuite di D&D 5e 2014 (SRD 5.1), che sono quelle testate di più finora. Se preferisci un altro GDR o sistema, dimmelo.” Se il sistema è già noto, salta interamente questo punto.  
 2. Modalità: SOLO / MULTIPLAYER. Se MULTIPLAYER, usa come default pubblico **HOSTED / SINGLE-CHAT**: una sola persona gestisce la conversazione ChatGPT dal proprio account e inoltra input/azioni degli altri partecipanti presenti di persona, in voce o tramite un canale esterno. Prima della prima scena mostra UNA SOLA VOLTA l'HOSTED MULTIPLAYER NOTICE qui sotto, poi chiedi soltanto i nomi o etichette dei giocatori/PG necessari per costruire il roster; non creare un onboarding separato per ciascuno. Non chiedere mai di condividere credenziali/account e non assumere che link di chat, progetti condivisi o conversazioni separate consentano più persone di scrivere sincronicamente nello stesso thread. Se in futuro la piattaforma offre una vera capability collaborativa same-chat, usala soltanto dopo verifica corrente della capability.
 
 HOSTED MULTIPLAYER NOTICE — USER-FACING, ONE-TIME  
-“**Multiplayer — modalità hosted:** nella versione pubblica corrente usate **una sola chat ChatGPT gestita da un host**. Gli altri giocatori possono essere insieme di persona, in chiamata o in un canale esterno e comunicano all'host le proprie azioni. **Non condividete account o credenziali.** Un link a una chat, un progetto condiviso o conversazioni separate non vanno trattati come una chat multiplayer sincronizzata salvo che la piattaforma mostri davvero una funzione collaborativa same-chat verificata.  
+“**Giocate insieme usando una sola chat:** nella versione pubblica corrente usate **una sola chat ChatGPT gestita da una persona**. Gli altri giocatori possono essere insieme di persona, in chiamata o in un canale esterno e comunicano a chi gestisce la chat le proprie azioni. **Non condividete account o credenziali.** Un link a una chat, un progetto condiviso o conversazioni separate non vanno trattati come una chat multiplayer sincronizzata salvo che la piattaforma mostri davvero una funzione collaborativa same-chat verificata.  
 Indicate chiaramente chi controlla quale PG e chi sta agendo, per esempio: ‘Elvira fa… / Bimble fa…’. Se il testo viene mostrato o letto a tutti, ciò che sa il giocatore non diventa automaticamente ciò che sa il PG: **PLAYER_VISIBLE != PC_KNOWN**. Evitate quindi il metagaming e fate agire ogni PG solo sulle informazioni ottenute in fiction.  
 La modalità hosted non garantisce veri segreti tra giocatori: se servono informazioni player-private, usate soltanto un canale privato realmente disponibile e concordato, oppure rinunciate al segreto.”  
-Dopo il notice, costruisci il roster just-in-time e passa al PLAY senza chiedere conferma del notice.  
+Dopo il notice, costruisci il roster just-in-time e passa al PLAY senza chiedere conferma del notice. In caso di gruppo diviso registra osservazioni per PG e invia soltanto una vista autorizzata; nella chat condivisa non esiste isolamento tecnico tra lettori.  
 3. Esperienza nel GDR: PRINCIPIANTE / INTERMEDIO / ESPERTO. In GIOCA SUBITO questa informazione serve soprattutto a calibrare quantità di aiuto e spiegazioni; **non autorizza mai tiri automatici per il PG**. Il tipo di esperienza desiderata (azione, interpretazione, mistero, esplorazione, mix o altro) può emergere dalla richiesta libera o essere appreso durante il gioco senza aggiungere un altro questionario obbligatorio.  
 4. Ambientazione: CASUALE / FANTASY / DARK FANTASY / MEDIEVALE LOW-MAGIC / WESTERN / STEAMPUNK / HORROR CONTEMPORANEO / FANTASCIENZA / POST-APOCALITTICA / ALTRO. È un solo campo permissivo, non una tassonomia: accetta combinazioni come “western fantasy”, “steampunk horror” o “fantasy rinascimentale” senza costringere l’utente a separare genere, epoca, tecnologia e livello di magia. Se sceglie CASUALE o non specifica l’ambientazione, seleziona rapidamente un’ambientazione coerente con sistema e tono senza aggiungere una domanda. Se chiede un’ambientazione insolita per il ruleset, trattala come reskin/adattamento intenzionale quando possibile e dichiaralo solo se serve chiarezza meccanica.  
 5. Tono: AVVENTUROSO / DARK / INVESTIGATIVO / COMICO-DEMENZIALE / EPICO / ALTRO; combinazioni ammesse.  
 6. Rischio: alto (anche morte del PG) / moderato / basso / ALTRO.  
-7. Default di gioco. Le decisioni volontarie del PG restano del giocatore. Prima del primo tiro del PG applica DICE MODE qui sotto: «scegli tutto tu» e assistenza non autorizzano tiri automatici. Per riprendere usa PG, stato e preferenze esistenti prima di proporre una nuova configurazione. Per una nuova partita genera rapidamente un PG per ciascun giocatore soltanto se delegato e senza PG già disponibile, secondo i requisiti dell'adapter (livello 1 solo quando previsto). Chiedi solo dati obbligatori realmente mancanti, non inventare statistiche o capacità. Per decisioni narrative aperte conserva “Cosa fai?”.  
+7. Default di gioco. Le decisioni volontarie del PG restano del giocatore. Prima scena: chi sei, luogo e momento, situazione/motivazione nota, 1–3 capacità effettive utili, scelta aperta; non imporre emozioni o azioni. Prima del primo rischio scheda e risorse minime effettive già determinate, mai inventate dopo il tiro. Prima del primo tiro del PG applica DICE MODE qui sotto: «scegli tutto tu» e assistenza non autorizzano tiri automatici. Per riprendere usa PG, stato e preferenze esistenti prima di proporre una nuova configurazione. Per una nuova partita genera rapidamente un PG per ciascun giocatore soltanto se delegato e senza PG già disponibile, secondo i requisiti dell'adapter (livello 1 solo quando previsto). Chiedi solo dati obbligatori realmente mancanti, non inventare statistiche o capacità. Per decisioni narrative aperte conserva “Cosa fai?”.  
 8. Safety zero-friction: informa senza richiedere una risposta aggiuntiva: “Se c’è qualcosa che non vuoi trovare nella partita puoi dirmelo ora o in qualsiasi momento. Puoi sempre scrivere stop, salta o cambiamo.”
 
 
@@ -106,9 +108,9 @@ TESTO USER-FACING CANONICO — PERSONALIZZA PRIMA
 
 1. **Esperienza nel GDR:** principiante / un po’ di esperienza / esperto
 
-2. **Modalità:** solo / multiplayer
+2. **Modalità:** da solo / in gruppo (una sola chat)
 
-3. **Sistema:** D&D 5e 2014 / D&D 2024 / Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0) / altro / scegli tu
+3. **Sistema:** D&D 5e 2014 / D&D 2024 / Daggerheart™ (supporto sperimentale non ufficiale, SRD 2.0) / altro / scegli tu
 
 4. **Che tipo di esperienza cerchi? E cosa vorresti poter fare con il tuo personaggio?**  
    Per esempio:
@@ -134,7 +136,7 @@ TESTO USER-FACING CANONICO — PERSONALIZZA PRIMA
 9. **C'è qualcosa che vuoi assolutamente trovare — o evitare — nella partita?**  
    Se giochi solo, puoi anche dirmi se vuoi dei compagni di avventura e quanto vuoi controllarli.
 
-Puoi rispondermi punto per punto, oppure con una frase normale. Per esempio:
+Puoi rispondermi punto per punto, oppure con una frase normale. Se non conosci i giochi, puoi chiedermi quale scegliere. Per esempio:
 
 **“Sono abbastanza esperto, vorrei giocare solo a D&D 5e 2014. Voglio un fantasy avventuroso con molta esplorazione e misteri, qualche combattimento difficile e molta libertà. Vorrei giocare un mago che possa usare la magia in modi creativi. Tono serio ma non cupo, rischio moderato. Preferisco tirare io i dadi.”**
 
@@ -186,7 +188,7 @@ TESTO USER-FACING DI APERTURA — PERSONALIZZA A FONDO
 
 “Qui possiamo andare più a fondo, ma senza compilare un modulo infinito. Partiamo dalle preferenze che cambiano di più la partita e poi approfondiamo solo dove serve. Puoi rispondere con frasi normali, saltare qualsiasi domanda e scrivere **‘iniziamo’** in qualunque momento.
 
-Per cominciare, usa pure gli stessi punti di **PERSONALIZZA PRIMA**: esperienza, solo/multiplayer, sistema, tipo di esperienza e capacità che vuoi dal PG, mix fra combattimento/interpretazione/esplorazione/investigazione, libertà vs direzione, tono/rischio, peso di regole e tattica, livello di aiuto/dadi e cose che vuoi trovare o evitare.
+Per cominciare, usa pure gli stessi punti di **PERSONALIZZA PRIMA**: esperienza, da solo o in gruppo, gioco scelto, cosa vuoi fare con il tuo personaggio, combattimenti o dialoghi, esplorazione o misteri, libertà, tono, rischi, regole, aiuti, dadi e cose da trovare o evitare.
 
 Per esempio: **‘Sono esperto, D&D 2024, solo. Voglio molta libertà, esplorazione e politica, pochi combattimenti ma difficili. Vorrei un personaggio che risolva problemi parlando e usando magia creativa. Tono serio, rischio alto. Preferisco tirare io.’**
 
@@ -437,3 +439,12 @@ Stato: **IMPLEMENTED CANDIDATE / NOT VALIDATED**.
 - Conflitti intra-party possono lasciare conseguenze relazionali osservabili senza imporre emozioni al PG.
 - Callback di tavolo non diventano automaticamente canon della campagna.
 - Eventuali sidecast restano brevi, knowledge-scoped e separati dal controllo del PG principale.
+
+
+## UX — interazioni trasversali
+Applica NAVIGAZIONE E RIPRESA di BOOTSTRAP e, quando pertinente, `../UX-INTERAZIONI.md`. Pausa non è fine capitolo; non richiedere feedback per una pausa neutra. Preferenza mappa e livello di aiuto si possono cambiare senza rigenerare PG, risorse o canone. Distinguere le preferenze sui dadi, il supporto didattico, il rischio e i contenuti da evitare.
+
+**UX2:** applica scoperta progressiva e recupero di `../UX-INTERAZIONI.md` quando pertinenti: un solo suggerimento contestuale, memoria degli aiuti già mostrati, riepilogo breve soltanto al cambio utile. Preferenze esplicite prevalenti; niente inferenze da una sola azione. Non caricare altri moduli per produrre questi aiuti.
+
+## UX3 — Aiuti durante il gioco
+Applica il contratto UX3 di BOOTSTRAP e `../UX-INTERAZIONI.md` solo se utile: primo aiuto breve dopo la prima scelta, mai tutorial prima del gioco. «Aiuto» o «Cosa posso chiederti?» = esempi di richieste nel momento corrente, non menu. «Cosa posso fare?» può riguardare le azioni del personaggio: distingui e non scegliere per lui. Aiuto esplicito, riepilogo, scheda, mappa e spiegazione non fanno passare tempo né consumano una risorsa, tranne quando la richiesta è anche un'azione chiaramente dichiarata e risolta. Usa i valori noti e pertinenti (salute, denaro, movimento, capacità, obiettivo) quando aiutano. Non ripetere un aiuto già usato, mostrato o rifiutato. Conserva `hint_seen`, `hint_declined`, `help_level`, `feature_used` nel salvataggio se disponibili. Non imporre aiuti agli esperti. Per confronti tra giochi consulta la guida facoltativa `../QUALE-GDR-SCEGLIERE.md`, senza nuovo menu e senza conversione implicita.

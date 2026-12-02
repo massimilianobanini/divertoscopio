@@ -131,6 +131,7 @@ Campi interni utili:
 - evidence_verified = YES / NO / PARTIAL;
 - lifetime_payout_check;
 - claim_qualified;
+- versione delle condizioni applicabile al test; soltanto dopo l'attivazione di UGPN-PUBLIC-1.1, verifica umana della sezione 4-bis quando pertinente. Nessuna esclusione retroattiva, nessuna decisione automatica; cap unico cumulativo fra le due versioni;
 - qualified_claim_cap_position;
 - payout_status;
 - correction_burden quando il transcript lo consente.

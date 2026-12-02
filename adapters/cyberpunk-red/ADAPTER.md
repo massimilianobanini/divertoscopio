@@ -1,5 +1,7 @@
 # Cyberpunk RED — profilo core RED con errata pertinente
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Ausili gratuiti e assistenza circoscritta, non sostituzione del regolamento.
 
 ## Master → Giocatore: informazione iniziale, una sola volta

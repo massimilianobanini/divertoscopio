@@ -22,6 +22,7 @@
 
   function closePrompt() {
     if (modal.hidden) return;
+    cancelLaunch();
     modal.hidden = true;
     document.body.style.overflow = "";
     if (returnFocus && typeof returnFocus.focus === "function") returnFocus.focus();
@@ -68,10 +69,21 @@
   });
 
   const launchButton = document.getElementById("copy-and-open");
-  let launchInProgress = false;
+  let activeLaunch = null;
+  function closeBlank(tab) {
+    try { if (tab && !tab.closed) tab.close(); } catch (_) { /* Browser policy. */ }
+  }
+  function cancelLaunch() {
+    if (!activeLaunch) return;
+    const launch = activeLaunch;
+    activeLaunch = null;
+    closeBlank(launch.tab);
+    launchButton.disabled = false;
+  }
   launchButton.addEventListener("click", async () => {
-    if (launchInProgress) return;
-    launchInProgress = true;
+    if (activeLaunch || modal.hidden) return;
+    const launch = { tab: null };
+    activeLaunch = launch;
     launchButton.disabled = true;
 
     // Avvia la copia durante il gesto dell'utente, PRIMA di aprire una nuova scheda.
@@ -81,13 +93,17 @@
     let chatTab = null;
     try {
       chatTab = window.open("about:blank", "_blank");
+      launch.tab = chatTab;
       if (chatTab) chatTab.opener = null;
     } catch (_) { /* Popup non consentito: non usare mai la scheda corrente. */ }
 
     try {
       const copied = await copyAttempt;
+      // Closing the modal cancels navigation, even if an old clipboard promise
+      // completes after the user reopens the dialog and starts a new attempt.
+      if (activeLaunch !== launch || modal.hidden) { closeBlank(chatTab); return; }
       if (!copied) {
-        if (chatTab && !chatTab.closed) chatTab.close();
+        closeBlank(chatTab);
         copyStatus.textContent = "La copia non è riuscita. Non è stata aperta alcuna chat: seleziona e copia manualmente l’istruzione visualizzata qui sopra, oppure consenti gli appunti e riprova.";
         return;
       }
@@ -103,8 +119,10 @@
         copyStatus.textContent = "Istruzione copiata, ma non sono riuscito ad aprire ChatGPT nella nuova scheda. Controlla le autorizzazioni popup e riprova.";
       }
     } finally {
-      launchInProgress = false;
-      launchButton.disabled = false;
+      if (activeLaunch === launch) {
+        activeLaunch = null;
+        launchButton.disabled = false;
+      }
     }
   });
 

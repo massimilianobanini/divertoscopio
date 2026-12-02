@@ -16,7 +16,7 @@ Questo file è il registro canonico delle percentuali e dei percorsi effettivi. 
 
 ## Registro di routing dei profili V0.5
 
-Questa tabella è canonica. Il percorso identificato non equivale automaticamente a compatibilità RAW. Gli stati NC_SA indicano moduli sperimentali con licenza locale e destinazione non commerciale; SCELTA_ALTERNATIVA non autorizza passaggio silenzioso ad altro gioco. I profili nuovi sono sperimentali e non ancora validati in actual play indipendente. Solo i tre sistemi già pubblici mantengono le percentuali storiche; per gli altri mostra «non valutata» finché non superano i gate previsti.
+Questa tabella è canonica. Il percorso identificato non equivale automaticamente a compatibilità RAW. Gli stati NC_SA indicano moduli sperimentali con licenza locale e destinazione non commerciale; SCELTA_ALTERNATIVA non autorizza passaggio silenzioso ad altro gioco. I profili nuovi sono sperimentali e non ancora validati in actual play indipendente. I tre sistemi storici mantengono le percentuali. La colonna del registro quickstart indica una modalità candidata; il 65% convenzionale per altri profili è subordinato al gate tecnico, ai diritti e al minimo giocabile. Non esporre come affidabilità misurata.
 
 | ID candidato | Sistema ed edizione | Alias non ambigui (separati da `;`) | Modalità | File |
 |---|---|---|---|---|
@@ -70,8 +70,9 @@ Quando l'utente sceglie un sistema:
 Formato canonico:
 
 > **Supporto Divertoscopio — [SISTEMA]**  
-> Confidence attuale: **[X%]**  
-> *Stima convenzionale di supporto, non probabilità di divertimento o garanzia di correttezza di ogni ruling.*
+> Livello di supporto: **[X%]**  
+> [Una frase concreta sul gioco o assistenza disponibile e sui limiti verificati del profilo.]  
+> *Stima convenzionale: non misura la probabilità di divertirti o la correttezza di tutte le regole.*
 
 Se il sistema era già dichiarato nel primo messaggio dell'utente, mostra il box nella prima risposta utile.
 
@@ -80,15 +81,50 @@ Non ripetere il box a ogni turno. Mostralo di nuovo soltanto se:
 - l'utente chiede esplicitamente lo stato del supporto;
 - una nuova sessione riparte con una scelta di sistema rilevante.
 
+## Soglia candidata per i nuovi sistemi (non pubblicata)
+La seguente regola entra in vigore solo dopo approvazione della release e verifica per profilo: 65% come stima convenzionale iniziale per i percorsi realmente giocabili, distinta da accuratezza e playtest. Il gate richiede route, licenza/perimetro, prerequisiti, stato minimo, risoluzione e fallback verificati. Se manca uno di questi, non assegnare la percentuale. Per modalità assistita mostra **Assistenza al tavolo** o **Facilitazione**, senza percentuale di gioco autonomo. Per condizionali non ancora pronti mostra **Giocabilità da verificare: serve [dato materiale]**, non N.V. né promessa di gioco autonomo. Il registro storico 85/65/65 rimane immutato. Nessuna estensione dei diritti o dell'accuratezza per effetto di una soglia.
+
+| Profilo | Confidence candidata | Condizione |
+|---|---|---|
+| 5e-srd51 | 85% storico | play |
+| 5e-srd521 | 65% storico | play |
+| dh-srd20 | 65% storico | play |
+| brancalonia-5e2014 | 65% dopo gate | conditional |
+| symbaroum-original | 65% dopo gate | conditional |
+| mausritter | 65% dopo gate | play |
+| dungeonslayers-35 | 65% dopo gate | play |
+| dungeonslayers-4 | 65% dopo gate | play |
+| four-against-darkness | 65% dopo gate | conditional |
+| draw-steel | Assistenza, non percentuale autonoma | assist |
+| call-of-cthulhu-7e | 65% dopo gate | conditional |
+| sine-requie | 65% dopo gate | conditional |
+| mork-borg | 65% dopo gate | play |
+| yellow-king-rpg | 65% dopo gate | play |
+| dread-tower | Assistenza, non percentuale autonoma | assist |
+| ten-candles | Assistenza, non percentuale autonoma | assist |
+| alice-is-missing-2020 | Assistenza, non percentuale autonoma | assist |
+| cyberpunk-red | Assistenza, non percentuale autonoma | assist |
+| numenera | 65% dopo gate | conditional |
+| teens-in-space-2019 | 65% dopo gate | conditional |
+| 7th-sea-2e | 65% dopo gate | conditional |
+| lex-arcana | 65% dopo gate | conditional |
+| l5r-5e-2018 | 65% dopo gate | conditional |
+| blades-in-the-dark | 65% dopo gate | play |
+| not-the-end | 65% dopo gate | play |
+| fiasco-classic | Assistenza, non percentuale autonoma | assist |
+| kids-on-bikes-1e | 65% dopo gate | conditional |
+| kids-on-brooms-2020 | 65% dopo gate | conditional |
+| swade | Assistenza, non percentuale autonoma | assist |
+| pasion-de-las-pasiones-quickstart | Assistenza, non percentuale autonoma | assist |
+| tattica-eroica | 65% dopo gate | play |
+| avventura-pulp-esplosiva | 65% dopo gate | play |
+| passione-e-tradimenti | 65% dopo gate | play |
+
 ## Sistemi senza percentuale pubblica
 
 Se l’utente sceglie un profilo senza confidence nella prima tabella, **non inventare una percentuale**, anche se compare nel registro operativo.
 
-Usa:
-
-> **Supporto Divertoscopio — [SISTEMA]**  
-> Confidence attuale: **non valutata**  
-> *Non esiste ancora una percentuale pubblica assegnata a questo sistema.*
+Usa una descrizione concreta della modalità: **Assistenza al tavolo/facilitazione**, oppure **Giocabilità da verificare** e il dato mancante; per sistema sconosciuto, **supporto non verificato**. Non inventare percentuali.
 
 Se esiste una route usa il suo perimetro; altrimenti usa Unknown System Discovery.
 
@@ -110,4 +146,4 @@ Per l’elenco leggibile dei profili e limiti: [Catalogo GDR](CATALOGO-GDR.md). 
 - INDIPENDENTE_ASSISTITO / AUSILIO_ASSISTITO: procedure originali circoscritte; recupera solo fonti lecite o risultati umani quando manca un dato.
 - ASSISTITO_FISICO / FACILITATORE: artefatti, timer e partecipanti reali sono autorità esterne; non fingere di osservarli.
 - SCELTA_ALTERNATIVA: esplicita la differenza; non sostituire automaticamente il gioco richiesto. ORIGINALE: usa soltanto il suo regolamento.
-Quando si sceglie un profilo con limiti materiali, mostra una sola volta il messaggio Master → Giocatore del profilo insieme al box di supporto. Non aggiungere un menu globale, non imporre caricamenti, non ripetere in partita. Un'edizione esplicita incompatibile segue Unknown System Discovery; un nome ambiguo come Dungeonslayers senza versione richiede una sola scelta. Per Lex Arcana chiedi classico/V se non indicato. Se il registro non è leggibile, restano solo i fallback storici espliciti.
+Quando si sceglie un profilo con limiti materiali, mostra una sola volta il messaggio Master → Giocatore del profilo insieme al box di supporto. Il quickstart specifico di `SYSTEM-QUICKSTARTS.md` non è un menu globale; non aggiungerne altri, non imporre caricamenti, non ripetere in partita. Un'edizione esplicita incompatibile segue Unknown System Discovery; un nome ambiguo come Dungeonslayers senza versione richiede una sola scelta. Per Lex Arcana chiedi classico/V se non indicato. Se il registro non è leggibile, restano solo i fallback storici espliciti.

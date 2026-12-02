@@ -1,5 +1,7 @@
 # Ten Candles — profilo 1e 2015
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Assistenza al tavolo con artefatti fisici e risoluzione riferita; non osservazione o equivalenza digitale.
 
 ## Master → Giocatore: informazione iniziale, una sola volta

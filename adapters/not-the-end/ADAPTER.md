@@ -1,5 +1,7 @@
 # Not the End — profilo edizione originale italiana / HexSys
 
+Per il percorso giocatore alternativo, usa [QUICKSTART.md](QUICKSTART.md) dopo il gate, solo se le preferenze non sono già sufficienti. Non modifica le regole o il perimetro di questo adapter.
+
 Modulo sperimentale giocabile, distribuito con licenza locale NC-SA e destinato all’uso non commerciale. Verifica le regole mancanti con fonti lecite; nessuna garanzia di copertura RAW integrale.
 
 ## Master → Giocatore: informazione iniziale, una sola volta

@@ -13,7 +13,7 @@ jobs:
   repository:
     name: Essential public files
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - name: Checkout public release
         uses: actions/checkout@v4
@@ -25,3 +25,18 @@ jobs:
             test -s "$file"
           done
           node --check landing.js
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile the public PEE package and run deterministic smoke tests
+        run: |
+          python -m compileall -q modules/pee_v04d/pee
+          python tests/public_smoke.py
+      - name: Install Chromium test dependency
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Browser regressions (offline)
+        run: python tests/public_smoke.py --browser

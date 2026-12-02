@@ -1,8 +1,8 @@
 # ULTRA-GARANZIA DEL PREZZO NEGATIVO — TERMINI DEL PUBLIC STRESS TEST V0.3
 
 Versione dei termini: **UGPN-PUBLIC-1.1** — applicabile ai nuovi test iniziati sotto questa versione  
-Stato: **Versione successiva — non ancora in vigore**  
-Data di entrata in vigore: **Non ancora stabilita. Fa fede la data di attivazione nel registro pubblico.**
+Stato: **Public Stress Test / sperimentale — ACTIVE**  
+Data di entrata in vigore: **2 dicembre 2026, dal momento della pubblicazione su GitHub del commit di attivazione della versione 1.1 sul ramo main.**
 
 ## In 30 secondi
 
@@ -185,7 +185,7 @@ Lasciare feedback non obbliga a chiedere €1. Chiedere €1 non obbliga a iscri
 
 Ogni test è regolato dai termini correnti al momento in cui viene iniziato e, per il claim, dallo stato della garanzia applicabile alla fase.
 
-**UGPN-PUBLIC-1.1** si applica esclusivamente ai test iniziati dalla data e ora di entrata in vigore pubblicate nel registro, dopo l'allineamento delle comunicazioni e del modulo. I test iniziati prima restano disciplinati da UGPN-PUBLIC-1.0 (o dalla precedente versione effettivamente applicabile), consultabile nell'[archivio della versione 1.0](https://github.com/massimilianobanini/divertoscopio/blob/4f9ae75564abd16d68fac6b1aee4a51d5730f89a/ULTRA-GARANZIA.md). Nessuna nuova esclusione retroattiva. Il cap di 100 richieste qualificate e il fondo nominale di €100 della stessa fase sono cumulativi fra 1.0 e 1.1, senza azzeramento di richieste, pagamenti, priorità o limite per persona.
+**UGPN-PUBLIC-1.1** si applica esclusivamente ai test iniziati dalla pubblicazione del commit di attivazione del 2 dicembre 2026 sul ramo main, come indicato nel registro pubblico. Il modulo unico già disponibile continua a raccogliere le richieste; la versione applicabile si verifica manualmente secondo il momento di inizio del test e le informazioni comunicate prima dell'uso. I test iniziati prima restano disciplinati da UGPN-PUBLIC-1.0 (o dalla precedente versione effettivamente applicabile), consultabile nell'[archivio della versione 1.0](https://github.com/massimilianobanini/divertoscopio/blob/4f9ae75564abd16d68fac6b1aee4a51d5730f89a/ULTRA-GARANZIA.md). Nessuna nuova esclusione retroattiva. Il cap di 100 richieste qualificate e il fondo nominale di €100 della stessa fase sono cumulativi fra 1.0 e 1.1, senza azzeramento di richieste, pagamenti, priorità o limite per persona.
 
 ## 14. Natura dell’Ultra-Garanzia e note legali
 

@@ -47,7 +47,7 @@ L’idea è usare l’AI **dove ti è utile**, lasciando a te e al tuo gruppo id
 
 Se stai giocando **in questo momento**, scegli «Ho un problema durante la sessione»: il percorso Master riconosce automaticamente il tipo di imprevisto senza proporti altri menù. Può suggerire un **PNG improvvisato** con aspetto, tratto memorabile e motivazione, oppure un **luogo non preparato** con spazi utili e 2–3 PNG con interessi concreti; gestisce inoltre decisioni impreviste, regole, combattimenti, indagini, viaggi e ritmo. Sono previste 16 situazioni raggruppate in sei tipi di risposta: il formato rimane breve per il singolo problema e si amplia solo quando serve, per esempio per una città. È un comportamento progettato nei prompt, **non una funzionalità testata sistematicamente**: tempi e accuratezza dipendono da ChatGPT e dalle fonti accessibili.
 
-**Gratuito, con Core open source e moduli a licenza specifica:** non serve un abbonamento al Divertoscopio per provarlo. Nel Public Stress Test corrente, una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere **€1** con l’Ultra-Garanzia secondo i termini correnti, fino a un massimo complessivo di **100 claim qualificati**.
+**Gratuito, con Core open source e moduli a licenza specifica:** non serve un abbonamento al Divertoscopio per provarlo. Nel Public Stress Test corrente, una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere **€1** con l’Ultra-Garanzia secondo i termini correnti, fino a un massimo complessivo di **100 claim qualificati**. Se l'unico motivo dell'insoddisfazione è un contenuto di terzi che non possiamo utilizzare legittimamente, l'euro non è dovuto quando tale limite è stato comunicato prima dell'uso. Gli errori e le promesse non rispettate del Divertoscopio restano coperti, secondo le condizioni. [Condizioni 1.1](ULTRA-GARANZIA.md).
 
 ### Non nasce per sostituire il tuo tavolo
 
@@ -184,7 +184,7 @@ Asset e regole d'uso: [`assets/visual-hammer/`](assets/visual-hammer/).
 
 Il repository è pubblico e **chiunque può provare autonomamente il Divertoscopio**. Non servono invito, preregistrazione, opt-in preventivo, Slot ID o Pilot ID.
 
-Per i nuovi test regolati da **UGPN-PUBLIC-1.0**, una persona maggiorenne (18+) che usa realmente il Divertoscopio può, se non è soddisfatta, richiedere **€1 come simbolico indennizzo reputazionale** secondo i termini della fase. La [versione successiva 1.1](ULTRA-GARANZIA-1.1.md) prevede un limite circoscritto ai contenuti di terzi; non si applica fino alla data di attivazione indicata nel registro.
+Per i nuovi test regolati da **[UGPN-PUBLIC-1.1](ULTRA-GARANZIA.md)**, in vigore dal commit di attivazione del 2 dicembre 2026, una persona maggiorenne (18+) che usa realmente il Divertoscopio può, se non è soddisfatta, richiedere **€1 come simbolico indennizzo reputazionale** secondo i termini della fase. Se l'unico motivo dell'insoddisfazione è un contenuto di terzi che non possiamo utilizzare legittimamente, l'euro non è dovuto quando tale limite è stato comunicato prima dell'uso. Gli errori e le promesse non rispettate del Divertoscopio restano coperti, secondo le condizioni. I test precedenti conservano le condizioni originarie.
 
 Dopo l'esperienza esiste **un solo modulo facoltativo**. Tutti possono lasciare feedback senza chiedere denaro. Chi sceglie di richiedere €1 aggiunge nello stesso modulo l'evidenza dell'uso e il metodo/dato necessario al pagamento.
 

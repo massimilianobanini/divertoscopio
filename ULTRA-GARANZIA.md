@@ -1,10 +1,8 @@
 # ULTRA-GARANZIA DEL PREZZO NEGATIVO — TERMINI DEL PUBLIC STRESS TEST V0.3
 
-Versione dei termini: **UGPN-PUBLIC-1.0** — applicabile ai nuovi test iniziati sotto questa versione  
-Stato: **Public Stress Test / sperimentale**  
-Data aggiornamento: **03/10/2026**
-
-**Versione successiva:** [UGPN-PUBLIC-1.1](ULTRA-GARANZIA-1.1.md) contiene il nuovo limite sui contenuti di terzi. Non è ancora applicabile: fino alla data di attivazione indicata nel registro restano in vigore i presenti termini 1.0.
+Versione dei termini: **UGPN-PUBLIC-1.1** — applicabile ai nuovi test iniziati sotto questa versione  
+Stato: **Public Stress Test / sperimentale — ACTIVE**  
+Data di entrata in vigore: **2 dicembre 2026, dal momento della pubblicazione su GitHub del commit di attivazione della versione 1.1 sul ramo main.**
 
 ## In 30 secondi
 
@@ -15,8 +13,9 @@ Data aggiornamento: **03/10/2026**
 - Tutti possono lasciare feedback senza chiedere denaro.
 - Se una persona sceglie nello stesso modulo **“Sì — non sono soddisfatto e voglio richiedere €1”**, aggiunge soltanto una prova dell’uso reale e il metodo/dato necessario al pagamento.
 - Ogni persona fisica può ricevere al massimo **un solo pagamento di €1 nell’intero programma Ultra-Garanzia del Divertoscopio**.
-- Il Public Stress Test ammette al massimo **100 claim qualificati** sotto questi termini. Con payout massimo di €1, l’esposizione economica massima della fase è **€100**.
+- Il Public Stress Test ammette al massimo **100 claim qualificati complessivi nella stessa fase, cumulando 1.0 e 1.1**. Con payout massimo di €1, l’esposizione economica massima della fase è **€100**.
 - Nessun pagamento è automatico: i claim vengono verificati manualmente.
+- L'euro non è dovuto se l'unico motivo dell'insoddisfazione è un limite sui contenuti di terzi, chiaramente comunicato prima dell'uso e dovuto alla mancanza dei diritti necessari. Gli errori e le promesse non rispettate del Divertoscopio restano coperti, secondo le condizioni.
 
 ## 1. Che cos’è
 
@@ -32,7 +31,7 @@ Esposizione teorica massima della fase: **€100**.
 
 ## 2. Chi è coperto
 
-La garanzia **UGPN-PUBLIC-1.0** si applica ai nuovi test iniziati mentre questi termini sono correnti e lo stato pubblico della garanzia risulta **ACTIVE** nel registro.
+La garanzia **UGPN-PUBLIC-1.1** si applica ai nuovi test iniziati mentre questi termini sono correnti e lo stato pubblico della garanzia risulta **ACTIVE** nel registro.
 
 Non serve essere invitati o preregistrati. La persona può arrivare al repository in qualunque modo e provarlo autonomamente.
 
@@ -44,7 +43,7 @@ Nel modulo la persona indica nome e cognome. L’eventuale identificazione tecni
 
 ## 3. Un solo modulo, dopo l’esperienza
 
-Per UGPN-PUBLIC-1.0 non esistono PRE-TEST obbligatori, attivazioni preventive, inviti, slot da prenotare o un Claim Form separato.
+Per UGPN-PUBLIC-1.1 non esistono PRE-TEST obbligatori, attivazioni preventive, inviti, slot da prenotare o un Claim Form separato.
 
 Dopo l’esperienza la persona può compilare un solo modulo:
 
@@ -67,7 +66,7 @@ Feedback e denaro restano separati: un feedback può essere critico o negativo a
 
 ## 4. Requisiti del claim
 
-Per essere qualificabile sotto UGPN-PUBLIC-1.0, il claim deve riguardare una persona che:
+Per essere qualificabile sotto UGPN-PUBLIC-1.1, il claim deve riguardare una persona che:
 
 - abbia almeno 18 anni;
 - abbia usato realmente Divertoscopio in modo sufficiente a formarsi un giudizio personale;
@@ -82,13 +81,25 @@ La soddisfazione resta soggettiva: non è necessario dimostrare oggettivamente c
 
 Un commento testuale negativo non è obbligatorio per ricevere €1 se gli altri requisiti sono verificabili.
 
+### 4-bis. Contenuti di terzi e limiti dei diritti
+
+Il Divertoscopio è uno strumento indipendente. Non promette la disponibilità integrale di manuali, ambientazioni, avventure, regole, personaggi, nomi, illustrazioni o altri contenuti appartenenti a terzi.
+
+Non è qualificabile una richiesta di indennizzo motivata **esclusivamente** dalla mancata disponibilità o dal legittimo rifiuto di fornire, utilizzare o riprodurre uno specifico contenuto di terzi per il quale mancano i diritti o le autorizzazioni necessari, quando tale limite è stato comunicato chiaramente prima dell'uso. Non ogni nome, informazione o meccanica è necessariamente protetto: il limite deve essere effettivamente applicabile al contenuto e all'uso richiesto.
+
+L'esclusione non si applica agli errori del Divertoscopio, alle funzionalità dichiarate ma non funzionanti, alla mancata corretta applicazione delle regole effettivamente supportate, a promesse non rispettate o a qualsiasi altro motivo di insoddisfazione coperto dalla garanzia.
+
+La verifica è manuale e circoscritta. Non è obbligatorio spiegare il motivo dell'insoddisfazione per presentare la richiesta. Solo in presenza di elementi concreti che indicano l'applicabilità dell'esclusione può essere chiesto un chiarimento minimo, senza chiedere copie di materiali protetti. In caso di dubbio sul limite o sull'esclusività del motivo, l'esclusione non si applica; restano validi gli altri requisiti.
+
+Restano impregiudicati i diritti inderogabili previsti dalla legge.
+
 ## 5. Cap dei 100 claim qualificati
 
 Il limite riguarda i **claim qualificati**, non il numero di persone che possono provare il Divertoscopio o lasciare feedback.
 
 - feedback senza richiesta economica: nessun cap della fase;
 - richieste duplicate, incomplete o non qualificabili: non consumano capacità;
-- claim qualificati sotto UGPN-PUBLIC-1.0: massimo **100**.
+- claim qualificati nella stessa fase, cumulando UGPN-PUBLIC-1.0 e 1.1: massimo **100**.
 
 Se più richieste potenzialmente qualificabili arrivano prima dell’aggiornamento operativo che chiude il cap, la priorità è determinata dal **timestamp di invio completo del modulo**.
 
@@ -174,7 +185,7 @@ Lasciare feedback non obbliga a chiedere €1. Chiedere €1 non obbliga a iscri
 
 Ogni test è regolato dai termini correnti al momento in cui viene iniziato e, per il claim, dallo stato della garanzia applicabile alla fase.
 
-**UGPN-PUBLIC-1.0** sostituisce per i nuovi test la procedura **UGPN-PILOT-1.3**. I test realmente iniziati sotto versioni precedenti restano attribuiti ai termini allora applicabili.
+**UGPN-PUBLIC-1.1** si applica esclusivamente ai test iniziati dalla pubblicazione del commit di attivazione del 2 dicembre 2026 sul ramo main, come indicato nel registro pubblico. Il modulo unico già disponibile continua a raccogliere le richieste; la versione applicabile si verifica manualmente secondo il momento di inizio del test e le informazioni comunicate prima dell'uso. I test iniziati prima restano disciplinati da UGPN-PUBLIC-1.0 (o dalla precedente versione effettivamente applicabile), consultabile nell'[archivio della versione 1.0](https://github.com/massimilianobanini/divertoscopio/blob/4f9ae75564abd16d68fac6b1aee4a51d5730f89a/ULTRA-GARANZIA.md). Nessuna nuova esclusione retroattiva. Il cap di 100 richieste qualificate e il fondo nominale di €100 della stessa fase sono cumulativi fra 1.0 e 1.1, senza azzeramento di richieste, pagamenti, priorità o limite per persona.
 
 ## 14. Natura dell’Ultra-Garanzia e note legali
 
@@ -190,6 +201,6 @@ L’apertura pubblica aumenta la scala rispetto al precedente Closed Pilot: qual
 
 L’antifrode può essere complesso dietro le quinte; il claim non deve essere burocratico per chi prova il prodotto.
 
-Per UGPN-PUBLIC-1.0 il principio operativo è:
+Per UGPN-PUBLIC-1.1 il principio operativo è:
 
 **GIOCA → UN SOLO MODULO → FEEDBACK → EVENTUALE €1 → FINE.**

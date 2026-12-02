@@ -17,7 +17,7 @@ IN 20 SECONDI
 - **Gratis e aperto:** il Divertoscopio non richiede un proprio abbonamento.  
 - **Master-friendly:** se hai già un Master, il Divertoscopio vuole aiutarlo a preparare, diagnosticare problemi e ridurre lavoro inutile, non sostituirlo.  
 - **Niente conversione forzata all’AI:** se il tuo tavolo funziona bene senza AI e non la vuoi, non c’è niente da sostituire. Il Divertoscopio serve quando l’AI può togliere un ostacolo reale.  
-- **Ultra-Garanzia nel Public Stress Test:** chiunque può provare autonomamente il repository; una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere €1 secondo i termini correnti, fino al cap di 100 claim qualificati.
+- **Ultra-Garanzia nel Public Stress Test:** chiunque può provare autonomamente il repository; una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere €1 secondo i termini correnti, fino al cap di 100 claim qualificati. Se l'unico motivo dell'insoddisfazione è un contenuto di terzi che non possiamo utilizzare legittimamente, l'euro non è dovuto quando tale limite è stato comunicato prima dell'uso. Gli errori e le promesse non rispettate del Divertoscopio restano coperti, secondo le condizioni.
 
 SUPPORTO PIATTAFORME  
 La versione pubblica corrente è **supportata solo su ChatGPT**.

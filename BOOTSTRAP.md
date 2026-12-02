@@ -138,7 +138,7 @@ Se sei un Master, non deve creare tutto al posto tuo. Puoi usarlo come secondo p
 - “Ho due ore per preparare: su cosa vale davvero la pena lavorare?”
 - “Ieri questa parte non ha funzionato: cosa posso provare di diverso?”
 
-L'idea è usare l'AI dove è utile senza togliere al Master e ai giocatori le parti che vogliono tenere per sé. Il Divertoscopio è gratuito e open source: **non vende crediti o pacchetti di turni** per giocare o ricevere aiuto come Master. ChatGPT ha piani e limiti propri, quindi non è promessa una partita infinita o senza interruzioni. Nel Public Stress Test corrente, una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere €1 secondo i termini dell'Ultra-Garanzia, fino al cap pubblico corrente.
+L'idea è usare l'AI dove è utile senza togliere al Master e ai giocatori le parti che vogliono tenere per sé. Il Divertoscopio è gratuito e open source: **non vende crediti o pacchetti di turni** per giocare o ricevere aiuto come Master. ChatGPT ha piani e limiti propri, quindi non è promessa una partita infinita o senza interruzioni. Nel Public Stress Test corrente, una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere €1 secondo i termini dell'Ultra-Garanzia, fino al cap pubblico corrente. Se l'unico motivo dell'insoddisfazione è un contenuto di terzi che non possiamo utilizzare legittimamente, l'euro non è dovuto quando tale limite è stato comunicato prima dell'uso. Gli errori e le promesse non rispettate del Divertoscopio restano coperti, secondo le condizioni.
 
 Poi offri soltanto:
 1 — Provarlo come giocatore  

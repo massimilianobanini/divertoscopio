@@ -8,7 +8,7 @@ Misurare se il Divertoscopio produce realmente **divertimento**, **voglia volont
 
 **ASK ONLY WHAT CANNOT BE OBSERVED.**
 
-Per i nuovi test del Public Stress Test V0.3 / V0.4 Candidate / **UGPN-PUBLIC-1.0**, chi vuole lasciare feedback usa **un solo modulo user-facing**. Non duplicare prima in chat FUN, Desire to Return, Best Thing o Main Change.
+Per i nuovi test del Public Stress Test V0.3 / V0.4 Candidate / **UGPN-PUBLIC-1.1**, chi vuole lasciare feedback usa **un solo modulo user-facing**. Non duplicare prima in chat FUN, Desire to Return, Best Thing o Main Change.
 
 Non servono invito, preregistrazione, PRE-TEST, Slot ID o Pilot ID.
 
@@ -122,7 +122,7 @@ Quando la chat è disponibile, contare o stimare separatamente:
 - reindirizzamenti verso la fonte/modulo;
 - altri interventi in cui il giocatore diventa di fatto hidden GM/debugger.
 
-## Ultra-Garanzia — UGPN-PUBLIC-1.0
+## Ultra-Garanzia — UGPN-PUBLIC-1.1
 
 Feedback e richiesta economica sono metriche diverse.
 
@@ -131,7 +131,7 @@ Campi interni utili:
 - evidence_verified = YES / NO / PARTIAL;
 - lifetime_payout_check;
 - claim_qualified;
-- versione delle condizioni applicabile al test; soltanto dopo l'attivazione di UGPN-PUBLIC-1.1, verifica umana della sezione 4-bis quando pertinente. Nessuna esclusione retroattiva, nessuna decisione automatica; cap unico cumulativo fra le due versioni;
+- versione delle condizioni applicabile al test; per i test iniziati sotto UGPN-PUBLIC-1.1, verifica umana della sezione 4-bis quando pertinente. Nessuna esclusione retroattiva, nessuna decisione automatica; cap unico cumulativo fra le due versioni;
 - qualified_claim_cap_position;
 - payout_status;
 - correction_burden quando il transcript lo consente.
@@ -143,7 +143,7 @@ Interpretazione:
 - un dry-run interno ≠ claim reale;
 - transcript/evidenza richiesta soltanto nel ramo €1 o condivisa volontariamente per ricerca.
 
-Per UGPN-PUBLIC-1.0:
+Per UGPN-PUBLIC-1.1 (dal commit di attivazione del 02/12/2026; i test precedenti conservano i termini originari):
 - non serve appartenenza a una lista di invitati;
 - il feedback resta aperto;
 - l’Ultra-Garanzia ammette massimo **100 claim qualificati**;
@@ -198,7 +198,7 @@ Fra i failure da classificare quando osservati:
 
 Versione prodotto corrente: **Public Stress Test V0.3**.  
 Runtime del Public Stress Test corrente: **baseline V0.3.2 + delta V0.3.3–V0.3.6 + RUNTIME-V0.4-CANDIDATE + V0.4-CANDIDATE**. **IMPLEMENTED ≠ VALIDATED. Il questionario pubblico resta unico.**  
-Termini correnti per i nuovi test: **UGPN-PUBLIC-1.0**.
+Termini correnti per i nuovi test: **UGPN-PUBLIC-1.1**.
 
 I test iniziati sotto termini precedenti restano attribuiti alla versione allora applicabile.
 

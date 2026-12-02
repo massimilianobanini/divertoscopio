@@ -1,10 +1,10 @@
 # Registro pubblico — Ultra-Garanzia del Prezzo Negativo
 
 **Public Stress Test V0.3 / V0.4 Candidate**  
-Ultimo aggiornamento: **03/10/2026**  
-Termini correnti per i nuovi test: **UGPN-PUBLIC-1.0**
+Ultimo aggiornamento dei termini: **02/12/2026**  
+Termini correnti per i nuovi test: **UGPN-PUBLIC-1.1**
 
-**Stato operativo: ACTIVE — UGPN-PUBLIC-1.0.** Il final gate backend è stato superato il 03/10/2026; i nuovi test possono maturare claim secondo i termini correnti e fino al cap previsto.
+**Stato della garanzia: ACTIVE — UGPN-PUBLIC-1.1.** Decorrenza: dalla pubblicazione del commit di attivazione del 02/12/2026 sul ramo main. I test precedenti conservano la versione applicabile al loro inizio. Le richieste continuano a essere verificate manualmente, anche per la versione applicabile e l'esclusione circoscritta della sezione 4-bis. Il test backend del 03/10/2026 riguardava la versione 1.0; non costituisce una nuova validazione tecnica della 1.1.
 
 Il repository GitHub è pubblico. Non serve invito o preregistrazione per provare il Divertoscopio.
 
@@ -20,12 +20,14 @@ Con il Public Stress Test **ACTIVE**:
 - non servono PRE-TEST, opt-in preventivi, Slot ID o Claim Form separati;
 - chi vuole soltanto lasciare feedback sceglie **No** alla richiesta da €1 e conclude;
 - chi non è soddisfatto e vuole richiedere €1 sceglie **Sì** e, nello stesso modulo, aggiunge evidenza dell’uso e metodo/dato di pagamento;
-- l’Ultra-Garanzia ammette al massimo **100 claim qualificati** sotto UGPN-PUBLIC-1.0;
+- l’Ultra-Garanzia ammette al massimo **100 claim qualificati** complessivi nella stessa fase, cumulando UGPN-PUBLIC-1.0 e 1.1;
 - ogni persona fisica può ricevere al massimo **un solo payout da €1 nell’intero programma**.
 
 ## Stato economico della fase
 
-| Voce | Stato corrente |
+Ultimi dati economici pubblicati: 03/10/2026. La modifica delle condizioni del 02/12/2026 non azzera né aggiorna i contatori economici; il limite resta cumulativo.
+
+| Voce | Ultimo dato pubblicato |
 |---|---:|
 | Fondo nominale | €100 |
 | Claim qualificati massimi — Public Stress Test | 100 |
@@ -35,7 +37,7 @@ Con il Public Stress Test **ACTIVE**:
 | Payout eseguiti | €0 |
 | Claim qualificati non ancora pagati | €0 |
 | Richieste reali UGPN-PUBLIC-1.0 ricevute | 0 |
-| Stato | **ACTIVE — UGPN-PUBLIC-1.0** |
+| Stato dei termini | **ACTIVE — UGPN-PUBLIC-1.1** (02/12/2026) |
 
 I dry-run interni e i test tecnici non vengono conteggiati come claim reali.
 
@@ -49,7 +51,7 @@ Non esiste un cap al numero di persone che possono provare il repository o lasci
 
 ## Richieste accolte
 
-Nessuna richiesta reale accolta al momento sotto UGPN-PUBLIC-1.0.
+Nessuna richiesta reale accolta risultava nell'ultimo aggiornamento economico del 03/10/2026. Il cambio di versione non costituisce una nuova rilevazione delle richieste.
 
 Quando arriveranno richieste valide, potranno essere registrate in forma anonima o pseudonima con informazioni come:
 
@@ -59,7 +61,7 @@ Non vengono pubblicati email, destinazioni di pagamento, transcript/chat, shared
 
 ## Cap e chiusura
 
-La fase prevede al massimo **100 claim qualificati**.
+La fase prevede al massimo **100 claim qualificati complessivi**, cumulando le versioni 1.0 e 1.1; nessun azzeramento del fondo, della capacità, della priorità o dei pagamenti.
 
 Richieste duplicate, incomplete o non qualificabili non consumano capacità. Se più richieste potenzialmente qualificabili arrivano prima dell’aggiornamento che chiude il cap, la priorità segue il timestamp di invio completo del modulo.
 
@@ -75,4 +77,4 @@ Se emerge un abuso sistematico, una vulnerabilità tecnica, un problema normativ
 
 Una sospensione futura non cancella retroattivamente un claim già qualificato o validamente maturato sotto i termini applicabili.
 
-Per le condizioni complete vedi ULTRA-GARANZIA.md. Per il trattamento dei dati vedi PRIVACY.md.
+Per le condizioni complete vedi [ULTRA-GARANZIA.md](ULTRA-GARANZIA.md); per i test precedenti consulta [UGPN-PUBLIC-1.0](https://github.com/massimilianobanini/divertoscopio/blob/4f9ae75564abd16d68fac6b1aee4a51d5730f89a/ULTRA-GARANZIA.md). Per il trattamento dei dati vedi PRIVACY.md.

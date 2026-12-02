@@ -1,6 +1,6 @@
 # INFORMATIVA PRIVACY — DIVERTOSCOPIO PUBLIC STRESS TEST V0.3
 
-Versione operativa: **UGPN-PUBLIC-1.0 / modulo unico**  
+Versione operativa: **UGPN-PUBLIC-1.1 / modulo unico**  
 Data aggiornamento: **02/10/2026**  
 Contatto privacy/progetto: **massimiliano.banini@yahoo.it**
 
@@ -91,7 +91,7 @@ L’evidenza può essere usata per:
 
 ## 4. Identità e anti-duplicazione
 
-Non esiste più un requisito di appartenenza a una lista di invitati per UGPN-PUBLIC-1.0.
+Non esiste più un requisito di appartenenza a una lista di invitati per UGPN-PUBLIC-1.1.
 
 Il modulo non chiede di conoscere Pilot ID, Slot ID o Claim ID.
 
@@ -166,11 +166,11 @@ Nei limiti previsti dal GDPR puoi chiedere accesso, rettifica, cancellazione, li
 
 Puoi proporre reclamo al Garante o all’autorità competente.
 
-Le decisioni di qualificazione/pagamento vengono revisionate da una persona. Solo dopo l'entrata in vigore di UGPN-PUBLIC-1.1, per i test soggetti a tale versione può essere registrata la versione applicabile e, solo se necessario, una motivazione minima della verifica del limite sui diritti di terzi. Nessun nuovo obbligo di motivazione o richiesta di manuali.
+Le decisioni di qualificazione/pagamento vengono revisionate da una persona. Per i test soggetti a UGPN-PUBLIC-1.1 (dal commit di attivazione del 02/12/2026) può essere registrata la versione applicabile e, solo se necessario, una motivazione minima della verifica del limite sui diritti di terzi. Nessun nuovo obbligo di motivazione o richiesta di manuali.
 
 ## 12. Accountability e riesame
 
-UGPN-PUBLIC-1.0 mantiene il principio di minima frizione del precedente pilot:
+UGPN-PUBLIC-1.1 mantiene il principio di minima frizione del precedente pilot:
 - nessun PRE-TEST obbligatorio;
 - nessun opt-in economico pre-use;
 - nessun invito o slot visibile da attivare;

@@ -40,7 +40,20 @@ assert sum(1 for line in fallback.splitlines() if line.startswith("|") and "adap
 assert "## STATO PUBBLICO ATTUALE" in read("KNOWN-LIMITATIONS.md")
 current=("README.md","BOOTSTRAP.md","START-HERE.md","KNOWN-LIMITATIONS.md","RUNTIME-HOTFIX-V0.3.2.md","core/CORE.md","player/PLAYER.md","master/MASTER.md","protocols/PROTOCOLS.md","SYSTEM-SUPPORT.md","index.html")
 assert all("V0.5.1" in read(p) for p in current)
-assert "V0.5.1" in read("START-HERE-ONLINE.md")
+online=read("START-HERE-ONLINE.md")
+assert "V0.5.1" in online
+assert "Questo file resta il contratto completo" not in online
+assert "i percorsi fallback contenuti in questo file" not in online
+assert "riportata qui sotto soltanto" not in online
+assert "<!-- ROUTING-SNAPSHOT-BEGIN -->" not in online
+assert "FALLBACK CORE MINIMO — USA QUESTO" not in online
+def fast_menu(s):
+    match=re.search(r"“\*\*GIOCA SUBITO\*\*[\s\S]*?cambiamo\*\*.”",s)
+    assert match, "Schermata canonica assente"
+    return match.group(0)
+assert fast_menu(read("BOOTSTRAP.md"))==fast_menu(start)==fast_menu(online)
+assert "START-HERE-ONLINE.md" in read("README.md").split("-->")[0]
+assert "Design Lab" in read("BOOTSTRAP.md") and "Design Lab" in start
 subprocess.run([sys.executable,str(ROOT/"tools/build_online_start.py"),"--check"],check=True)
 paths=set()
 for name in current+("START-HERE-ONLINE.md","modules/PEE.md"):

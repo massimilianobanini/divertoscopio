@@ -55,7 +55,7 @@ Non devi scegliere tutto adesso: puoi modificare e personalizzare l'esperienza a
 
 Questa risposta è deterministica. Non serve conoscere ancora sistema, personaggio, ambientazione o regole.
 
-Quando l'utente sceglie **1 — GIOCA SUBITO** o scrive esplicitamente **«Gioca subito»**, mostra **sempre subito il PASSO 3** qui sotto, copiando la schermata **esattamente** senza caricare altri file, anche in presenza di preferenze già espresse. Solo dopo la risposta alle sei voci (anche incompleta) o «Scegli tutto tu» **APRI IL GATE** e passa al PLAY con START-HERE, runtime, CORE, PLAYER e l'adapter pertinente. Quando l'utente sceglie **2 — PERSONALIZZA PRIMA** o **3 — PERSONALIZZA A FONDO**, APRI IL GATE come prima. Non introdurre una seconda conferma.
+Quando l'utente sceglie **1 — GIOCA SUBITO** o scrive esplicitamente **«Gioca subito»**, mostra **sempre subito il PASSO 3** qui sotto, copiando la schermata **esattamente** senza caricare altri file, anche in presenza di preferenze già espresse. Solo dopo la risposta alle sei voci (anche incompleta) o «Scegli tutto tu» **APRI IL GATE** e passa al PLAY con START-HERE-ONLINE (START-HERE completo se necessario), runtime, CORE, PLAYER e l'adapter pertinente. Quando l'utente sceglie **2 — PERSONALIZZA PRIMA** o **3 — PERSONALIZZA A FONDO**, APRI IL GATE come prima. Non introdurre una seconda conferma.
 
 ## PASSO 3 — GIOCA SUBITO: SCHERMATA CANONICA IMMUTABILE
 

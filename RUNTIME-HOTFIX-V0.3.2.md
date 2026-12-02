@@ -40,7 +40,7 @@ Se riesci a leggere `START-HERE.md` o questo router ma **non riesci a caricare u
 Dopo i file disponibili o il relativo fallback, continua con il normale ordine di consultazione previsto da `START-HERE.md`.
 ## SYSTEM ADAPTER ROUTING
 
-Dopo il gate e prima di applicare regole specifiche, consulta una sola volta il registro operativo `SYSTEM-SUPPORT.md`, riusandolo se già disponibile. Seleziona un solo percorso ammesso per sistema ed edizione. Usa il fallback di START-HERE se il registro non è leggibile; non importare adapter simili o privati, non inventare disponibilità. Un sistema non ammesso segue Unknown System Discovery secondo CORE 9.
+Dopo il gate e prima di applicare regole specifiche, consulta una sola volta il registro operativo `SYSTEM-SUPPORT.md`, riusandolo se già disponibile. Seleziona un solo sistema ammesso per edizione; Brancalonia usa anche la base D&D 2014 prescritta e Family & Mixed Age è un overlay, non un sistema alternativo. Usa il fallback di START-HERE se il registro non è leggibile; non importare adapter simili o privati, non inventare disponibilità. Un sistema non ammesso segue Unknown System Discovery secondo CORE 9.
 
 Quando `active_system` è noto, riusa il registro `SYSTEM-SUPPORT.md` appena consultato (senza rilettura). Nel primo messaggio successivo alla scelta del sistema mostra una sola volta il box canonico di supporto. Se la confidence non è verificabile o il sistema non compare nella matrice, usa **non valutata** e non inventare percentuali. Non ripetere il box a ogni turno.
 

@@ -1,6 +1,6 @@
 # Divertoscopio — FAST BOOTSTRAP
 
-Stato: **ACTIVE — Public Stress Test V0.3 / V0.4 Candidate**
+Stato: **Public Stress Test V0.5.1 — consolidamento sperimentale**
 
 Scopo: portare l'utente dal link (anche senza “Iniziamo”, se privo di altre richieste) al primo intento realmente utile con il minimo attrito possibile.
 
@@ -124,7 +124,7 @@ Per la prima richiesta generica “Informazioni”, non caricare ancora MANIFEST
 
 ### In 30 secondi
 
-«GDR semplice» significa meno complicazioni per giocare e preparare con GDR da tavolo esistenti, non inventare o riscrivere un regolamento. Il Divertoscopio è uno strumento, non un gioco autonomo.
+«GDR semplice» significa meno complicazioni per giocare e preparare con GDR da tavolo esistenti, senza riscriverne automaticamente le regole. Il Divertoscopio è uno strumento, non un gioco autonomo. Se vuoi progettare un GDR originale, il percorso Master offre anche il Design Lab facoltativo.
 
 Il Divertoscopio usa l’AI per aiutarti a **giocare** oppure a **preparare e migliorare le tue partite come Master**.
 
@@ -161,7 +161,7 @@ Quando il gate è aperto per un percorso PLAYER/MASTER:
 2. carica `RUNTIME-HOTFIX-V0.3.2.md` e la catena runtime richiesta;
 3. consulta CORE;
 4. consulta **solo** PLAYER oppure MASTER, secondo il percorso;
-5. carica toolbox, Library, protocolli, adapter e `SYSTEM-SUPPORT.md` soltanto quando pertinenti.
+5. per il gioco o una richiesta di regole, consulta una sola volta `SYSTEM-SUPPORT.md` prima dell'adapter; carica toolbox, Library, protocolli e moduli solo quando pertinenti. Brancalonia richiede anche la base D&D 2014; Family & Mixed Age è un overlay, non un secondo sistema.
 
 Se l'utente ha già fornito abbastanza informazioni in un unico messaggio — per esempio “Iniziamo, sono un Master, devo risolvere un combattimento troppo lento in D&D 5e 2014” — salta i menu intermedi, considera il gate già aperto e carica direttamente ciò che serve.
 

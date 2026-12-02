@@ -19,7 +19,7 @@ Una segnalazione non viene trattata né come automaticamente fondata né come in
 | Condizioni economiche dell'Ultra-Garanzia | [ULTRA-GARANZIA.md](ULTRA-GARANZIA.md) |
 | Limiti tecnici dichiarati | [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md) |
 
-**Questioni circoscritte:** un dubbio su un contenuto o un adapter non significa automaticamente che l'intero framework sia privo di diritti di distribuzione. Le verifiche specifiche già dichiarate per **Daggerheart/DPCGL 2.0** restano riportate nelle notice; questa sintesi non ne cambia il contenuto.
+**Questioni circoscritte:** un dubbio su un contenuto o un adapter non significa automaticamente che l'intero framework sia privo di diritti di distribuzione. Per ciascun sistema si applicano le condizioni e le attribuzioni riportate nelle relative notice.
 
 ## Controllo operativo prima di ogni iniziativa pubblica o sponsorizzata
 
@@ -179,7 +179,7 @@ Se qualcuno contesta l'uso di un GDR, una regola o una fonte:
 5. non riprodurre ulteriore materiale proprietario solo per “dimostrare” la questione;
 6. se il problema è limitato a un asset/testo/adattatore, considera prima una correzione o isolamento mirato, non la cancellazione dell'intero framework.
 
-Per SRD 5.1 e SRD 5.2.1, consulta `THIRD-PARTY-NOTICES.md` e gli adapter relativi; non presumere che le licenze coprano automaticamente ogni contenuto D&D o Wizards. Per Daggerheart, verifica anche che il formato e l'uso dei marchi siano compatibili con i termini DPCGL 2.0: il relativo chiarimento giuridico è ancora aperto.
+Per SRD 5.1 e SRD 5.2.1, consulta `THIRD-PARTY-NOTICES.md` e gli adapter relativi; non presumere che le licenze coprano automaticamente ogni contenuto D&D o Wizards. Per Daggerheart, applica le condizioni della DPCGL 2.0 relative ai materiali, ai formati di distribuzione e all'uso dei marchi, come indicato nelle Third-Party Notices.
 
 ## Marchi / brand / affiliazione
 

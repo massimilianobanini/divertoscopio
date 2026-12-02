@@ -1,7 +1,7 @@
 DIVERTOSCOPIO  
 INIZIA QUI — SE STAI PROVANDO IL DIVERTOSCOPIO
 
-**FAST BOOTSTRAP:** quando GitHub è accessibile, il primo file operativo è `BOOTSTRAP.md`. Fino al GATE DI RAGIONAMENTO non pre-caricare questo documento né la catena runtime. Questo file resta il contratto completo post-gate e il fallback autosufficiente quando il repository non è leggibile.
+**FAST BOOTSTRAP:** quando GitHub è accessibile, il primo file operativo è `BOOTSTRAP.md`. Fino al GATE DI RAGIONAMENTO non pre-caricare questo documento né la catena runtime. Questo file resta il contratto completo e il fallback autosufficiente. Quando GitHub è accessibile, dopo il gate usa la copia operativa generata `START-HERE-ONLINE.md`; recupera questo documento completo se manca un contratto o il registro.
 
 Non devi studiare questo documento. È scritto soprattutto per l’intelligenza artificiale.
 
@@ -361,7 +361,7 @@ STRUTTURA PUBBLICA SU GITHUB
 
 ORDINE DI CONSULTAZIONE QUANDO GITHUB È ACCESSIBILE  
 0. **PRIMA DEL GATE: `BOOTSTRAP.md` soltanto.** Non pre-caricare runtime, CORE, MASTER, PLAYER, adapter, toolbox o protocolli.  
-1. DOPO IL GATE: START-HERE  
+1. DOPO IL GATE: START-HERE-ONLINE (copia operativa); START-HERE completo solo per fallback, informazioni pertinenti o se la copia operativa non è disponibile.  
 2. RUNTIME-HOTFIX-V0.3.2 — router: carica la baseline V0.3.2, i delta V0.3.3–V0.3.6, `RUNTIME-V0.4-CANDIDATE.md` e il contratto V0.4 richiesto  
 3. CORE  
 4. MASTER oppure PLAYER  

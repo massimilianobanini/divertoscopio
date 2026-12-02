@@ -19,7 +19,7 @@ Il **GATE DI RAGIONAMENTO** si apre quando l'utente ha espresso il primo intento
 - MASTER: descrive un problema/obiettivo concreto oppure sceglie una categoria di lavoro;
 - INFORMAZIONI: chiede un approfondimento specifico oltre alla sintesi breve disponibile qui.
 
-Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
+Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`, usando `START-HERE-ONLINE.md` come copia operativa per PLAYER/MASTER quando accessibile. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
 
 ## PASSO 1 — SOLO URL GITHUB / “INIZIAMO” / “AIUTAMI”
 
@@ -157,7 +157,7 @@ Per una **sola domanda informativa** (inclusa l'Ultra-Garanzia), consulta `START
 
 Quando il gate è aperto per un percorso PLAYER/MASTER:
 
-1. consulta `START-HERE.md`;
+1. consulta `START-HERE-ONLINE.md` (copia operativa generata da START-HERE); se non è accessibile o manca un contratto richiesto, consulta `START-HERE.md` completo;
 2. carica `RUNTIME-HOTFIX-V0.3.2.md` e la catena runtime richiesta;
 3. consulta CORE;
 4. consulta **solo** PLAYER oppure MASTER, secondo il percorso;

@@ -1,0 +1,12 @@
+# Test di regressione V0.5.1
+
+Dalla radice del repository, con Python 3 e senza dipendenze esterne:
+
+```sh
+python tests/test_pee_regression.py
+python tests/test_release.py
+```
+
+Il primo script esegue 428 casi: 28 casi mirati, 100 generazioni con semi distinti e 300 scenari con due gruppi. Termina con codice non zero in caso di fallimento. Il secondo controlla registro, alias, collegamenti locali, versione, indice Brancalonia e sincronizzazione della copia operativa. Per rigenerare la copia: `python tools/build_online_start.py`.
+
+Questi controlli deterministici non misurano il comportamento di ChatGPT, la latenza, la correttezza RAW completa o il divertimento umano. Non aumentano automaticamente le confidence pubbliche. Non eseguire Python con `-O`: gli assert della suite devono essere attivi.

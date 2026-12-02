@@ -14,7 +14,7 @@ Questo file è il registro canonico delle percentuali e dei percorsi effettivi. 
 
 > **Confidence convenzionale di supporto, non probabilità statistica, copertura integrale delle regole o garanzia di divertimento. D&D 2014 conserva 85% in virtù anche dei test umani; D&D 2024 e Daggerheart mantengono 65% come stima convenzionale storica, non come prova di actual play.**
 
-## Registro di routing dei profili V0.5
+## Registro di routing dei profili V0.5.1
 
 Questa tabella è canonica. Il percorso identificato non equivale automaticamente a compatibilità RAW. Gli stati NC_SA indicano moduli sperimentali con licenza locale e destinazione non commerciale; SCELTA_ALTERNATIVA non autorizza passaggio silenzioso ad altro gioco. I profili nuovi sono sperimentali e non ancora validati in actual play indipendente. Solo i tre sistemi già pubblici mantengono le percentuali storiche; per gli altri mostra «non valutata» finché non superano i gate previsti.
 
@@ -110,4 +110,6 @@ Per l’elenco leggibile dei profili e limiti: [Catalogo GDR](CATALOGO-GDR.md). 
 - INDIPENDENTE_ASSISTITO / AUSILIO_ASSISTITO: procedure originali circoscritte; recupera solo fonti lecite o risultati umani quando manca un dato.
 - ASSISTITO_FISICO / FACILITATORE: artefatti, timer e partecipanti reali sono autorità esterne; non fingere di osservarli.
 - SCELTA_ALTERNATIVA: esplicita la differenza; non sostituire automaticamente il gioco richiesto. ORIGINALE: usa soltanto il suo regolamento.
-Quando si sceglie un profilo con limiti materiali, mostra una sola volta il messaggio Master → Giocatore del profilo insieme al box di supporto. Non aggiungere un menu globale, non imporre caricamenti, non ripetere in partita. Un'edizione esplicita incompatibile segue Unknown System Discovery; un nome ambiguo come Dungeonslayers senza versione richiede una sola scelta. Per Lex Arcana chiedi classico/V se non indicato. Se il registro non è leggibile, restano solo i fallback storici espliciti.
+Routing: normalizza maiuscole/minuscole, accenti e spazi; confronta il nome/alias completo e l'edizione dichiarata, non semplici sottostringhe. Un alias più generale (es. D&D) non prevale sull'edizione esplicita (es. D&D 2024). Un nome ambiguo, una richiesta con due sistemi concorrenti o un'edizione non ammessa non autorizzano una scelta silenziosa. Family & Mixed Age resta un overlay e Brancalonia usa esplicitamente D&D 2014 come base.
+
+Quando si sceglie un profilo con limiti materiali, mostra una sola volta il messaggio Master → Giocatore del profilo insieme al box di supporto. Non aggiungere un menu globale, non imporre caricamenti, non ripetere in partita. Un'edizione esplicita incompatibile segue Unknown System Discovery; un nome ambiguo come Dungeonslayers senza versione richiede una sola scelta. Per Lex Arcana chiedi classico/V se non indicato. Se il registro non è leggibile, usa la fotografia dei 33 percorsi in START-HERE, senza presumere che i file siano leggibili o assegnare confidence non verificabili.

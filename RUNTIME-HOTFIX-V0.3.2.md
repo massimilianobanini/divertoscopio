@@ -1,6 +1,6 @@
-# Divertoscopio — Runtime Hotfix Router V0.3
+# Divertoscopio — Runtime Router V0.5.1
 
-Questo file mantiene compatibilità con `START-HERE.md`, che nel Public Stress Test V0.3 punta a `RUNTIME-HOTFIX-V0.3.2.md`.
+Questo file mantiene il nome storico per compatibilità con i link e governa il Public Stress Test V0.5.1.
 
 ## LOAD GATE
 
@@ -20,9 +20,9 @@ Se questo file è stato aperto prima del gate, non continuare a leggere la caten
 6. `RUNTIME-V0.4-CANDIDATE.md` — entrypoint delle capacità candidate V0.4;
 7. `V0.4-CANDIDATE.md` — contratto operativo completo delle 10 capacità principali + 4 supplemental research-only. **Non considerare V0.4 caricata finché non hai letto anche questo file.**
 
-**VELOCITÀ POST-CONFIGURAZIONE:** solo dopo la risposta alle impostazioni, se gli strumenti permettono letture multiple nella stessa chiamata, è consentito recuperare i file indipendenti del runtime **in parallelo**, applicandoli comunque nell'ordine di precedenza sotto indicato. Non recuperare due volte un documento già disponibile nel contesto e non leggere più adapter di sistema: recupera soltanto quello scelto o predefinito. Non sacrificare l'integrità delle regole per risparmiare tempo. Non aggiungere una nuova schermata di conferma: dopo la configurazione vai alla prima scena giocabile.
+**VELOCITÀ POST-CONFIGURAZIONE:** solo dopo la risposta alle impostazioni, se gli strumenti permettono letture multiple nella stessa chiamata, è consentito recuperare i file indipendenti del runtime **in parallelo**, applicandoli comunque nell'ordine di precedenza sotto indicato. Non recuperare due volte un documento già disponibile nel contesto; per PLAYER/MASTER usa START-HERE-ONLINE come copia operativa se accessibile. I blocchi di fallback CORE e routing sono mantenuti nel solo START-HERE completo: recuperali se manca il contratto richiesto o il registro; non usare un estratto come se fosse autosufficiente. Recupera soltanto l'adapter scelto o predefinito; per Brancalonia recupera anche la base D&D 2014 prescritta, e per Family & Mixed Age soltanto l'overlay necessario. Non caricare due edizioni incompatibili. Non sacrificare l'integrità delle regole per risparmiare tempo. Non aggiungere una nuova schermata di conferma: dopo la configurazione vai alla prima scena giocabile.
 
-Non saltare il file BASE **per i percorsi che richiedono il runtime completo**. L'eccezione FAST LIVE non richiede il runtime. Ogni delta successivo prevale soltanto sui punti trattati: V0.4-CANDIDATE-CONTRACT > V0.3.6 > V0.3.5 > V0.3.4 > V0.3.3 > BASE nello scope pertinente. Il contratto CORE 9 (fonti U/O/S, edizione e privacy) e il suo fallback START-HERE valgono anche per lookup, eccezioni FAST LIVE e adapter; nessun hotfix autorizza nuove fonti, upload obbligatori o ruling non concordate. Le procedure meccaniche specifiche restano dell'adapter attivo.
+Non saltare il file BASE **per i percorsi che richiedono il runtime completo**. L'eccezione FAST LIVE non richiede il runtime. Ogni delta successivo prevale soltanto sui punti trattati: V0.4-CANDIDATE-CONTRACT > V0.3.6 > V0.3.5 > V0.3.4 > V0.3.3 > BASE nello scope pertinente. Le revisioni V0.5/V0.5.1 nei contratti correnti CORE, PLAYER/MASTER e PROTOCOLS prevalgono sui delta storici soltanto nello scope esplicitamente aggiornato (risoluzione/stato, Learn by Playing, infobox, cultura, Design Lab, fonti e routing); il resto dei contratti storici rimane attivo. Non usare questa precedenza per annullare consenso, sicurezza, proprietà intellettuale o regole accertate dell'adapter. In caso di conflitto materiale non risolto, sospendi soltanto la decisione interessata e chiedi il minimo chiarimento. Il contratto CORE 9 (fonti U/O/S, edizione e privacy) e il suo fallback START-HERE valgono anche per lookup, eccezioni FAST LIVE e adapter; nessun hotfix autorizza nuove fonti, upload obbligatori o ruling non concordate. Le procedure meccaniche specifiche restano dell'adapter attivo.
 
 ## FAIL-SOFT SU ACCESSO PARZIALE
 
@@ -40,9 +40,9 @@ Se riesci a leggere `START-HERE.md` o questo router ma **non riesci a caricare u
 Dopo i file disponibili o il relativo fallback, continua con il normale ordine di consultazione previsto da `START-HERE.md`.
 ## SYSTEM ADAPTER ROUTING
 
-Dopo il gate e prima di applicare regole specifiche, consulta una sola volta il registro operativo `SYSTEM-SUPPORT.md`, riusandolo se già disponibile. Seleziona un solo percorso ammesso per sistema ed edizione. Usa il fallback di START-HERE se il registro non è leggibile; non importare adapter simili o privati, non inventare disponibilità. Un sistema non ammesso segue Unknown System Discovery secondo CORE 9.
+Dopo il gate e prima di applicare regole specifiche, consulta una sola volta il registro operativo `SYSTEM-SUPPORT.md`, riusandolo se già disponibile. Seleziona un solo sistema ammesso per edizione; Brancalonia usa anche la base D&D 2014 prescritta e Family & Mixed Age è un overlay, non un sistema alternativo. Usa il fallback di START-HERE se il registro non è leggibile; non importare adapter simili o privati, non inventare disponibilità. Un sistema non ammesso segue Unknown System Discovery secondo CORE 9.
 
-Quando `active_system` è noto, riusa il registro `SYSTEM-SUPPORT.md` appena consultato (senza rilettura). Nel primo messaggio successivo alla scelta del sistema mostra una sola volta il box canonico di supporto. Se il sistema non compare nella matrice, usa **non valutata** e non inventare percentuali. Non ripetere il box a ogni turno.
+Quando `active_system` è noto, riusa il registro `SYSTEM-SUPPORT.md` appena consultato (senza rilettura). Nel primo messaggio successivo alla scelta del sistema mostra una sola volta il box canonico di supporto. Se la confidence non è verificabile o il sistema non compare nella matrice, usa **non valutata** e non inventare percentuali. Non ripetere il box a ogni turno.
 
 Se l’utente ha già indicato il sistema, non chiederglielo di nuovo. Un adapter di sistema è caricato on-demand: non caricare contemporaneamente adapter incompatibili.
 

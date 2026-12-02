@@ -4,6 +4,13 @@ from collections import deque
 
 VERSION = 'PEE-0.1'
 DIRECTIONS = ((1,0), (0,1), (-1,0), (0,-1))
+# Required and optional keys; validate before any state mutation.
+OP_KEYS = {
+    'group': ({'group'}, {'room'}), 'split': ({'parent','group'}, set()),
+    'expand': ({'room'}, {'kind','locked','secret'}), 'connect': ({'a','b'}, set()),
+    'discover': ({'group','door'}, {'authorized'}), 'unlock': ({'group','door'}, {'authorized'}), 'move': ({'group','door'}, set()),
+    'mode': ({'mode'}, set()),
+}
 
 def canonical(x):
     return json.dumps(x, sort_keys=True, ensure_ascii=False, separators=(',',':'), allow_nan=False)
@@ -21,6 +28,10 @@ class Dungeon:
 
     def apply(self, eid, op, **args):
         if not isinstance(eid,str) or not eid.strip(): raise ValueError('ID')
+        if not isinstance(op,str) or op not in OP_KEYS: raise ValueError('operazione sconosciuta')
+        required,optional=OP_KEYS[op]
+        if not required <= args.keys() or not args.keys() <= required|optional: raise ValueError('parametri non validi')
+        if 'authorized' in args and type(args['authorized']) is not bool: raise ValueError('autorizzazione non valida')
         payload={'id':eid,'op':op,'args':args}
         signature=canonical(payload)
         if eid in self.receipts:
@@ -30,11 +41,11 @@ class Dungeon:
         rooms,doors,groups=draft['rooms'],draft['doors'],draft['groups']
         if op=='group':
             g=args['group']; room=args.get('room','R0')
-            if not isinstance(g,str) or not g or g in groups or room not in rooms: raise ValueError('gruppo')
+            if not isinstance(g,str) or not g.strip() or g in groups or room not in rooms: raise ValueError('gruppo')
             groups[g]={'room':room,'known_rooms':[room],'known_doors':[], 'door_observations':{}}; result={'group':g}
         elif op=='split':
             parent=groups[args['parent']];g=args['group']
-            if not isinstance(g,str) or not g or g in groups:raise ValueError('gruppo')
+            if not isinstance(g,str) or not g.strip() or g in groups:raise ValueError('gruppo')
             groups[g]=copy.deepcopy(parent);result={'group':g}
         elif op=='expand':
             source=args['room']; origin=rooms[source]['slot']; used={tuple(r['slot']) for r in rooms.values()}
@@ -93,6 +104,8 @@ class Dungeon:
         return view
 
     def reachable(self, start, *, ignore_locks=False):
+        if start not in self.s['rooms']: raise ValueError('stanza iniziale inesistente')
+        if type(ignore_locks) is not bool: raise ValueError('flag non valido')
         seen={start};q=deque([start])
         while q:
             a=q.popleft()
@@ -115,9 +128,11 @@ class Dungeon:
                 d[k]=v
             return d
         record=json.loads(text,object_pairs_hook=unique)
+        if not isinstance(record,dict) or set(record)!={'version','seed','events','state'} or not isinstance(record['events'],list):raise ValueError('snapshot non valido')
         if record['version']!=VERSION:raise ValueError('versione')
         obj=cls(record['seed'])
         for event in record['events']:
+            if not isinstance(event,dict) or set(event)!={'id','op','args'} or not isinstance(event['args'],dict):raise ValueError('evento non valido')
             if event['id'] in obj.receipts:raise ValueError('evento duplicato nel log')
             obj.apply(event['id'],event['op'],**event['args'])
         if canonical(obj.s)!=canonical(record['state']):raise ValueError('stato non coerente')
@@ -130,7 +145,10 @@ def render_svg(view):
     coords={r['id']:r['rect'] for r in view['rooms']}
     xs=[r[0] for r in coords.values()];ys=[r[1] for r in coords.values()]
     scale=26; ox=min(xs)-1;oy=min(ys)-1
-    w=(max(xs)-ox+4)*scale;h=(max(ys)-oy+4)*scale
+    unknown_exits=[d for d in view['doors'] if (d['a'] in coords) != (d['b'] in coords)]
+    w=(max(xs)-ox+4)*scale; map_h=(max(ys)-oy+4)*scale
+    h=map_h+(30+20*len(unknown_exits) if unknown_exits else 0)
+    if unknown_exits:w=max(w,310)
     center=lambda r:((r[0]-ox+1.5)*scale,(r[1]-oy+1.5)*scale)
     lines=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Mappa delle stanze note">',f'<rect width="{w}" height="{h}" fill="#f5f1e8"/>']
     for d in view['doors']:
@@ -142,4 +160,12 @@ def render_svg(view):
         lines.append(f'<rect x="{x}" y="{y}" width="{r[2]*scale}" height="{r[3]*scale}" fill="{fill}" stroke="#344054" stroke-width="2"/>')
         lines.append(f'<text x="{x+39}" y="{y+34}" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#182230">{escape(rid)}</text>')
         if rid==view['current']:lines.append(f'<text x="{x+39}" y="{y+52}" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182230">Gruppo</text>')
+    # A discovered exit must remain visible, without inventing direction or revealing unknown rooms.
+    if unknown_exits:
+        lines.append(f'<text x="12" y="{map_h+16}" font-family="sans-serif" font-size="12" fill="#182230">Uscite note verso stanze inesplorate</text>')
+        for i,d in enumerate(unknown_exits):
+            y=map_h+36+20*i; room=d['a'] if d['a'] in coords else d['b']
+            color='#b45309' if d['locked'] else '#64748b'; status='chiusa' if d['locked'] else 'aperta'
+            lines.append(f'<path d="M12 {y-4} L28 {y-4}" stroke="{color}" stroke-width="4"/>')
+            lines.append(f'<text x="36" y="{y}" font-family="sans-serif" font-size="12" fill="#182230">{escape(room)} · {escape(d["id"])} · {status}</text>')
     lines.append('</svg>');return '\n'.join(lines)

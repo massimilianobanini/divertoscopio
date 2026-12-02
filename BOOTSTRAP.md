@@ -1,6 +1,6 @@
 # Divertoscopio — FAST BOOTSTRAP
 
-Stato: **ACTIVE — Public Stress Test V0.3 / V0.4 Candidate**
+Stato: **Public Stress Test V0.5.1 — consolidamento sperimentale**
 
 Scopo: portare l'utente dal link (anche senza “Iniziamo”, se privo di altre richieste) al primo intento realmente utile con il minimo attrito possibile.
 
@@ -19,7 +19,7 @@ Il **GATE DI RAGIONAMENTO** si apre quando l'utente ha espresso il primo intento
 - MASTER: descrive un problema/obiettivo concreto oppure sceglie una categoria di lavoro;
 - INFORMAZIONI: chiede un approfondimento specifico oltre alla sintesi breve disponibile qui.
 
-Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
+Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`, usando `START-HERE-ONLINE.md` come copia operativa per PLAYER/MASTER quando accessibile. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
 
 ## PASSO 1 — SOLO URL GITHUB / “INIZIAMO” / “AIUTAMI”
 
@@ -55,7 +55,7 @@ Non devi scegliere tutto adesso: puoi modificare e personalizzare l'esperienza a
 
 Questa risposta è deterministica. Non serve conoscere ancora sistema, personaggio, ambientazione o regole.
 
-Quando l'utente sceglie **1 — GIOCA SUBITO** o scrive esplicitamente **«Gioca subito»**, mostra **sempre subito il PASSO 3** qui sotto, copiando la schermata **esattamente** senza caricare altri file, anche in presenza di preferenze già espresse. Solo dopo la risposta alle sei voci (anche incompleta) o «Scegli tutto tu» **APRI IL GATE** e passa al PLAY con START-HERE, runtime, CORE, PLAYER e l'adapter pertinente. Quando l'utente sceglie **2 — PERSONALIZZA PRIMA** o **3 — PERSONALIZZA A FONDO**, APRI IL GATE come prima. Non introdurre una seconda conferma.
+Quando l'utente sceglie **1 — GIOCA SUBITO** o scrive esplicitamente **«Gioca subito»**, mostra **sempre subito il PASSO 3** qui sotto, copiando la schermata **esattamente** senza caricare altri file, anche in presenza di preferenze già espresse. Solo dopo la risposta alle sei voci (anche incompleta) o «Scegli tutto tu» **APRI IL GATE** e passa al PLAY con START-HERE-ONLINE (START-HERE completo se necessario), runtime, CORE, PLAYER e l'adapter pertinente. Quando l'utente sceglie **2 — PERSONALIZZA PRIMA** o **3 — PERSONALIZZA A FONDO**, APRI IL GATE come prima. Non introdurre una seconda conferma.
 
 ## PASSO 3 — GIOCA SUBITO: SCHERMATA CANONICA IMMUTABILE
 
@@ -124,7 +124,7 @@ Per la prima richiesta generica “Informazioni”, non caricare ancora MANIFEST
 
 ### In 30 secondi
 
-«GDR semplice» significa meno complicazioni per giocare e preparare con GDR da tavolo esistenti, non inventare o riscrivere un regolamento. Il Divertoscopio è uno strumento, non un gioco autonomo.
+«GDR semplice» significa meno complicazioni per giocare e preparare con GDR da tavolo esistenti, senza riscriverne automaticamente le regole. Il Divertoscopio è uno strumento, non un gioco autonomo. Se vuoi progettare un GDR originale, il percorso Master offre anche il Design Lab facoltativo.
 
 Il Divertoscopio usa l’AI per aiutarti a **giocare** oppure a **preparare e migliorare le tue partite come Master**.
 
@@ -157,11 +157,11 @@ Per una **sola domanda informativa** (inclusa l'Ultra-Garanzia), consulta `START
 
 Quando il gate è aperto per un percorso PLAYER/MASTER:
 
-1. consulta `START-HERE.md`;
+1. consulta `START-HERE-ONLINE.md` (copia operativa generata da START-HERE); se non è accessibile o manca un contratto richiesto, consulta `START-HERE.md` completo;
 2. carica `RUNTIME-HOTFIX-V0.3.2.md` e la catena runtime richiesta;
 3. consulta CORE;
 4. consulta **solo** PLAYER oppure MASTER, secondo il percorso;
-5. carica toolbox, Library, protocolli, adapter e `SYSTEM-SUPPORT.md` soltanto quando pertinenti.
+5. per il gioco o una richiesta di regole, consulta una sola volta `SYSTEM-SUPPORT.md` prima dell'adapter; carica toolbox, Library, protocolli e moduli solo quando pertinenti. Brancalonia richiede anche la base D&D 2014; Family & Mixed Age è un overlay, non un secondo sistema.
 
 Se l'utente ha già fornito abbastanza informazioni in un unico messaggio — per esempio “Iniziamo, sono un Master, devo risolvere un combattimento troppo lento in D&D 5e 2014” — salta i menu intermedi, considera il gate già aperto e carica direttamente ciò che serve.
 

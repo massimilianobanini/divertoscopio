@@ -2,9 +2,11 @@
 
 Il Divertoscopio è **gratuito, con Core open source, moduli a licenza specifica e ancora in fase di test pubblico**. Questa pagina spiega cosa aspettarti; **non è necessario leggerla tutta prima di iniziare**.
 
-## Limiti della V0.5
+## STATO PUBBLICO ATTUALE
 
-Le nuove istruzioni riguardano il Core cross-system, il tutorial durante il gioco, gli infobox testuali, il Cultural Layer, il Design Lab e la continuità di campagna. Sono contratti operativi, non un motore deterministico: ChatGPT può non seguirli, dimenticare stato o applicare regole errate. La sola presenza del testo e i controlli locali non dimostrano l’efficacia in una partita.
+### Limiti della V0.5.1
+
+Le istruzioni introdotte nella V0.5 e consolidate nella V0.5.1 riguardano il Core cross-system, il tutorial durante il gioco, gli infobox testuali, il Cultural Layer, il Design Lab e la continuità di campagna. Sono contratti operativi, non un motore deterministico: ChatGPT può non seguirli, dimenticare stato o applicare regole errate. La sola presenza del testo e i controlli locali non dimostrano l’efficacia in una partita.
 
 | Ambito | Cosa resta da verificare |
 |---|---|
@@ -17,6 +19,8 @@ Le nuove istruzioni riguardano il Core cross-system, il tutorial durante il gioc
 | Fonti | Livello universale senza upload obbligatori; livelli facoltativi solo con fonti autorizzate e realmente accessibili |
 
 Il [registro SYSTEM-SUPPORT](SYSTEM-SUPPORT.md) è l’unica fonte pubblica delle edizioni ammesse e della confidence convenzionale. Questa non è una percentuale di regole corrette o una misura del divertimento. I riferimenti ad altri GDR nella [guida alla scelta](QUALE-GDR-SCEGLIERE.md) non equivalgono a supporto RAW completo. I nuovi profili hanno perimetri diversi e non dispongono di una percentuale convalidata; per i limiti specifici consulta il [catalogo](CATALOGO-GDR.md). I dati dei test storici qui sotto restano datati e non provano automaticamente le nuove istruzioni.
+
+La V0.5.1 corregge incongruenze documentali, routing di fallback e casi limite del motore PEE. Non cambia la confidence dei GDR né attesta nuove sessioni indipendenti. Le verifiche riproducibili sono separate dalle prove comportamentali e umane.
 
 ## In breve
 
@@ -65,7 +69,7 @@ Questa è la **fotografia del repository oggi**, distinta dagli esiti dei test d
 DA QUI IN POI — DETTAGLI DI APPROFONDIMENTO
 
 Stato: pubblico per tester / sperimentale  
-Versione corrente: Public Stress Test V0.3 / V0.4 Candidate  
+Versione della fotografia storica: Public Stress Test V0.3 / V0.4 Candidate (non stato corrente)  
 Prima ricognizione dettagliata: 18/09/2026  
 **Ultima verifica tecnica delle capacità: 08/10/2026** (nuove capacità e suite statiche; NON nuova validazione di actual play). **Revisione espositiva: 24/10/2026**, senza nuove verifiche funzionali.  
 Le date precedenti nelle sezioni tecniche indicano quando una specifica prova è stata effettuata, non la data dell'ultima versione.

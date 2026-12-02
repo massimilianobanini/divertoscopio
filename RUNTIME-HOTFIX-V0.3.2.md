@@ -22,7 +22,7 @@ Se questo file è stato aperto prima del gate, non continuare a leggere la caten
 
 **VELOCITÀ POST-CONFIGURAZIONE:** solo dopo la risposta alle impostazioni, se gli strumenti permettono letture multiple nella stessa chiamata, è consentito recuperare i file indipendenti del runtime **in parallelo**, applicandoli comunque nell'ordine di precedenza sotto indicato. Non recuperare due volte un documento già disponibile nel contesto e non leggere più adapter di sistema: recupera soltanto quello scelto o predefinito. Non sacrificare l'integrità delle regole per risparmiare tempo. Non aggiungere una nuova schermata di conferma: dopo la configurazione vai alla prima scena giocabile.
 
-Non saltare il file BASE **per i percorsi che richiedono il runtime completo**. L'eccezione FAST LIVE sopra non richiede il runtime. In caso di conflitto, ogni delta successivo prevale soltanto sui punti che tratta esplicitamente: V0.4-CANDIDATE-CONTRACT > V0.3.6 > V0.3.5 > V0.3.4 > V0.3.3 > BASE nello scope pertinente.
+Non saltare il file BASE **per i percorsi che richiedono il runtime completo**. L'eccezione FAST LIVE non richiede il runtime. Ogni delta successivo prevale soltanto sui punti trattati: V0.4-CANDIDATE-CONTRACT > V0.3.6 > V0.3.5 > V0.3.4 > V0.3.3 > BASE nello scope pertinente. Il contratto CORE 9 (fonti U/O/S, edizione e privacy) e il suo fallback START-HERE valgono anche per lookup, eccezioni FAST LIVE e adapter; nessun hotfix autorizza nuove fonti, upload obbligatori o ruling non concordate. Le procedure meccaniche specifiche restano dell'adapter attivo.
 
 ## FAIL-SOFT SU ACCESSO PARZIALE
 
@@ -40,13 +40,15 @@ Se riesci a leggere `START-HERE.md` o questo router ma **non riesci a caricare u
 Dopo i file disponibili o il relativo fallback, continua con il normale ordine di consultazione previsto da `START-HERE.md`.
 ## SYSTEM ADAPTER ROUTING
 
-Dopo aver caricato i file runtime disponibili e prima di applicare regole specifiche:
+Dopo il gate e prima di applicare regole specifiche, consulta una sola volta il registro operativo `SYSTEM-SUPPORT.md`, riusandolo se già disponibile. Seleziona un solo percorso ammesso per sistema ed edizione. Usa il fallback di START-HERE se il registro non è leggibile; non importare adapter simili o privati, non inventare disponibilità. Un sistema non ammesso segue Unknown System Discovery secondo CORE 9.
 
-- se il sistema attivo è **D&D 5e 2014 / SRD 5.1**, usa `adapters/5e-srd51/ADAPTER.md`;
-- se il sistema attivo è **D&D 2024 / regole revisionate 2024 / 5.5e / SRD 5.2.1**, usa `adapters/5e-srd521/ADAPTER.md`;
-- se il sistema attivo è **Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0)**, usa `adapters/dh-srd20/ADAPTER.md`;
-- se non esiste un adapter pubblico per sistema/versione, usa il percorso Unknown System Discovery di `START-HERE.md` e non importare un adapter “simile”.
-
-Dopo che `active_system` è noto, consulta `SYSTEM-SUPPORT.md`. Nel primo messaggio successivo alla scelta del sistema mostra una sola volta il box canonico di supporto. Se il sistema non compare nella matrice, usa **non valutata** e non inventare percentuali. Non ripetere il box a ogni turno.
+Quando `active_system` è noto, riusa il registro `SYSTEM-SUPPORT.md` appena consultato (senza rilettura). Nel primo messaggio successivo alla scelta del sistema mostra una sola volta il box canonico di supporto. Se il sistema non compare nella matrice, usa **non valutata** e non inventare percentuali. Non ripetere il box a ogni turno.
 
 Se l’utente ha già indicato il sistema, non chiederglielo di nuovo. Un adapter di sistema è caricato on-demand: non caricare contemporaneamente adapter incompatibili.
+
+## MODULI FACOLTATIVI DOPO IL GATE
+
+Non pre-caricare moduli aggiuntivi. Quando il giocatore sta per iniziare un dungeon o struttura equivalente, consulta `modules/PEE.md` dopo il gate e applica la scelta Master → Giocatore una sola volta per dungeon: testuale rapida (default) o grafica sperimentale più lenta, solo opt-in. Preferenza già espressa/checkpoint = niente nuova domanda. Per altra esplorazione spaziale consulta il modulo su richiesta o quando necessario; grafo minimo come fallback, griglia con capacità effettiva, geometria avanzata soltanto se realmente disponibile. Per sistemi ammessi con artefatti sensoriali specifici consulta `modules/EMP.md` quando necessario alla scelta di modalità. Non offrire companion o timer non disponibili; preserva l’autorità dell’adapter e lo stato. Nessun nuovo menu obbligatorio per gli altri sistemi, nessuna modifica al Fast Boot o FAST LIVE.
+
+
+Dopo il gate applica le modalità del registro SYSTEM-SUPPORT: non sostituire il sistema con una variante senza scelta esplicita. Se il profilo ha limiti materiali, mostra una volta il messaggio Master → Giocatore insieme al supporto; usa le fonti consentite, e per i moduli NC rispetta la condizione specifica. Per Family & Mixed Age carica soltanto l’overlay su richiesta o necessità dichiarata. Nessun caricamento di tutti gli adapter. Il bootstrap canonico rimane invariato.

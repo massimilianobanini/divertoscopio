@@ -1,0 +1,3 @@
+# Fonti di verifica per il repertorio culturale V0.63
+
+La V0.63 è un repertorio originale storico recuperato, non un nuovo SRD o una riproduzione autorizzata del Manuale. Le indicazioni bibliografiche al Manuale di Ambientazione (2020), Macaronicon e L’Impero Randella Ancora identificano fonti, non distribuiscono copie. Per la verifica delle regole consulta [SOURCES.md](SOURCES.md); per le fonti pubbliche delle analogie culturali vedi [MAP-AUDIT.md](MAP-AUDIT.md) e [ITALY-BRIDGE.md](ITALY-BRIDGE.md). Canone, analogia e invenzione sono distinti; nessun contenuto protetto è dichiarato libero per la sola presenza online. I riferimenti storici non sono tutti ricontrollati oggi.

@@ -25,7 +25,7 @@ Il Divertoscopio nasce da qui.
 
 Molte persone non hanno smesso di voler giocare ai GDR. Hanno semplicemente più ostacoli fra la voglia di giocare e una sessione reale: trovare un Master, incastrare gli orari di più adulti, preparare, ricordare lo stato della campagna, recuperare una regola, ricominciare dopo una pausa o avere abbastanza tempo per una sessione tradizionale.
 
-Il Divertoscopio vuole ridurre quella distanza.
+Il Divertoscopio è un laboratorio pubblico e iterativo per ridurre la distanza tra il desiderio di giocare a un GDR e il divertimento reale. Ogni aggiornamento deve cercare di eliminare almeno un ostacolo tra il giocatore e il divertimento, senza introdurne di peggiori.
 
 Non promette che la velocità equivalga automaticamente al divertimento. Distingue il **tempo prima della prima scelta giocabile** dal **tempo prima del primo momento realmente divertente**. L’obiettivo è togliere il più possibile il lavoro che non crea valore, arrivare presto al gioco vero e poi imparare dall’esperienza che cosa funziona per quella persona o quel tavolo.
 

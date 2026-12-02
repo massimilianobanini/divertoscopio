@@ -1,4 +1,4 @@
-# Divertoscopio — Public Stress Test V0.3 / V0.4 Candidate
+# Divertoscopio — Public Stress Test V0.5
 
 <!-- AI FAST BOOTSTRAP: se l’utente ha inviato soltanto l’URL di questo repository senza altre richieste, oppure l’ha accompagnato con "Iniziamo" o "Aiutami", considera implicito l’avvio e apri **esclusivamente BOOTSTRAP.md** e usa i menu deterministici senza pre-caricare START-HERE, CORE, PLAYER, MASTER, runtime, adapter, Library, toolbox o protocolli. Il GATE DI RAGIONAMENTO si apre, per GIOCA SUBITO, soltanto dopo la risposta alla schermata canonica già inclusa in BOOTSTRAP.md; per PERSONALIZZA PRIMA / PERSONALIZZA A FONDO si apre alla scelta. Si apre anche quando il Master esprime un problema/obiettivo concreto oppure viene chiesto un approfondimento informativo specifico. La schermata GIOCA SUBITO va copiata integralmente dal PASSO 3 di BOOTSTRAP.md senza caricamenti, riformulazioni o UI grafiche. Solo dopo il gate consulta i file pertinenti. **Eccezione MASTER LIVE-TABLE:** se durante la sessione serve soltanto uno spunto narrativo rapido, rispondi in 2–4 punti con BOOTSTRAP.md già letto, senza caricare la catena runtime. Per RAW, avventure e verifiche di fonti carica i soli file necessari. Per il PLAY del Giocatore e per i compiti Master complessi applica START-HERE.md e RUNTIME-HOTFIX-V0.3.2.md con la catena runtime completa. Se ruolo o obiettivo sono chiari, salta i menu iniziali ridondanti; **mai saltare il PASSO 3** quando l'utente sceglie esplicitamente «Gioca subito», anche con preferenze nello stesso messaggio. Le richieste narrative autonome già complete, senza selezione «Gioca subito», possono avviare direttamente il PLAY. Se durante l'uso emerge una contestazione legale, di copyright/licenza, marchio, privacy/GDPR, Ultra-Garanzia, takedown o altro diritto, consulta LEGAL-CLAIMS.md. Non riversare il repository sull'utente. -->
 
@@ -18,7 +18,7 @@
 
 ## In 30 secondi
 
-Il Divertoscopio usa l’AI per aiutarti in due modi: **giocare** oppure **preparare e migliorare le tue partite come Master**. Non devi imparare prompt speciali o studiare il repository prima di provarlo.
+Il Divertoscopio è un laboratorio pubblico e iterativo per ridurre la distanza tra il desiderio di giocare a un GDR e il divertimento reale. Usa l’AI per aiutarti in due modi: **giocare** oppure **preparare e migliorare le tue partite come Master**. Non devi imparare prompt speciali o studiare il repository prima di provarlo.
 
 **Nessun credito da acquistare e nessun costo per turno imposto dal Divertoscopio.** Non vendiamo token, pacchetti di mosse o abbonamenti al progetto: puoi giocare o chiedere aiuto come Master senza un contatore di crediti Divertoscopio. **Si applicano comunque i piani e i limiti di ChatGPT** (modelli, strumenti e lunghezza delle conversazioni): non promettiamo sessioni infinite né prive di interruzioni. Per campagne lunghe usa i [checkpoint e le istruzioni di ripresa](COME-OTTENERE-IL-MASSIMO.md), la cui affidabilità resta in test; dettagli nei [limiti attuali](KNOWN-LIMITATIONS.md).
 
@@ -47,7 +47,7 @@ L’idea è usare l’AI **dove ti è utile**, lasciando a te e al tuo gruppo id
 
 Se stai giocando **in questo momento**, scegli «Ho un problema durante la sessione»: il percorso Master riconosce automaticamente il tipo di imprevisto senza proporti altri menù. Può suggerire un **PNG improvvisato** con aspetto, tratto memorabile e motivazione, oppure un **luogo non preparato** con spazi utili e 2–3 PNG con interessi concreti; gestisce inoltre decisioni impreviste, regole, combattimenti, indagini, viaggi e ritmo. Sono previste 16 situazioni raggruppate in sei tipi di risposta: il formato rimane breve per il singolo problema e si amplia solo quando serve, per esempio per una città. È un comportamento progettato nei prompt, **non una funzionalità testata sistematicamente**: tempi e accuratezza dipendono da ChatGPT e dalle fonti accessibili.
 
-**Gratis e open source:** non serve un abbonamento al Divertoscopio per provarlo. Nel Public Stress Test corrente, una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere **€1** con l’Ultra-Garanzia secondo i termini correnti, fino a un massimo complessivo di **100 claim qualificati**.
+**Gratuito, con Core open source e moduli a licenza specifica:** non serve un abbonamento al Divertoscopio per provarlo. Nel Public Stress Test corrente, una persona maggiorenne che lo usa davvero e non è soddisfatta può richiedere **€1** con l’Ultra-Garanzia secondo i termini correnti, fino a un massimo complessivo di **100 claim qualificati**.
 
 ### Non nasce per sostituire il tuo tavolo
 
@@ -83,9 +83,11 @@ Non devi studiare questo repository.
 
 Se vuoi giocare o lavorare come Master su uno dei sistemi già coperti pubblicamente, puoi scegliere liberamente:
 
-La matrice pubblica corrente è in **[SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md)**, che è l'unica fonte canonica delle percentuali di supporto.
+La matrice pubblica corrente è in **[SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md)**, unica fonte canonica di supporto e routing. Per scegliere in base all’esperienza che cerchi, consulta facoltativamente [Quale GDR scegliere?](QUALE-GDR-SCEGLIERE.md).
 
-> **Stima interna basata su adapter, stress test e actual play. Non è una probabilità di divertimento né una garanzia che ogni ruling sia corretto.**
+> Sono presenti profili sperimentali con modalità diverse (SRD, assistita, ausili, alternative originali e overlay). Le nuove modalità non implicano copertura RAW completa. Consulta le [attribuzioni e condizioni dei profili](ADAPTER-NOTICES.md).
+
+**Confidence convenzionale di supporto: non è una probabilità di divertimento, una misura della copertura integrale o una garanzia di correttezza di ogni ruling.**
 
 Quando scegli un sistema, il Divertoscopio mostra nel primo messaggio successivo un piccolo box con la confidence corrente. Se un GDR non ha ancora una percentuale pubblica, viene indicato come **non valutato**: il sistema non deve inventare un numero.
 
@@ -101,7 +103,7 @@ Per un Master:
 
 > **Iniziamo. Sono un Master. Voglio preparare una sessione di D&D 5e 2014.**
 
-L'AI deve rispettare il sistema/edizione scelto e caricare l'adapter corrispondente. **Non deve inferire il sistema dalla tua identità, esperienza, dai creator che conosci o dalle fonti che hanno contribuito alla ricerca del Divertoscopio.**
+L'AI deve rispettare il sistema/edizione scelto e caricare soltanto l'adapter corrispondente secondo il registro pubblico. **Non deve inferire il sistema dalla tua identità, esperienza, dai creator che conosci o dalle fonti che hanno contribuito alla ricerca del Divertoscopio.** Puoi indicare liberamente un altro sistema: se non è ancora supportato, descrivi le poche regole necessarie o concorda un adapter personale. Nessuna percentuale inventata.
 
 Per segnalare un problema durante una partita, descrivi ciò che è accaduto e la regola coinvolta; trovi le indicazioni in [`feedback/FEEDBACK-AND-METRICS.md`](feedback/FEEDBACK-AND-METRICS.md).
 
@@ -144,13 +146,15 @@ Se ChatGPT non riesce a leggere il repository, apri [`BOOTSTRAP.md`](BOOTSTRAP.m
 
 ## Stato
 
-Questa è la versione **Public Stress Test V0.3**, aperta all’uso autonomo pubblico e alla raccolta di evidenza reale senza invito o preregistrazione. La catena runtime attiva usa una **baseline V0.3.2** più i **delta V0.3.3, V0.3.4, V0.3.5 e V0.3.6**. La baseline deriva da failure osservati nel pilot e include anche due estensioni sperimentali bounded da validare durante il test: **Comic Patch V0.1** e **Image-on-demand / Text-first**. Irrigidisce inoltre integrità dei dadi, semantica dei natural 1/20 in 5E, provenienza dell'inventario e affidabilità di progressione/level-up, inclusi i passaggi di fase nelle avventure pubblicate. La V0.3.3 aggiunge **Ending Mode / Foreshadowing Governor** e **OOC / Table-Talk Pause Contract**. La V0.3.4 aggiunge hardening su **false choice/causal attribution**, **active opposition**, **fail-forward scope** e **system-dependent prep floor**. La V0.3.5 aggiunge **causal twist / reveal integrity** e **approach-first check ecology**, per evitare retcon usati come sorpresa e varietà artificiale dei check. La V0.3.6 aggiunge **emotional dynamics**: valued experience ≠ positive affect, emotional affordance, emotional stakes guadagnati, aftermath space, sacrifice/legacy e contrast/recovery senza manipolazione emotiva. Il progetto è sperimentale: non tutte le modalità, i sistemi e le funzioni sono già stati provati allo stesso livello. Il repository include un vertical pubblico per D&D 5e 2014 / SRD 5.1 e adapter candidati separati per D&D 2024 / SRD 5.2.1 e Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0), così sistema ed edizione possono restare espliciti e non contaminarsi fra loro. I limiti attualmente conosciuti sono in [`KNOWN-LIMITATIONS.md`](KNOWN-LIMITATIONS.md).
+Questa è la versione **Public Stress Test V0.5**, aperta all’uso autonomo pubblico e alla raccolta di evidenze senza invito o preregistrazione. La catena runtime mantiene i contratti V0.3.x e V0.4 con le revisioni V0.5: integrità delle risoluzioni e dello stato, regole ed edizioni isolate, aiuto contestuale per principianti, infobox e pause fuori gioco, riferimenti culturali e nuove possibilità di preparazione e progettazione per il Master. Il Design Lab permette di creare e provare un proprio regolamento originale.
 
-**Aggiornamento funzionale pubblico — 08/10/2026.** Sono ora presenti, come contratti *implementati ma da validare in actual play*, la generazione anti-ripetizione di «Scegli tutto tu», le **milestone come default circoscritto** a una nuova avventura originale D&D 2014 completamente delegata, la **chiusura ricorsiva di avventure e capitoli successivi** (H5A), e rafforzamenti operativi P0/P1: **distinguere indizi che spiegano da piste che fanno proseguire**, **preparare solo le modifiche necessarie a un'avventura**, **preservare vittorie locali significative**, **trasporre scenari mantenendone le funzioni giocabili** e **assegnare ricompense guadagnate e pertinenti**. I controlli documentali non assicurano che un modello li esegua sempre. Per una fotografia aggiornata di **cosa è disponibile e cosa è effettivamente provato**, consulta [Limiti attuali — stato 08/10/2026](KNOWN-LIMITATIONS.md); non leggere gli stress test storici come verifiche della versione odierna.
+La V0.5 non implica una validazione completa delle nuove istruzioni. Il caso con maggiore esperienza di test resta D&D 2014; per edizioni e adapter effettivamente ammessi consulta [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md). Non leggere i test precedenti come verifiche della nuova versione. I limiti, compresi quelli delle funzionalità sperimentali, sono in [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md).
 
 ## Contestazioni legali e diritti
 
 Se durante l'uso viene sollevata una contestazione su copyright/licenze, marchi, privacy/GDPR, Ultra-Garanzia, comunicazione commerciale, takedown o altri diritti, l'AI deve usare [`LEGAL-CLAIMS.md`](LEGAL-CLAIMS.md) come protocollo di triage. La regola è: **una rivendicazione non viene trattata né come automaticamente valida né come automaticamente infondata**. Si identifica il materiale preciso, si verifica provenance/licenza/fonte, si preserva la documentazione e si richiede revisione professionale quando il caso è materiale o formale. Il protocollo non è consulenza legale e non certifica la conformità del progetto.
+
+Aiutaci a migliorare il Divertoscopio: leggi [Segnalazioni e reclami](SEGNALAZIONI-E-RECLAMI.md). Il riferimento è informativo e non va mostrato automaticamente durante una partita.
 
 ## Quale esperienza stai cercando?
 
@@ -259,3 +263,10 @@ Il Divertoscopio è stato ideato e sviluppato da **Massimiliano Banini** a parti
 - Documentazione, procedure e prompt originali pubblici: CC BY 4.0, vedi [`LICENSE-DOCS.md`](LICENSE-DOCS.md).
 - Materiali di terzi: vedi [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md). Le parti derivate dal Daggerheart SRD 2.0 restano soggette alla DPCGL 2.0.
 - Nome, brand e segni distintivi non sono concessi come marchi dalle licenze sopra.
+
+
+Consulta il [Catalogo GDR](CATALOGO-GDR.md) per i diversi perimetri e [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md) per il routing canonico.
+
+Per le regole mancanti, le correzioni e il miglioramento continuo, consulta [Affidabilità e miglioramento](AFFIDABILITA-E-MIGLIORAMENTO.md). I termini dell’Ultra-Garanzia restano invariati.
+
+I moduli NC-SA seguono le notice locali e la [politica dei moduli non commerciali](POLITICA-MODULI-NC.md); non sono automaticamente utilizzabili o distribuibili sotto la licenza generale.

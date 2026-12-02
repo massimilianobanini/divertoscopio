@@ -19,7 +19,7 @@ Il **GATE DI RAGIONAMENTO** si apre quando l'utente ha espresso il primo intento
 - MASTER: descrive un problema/obiettivo concreto oppure sceglie una categoria di lavoro;
 - INFORMAZIONI: chiede un approfondimento specifico oltre alla sintesi breve disponibile qui.
 
-Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`. **Non caricare il runtime solo per mostrare la schermata Gioca subito.**
+Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
 
 ## PASSO 1 — SOLO URL GITHUB / “INIZIAMO” / “AIUTAMI”
 
@@ -98,7 +98,9 @@ Dopo «Sono un Master», **senza caricare MASTER/CORE/runtime**, mostra subito q
    Worldbuilding, one-shot o campagna originale.
 5 — VOGLIO MIGLIORARE UN'AVVENTURA PUBBLICATA
    Fonti ufficiali, esperienze di altri Master, scene, PNG e possibili scelte.
-6 — ALTRO
+6 — VOGLIO CREARE IL MIO GDR
+   Progetta un sistema originale, provalo e salvalo.
+7 — ALTRO
    Descrivi liberamente il risultato che vuoi ottenere.
 
 Puoi anche descrivere subito il problema in una frase, senza scegliere un numero.»

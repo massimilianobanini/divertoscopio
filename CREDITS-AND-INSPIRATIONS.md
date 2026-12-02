@@ -28,8 +28,11 @@ Elenco alfabetico, senza gerarchie. Le descrizioni riassumono il tipo di riferim
 - **Andrea “Il Rosso” Lucca — La Locanda del Drago Rosso** — tecniche, riflessioni e divulgazione GDR considerate nel lavoro di confronto e distillazione della libreria del progetto.
 - **Caotico Pigro / Stefano** — contenuti su preparazione, PNG, improvvisazione, one-shot, Sessione Zero, feedback e gestione pratica del tavolo usati come confronto di ricerca.
 - **D20 Nation** — avventure e contenuti analizzati per confrontare encounter design, minigiochi, reattività dei PNG, tono, pacing, procedure e qualità dell’esecuzione.
+- **Dice Tips (InnTale; Gianandrea Muià)** — spunto divulgativo per spiegazioni contestuali e comprensibili ai principianti, senza appesantire il gioco degli utenti esperti.
 - **Dottor Morgan** — preparazione e cura di campagne pubblicate, in particolare materiale su *Curse of Strahd*, considerate per repair, hook, riuso, pacing e conseguenze persistenti.
+- **Dungeon Masters of the Universe — Mattia Ceniti e Luca Occhi** — riferimento divulgativo sul ruolo del Master, da confrontare con risposte pratiche e contestuali del percorso Master.
 - **Giù Nel Dungeon** — discussioni pubbliche su intelligenza artificiale e GDR e prospettive della community considerate per aspettative, failure mode, guardrail e stress test.
+- **InnTale — Simone Rosini** — ispirazione per riquadri informativi contestuali su personaggi, regole, capacità e avvenimenti precedenti, senza riprodurne la grafica.
 - **La Tana dell’Occhio / Master P / Omar Pelosi** — contenuti, esperienza di mastering e prospettive della community considerate nel percorso di confronto e sviluppo del progetto.
 - **Nicola De Gobbis** — esperienza, divulgazione e prospettive sul gioco di ruolo considerate tra le influenze che hanno contribuito al modo di ragionare del progetto.
 - **The Prof. Player** — contenuti cross-system su agency, system-fit, onboarding, preparazione, continuità, apprendimento delle regole e metodologia di actual play/testing usati come confronto practitioner.
@@ -92,6 +95,8 @@ Anche Public Stress Test, stress test mirati e feedback successivi contribuiscon
 ## Come leggere questi crediti
 
 Questa pagina raccoglie **influenze, fonti e interlocutori**, non assegna proprietà esclusiva su principi di game design che spesso appartengono a tradizioni più ampie e possono avere molte formulazioni indipendenti.
+
+Il Divertoscopio nasce anche con l'obiettivo di rendere i giochi di ruolo sempre più accessibili e facili da iniziare, giocare e riprendere, specialmente per chi parte da zero, senza impoverire le regole, sostituire la creatività del tavolo o imporre spiegazioni a chi non ne ha bisogno.
 
 Questi crediti descrivono fonti e ispirazioni; non concedono diritti su opere di terzi e non sostituiscono le notice di licenza per materiali effettivamente riutilizzati.
 

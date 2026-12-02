@@ -20,7 +20,7 @@ Official SRD page: https://www.dndbeyond.com/srd
 
 This repository does **not** republish commercial Player's Handbook, Dungeon Master's Guide, Monster Manual, adventures, setting books, artwork, maps, or other non-SRD proprietary text.
 
-When exact execution depends on material outside SRD 5.2.1, use a legally available source just-in-time.
+When exact execution depends on material outside SRD 5.2.1, follow CORE 9: use the sources available in the active U/O/S level; offer specific legitimate user-selected sources (O) or relevant authorized user-provided material in their own chat (S), never a mandatory upload or automatic edition switch.
 
 ---
 
@@ -49,31 +49,9 @@ For a scoped mechanical question, use:
 2. the most specific active procedure for the exact adventure / feature / spell / item / stat block / subsystem;
 3. current SRD 5.2.1 rule, including errata already incorporated into that SRD version;
 4. a current official erratum or official Sage Advice ruling when it resolves a current-rule ambiguity not already reflected in the active SRD text;
-5. transparent provisional ruling if the exact rule cannot be verified without unacceptable interruption.
+5. transparent provisional ruling explicitly agreed by the table if the exact rule cannot be verified; preserve valid state and record scope; do not label it RAW.
 
-Keep provenance distinct:
-
-```
-rules_text / current SRD
-official_errata
-official_sage_ruling
-designer/public advice
-table_ruling / house_rule
-```
-
-A public statement or forum discussion is not automatically an official ruling.
-
-A specific adventure procedure can override a general default **inside its own scope**.
-
-Do not export the exception globally.
-
-Example model:
-
-```
-general rule -> default
-specific active rule -> local override
-local override ends -> general rule resumes
-```
+Keep provenance distinct: SRD, official errata, official Sage Advice, informal designer/community advice, and table rulings. Specific overrides stay local; restore the general rule when their scope ends.
 
 ---
 
@@ -283,18 +261,7 @@ Track whether the creature has a feature that actually unlocks Weapon Mastery fo
 
 ## 4. MEANINGFUL D20 TESTS
 
-Use the Divertoscopio roll gate:
-
-```
-INTENT
--> APPROACH
--> UNCERTAINTY
--> STAKES
--> D20 TEST only if needed
--> RESULT
-```
-
-Do not roll if success is certain, failure is impossible, or repeated retries have no meaningful consequence.
+Apply CORE 10 and P0-02: meaningful uncertainty and consequence, then the current 2024 procedure. Repeated retries without consequence need no roll.
 
 ### Check ecology
 
@@ -463,7 +430,7 @@ Use:
 ```
 SOURCE KNOWN
 -> EXACT TEXT AVAILABLE? use it
--> NOT AVAILABLE? JIT lookup / ask for legally available source
+-> NOT AVAILABLE? CORE 9: active authorized sources; opt-in to a legitimate source if needed
 -> STILL UNAVAILABLE? transparent provisional ruling or stop at what is known
 ```
 
@@ -498,30 +465,11 @@ build_choices_pending
 
 ## 12. PROVISIONAL RULINGS
 
-If an edge case blocks play and the exact rule cannot be verified quickly:
-
-1. state the uncertainty;
-2. make a bounded provisional ruling;
-3. record it;
-4. continue;
-5. verify later;
-6. correct transparently with the minimum retcon needed.
-
-Never present a guessed 2014 rule as verified 2024 procedure.
-
----
+Apply CORE 9: agree on a bounded ruling before resolving a material uncertainty, record its scope, verify later using authorized sources, and correct only affected outcomes. Never label guessed 2014 rules as verified 2024 mechanics.
 
 ## 13. PUBLIC-SOURCE BOUNDARY
 
-This public adapter may summarize and reorganize SRD 5.2.1-compatible procedures.
-
-It must **not** contain or reconstruct proprietary text from commercial rulebooks, adventures, or settings.
-
-If play depends on such a source:
-
-- use a copy legally provided/accessible to the user;
-- keep exact proprietary mechanics in the live session/context;
-- do not copy that commercial corpus back into this repository.
+SRD 5.2.1-compatible procedures only within applicable rights. For non-SRD material, use CORE 9 U/O/S; lawful possession alone does not authorize AI processing or redistribution. No commercial corpus copied or reconstructed.
 
 ---
 
@@ -536,4 +484,4 @@ Independent play sessions are still needed to evaluate:
 - overall play experience and reliability;
 - consistent behaviour across models and platforms.
 
-If a rule cannot be verified, use an accessible official source or explicitly declare a provisional ruling. Do not present this adapter as fully validated.
+If a rule cannot be verified, apply CORE 9 and its agreed-ruling contract. Do not present this adapter as fully validated.

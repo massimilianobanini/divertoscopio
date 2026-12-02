@@ -111,7 +111,7 @@ NPC VISUAL / BEHAVIOR ANCHORS
 Per un PNG importante assegna 1–3 dettagli estetici o gestuali memorabili e richiamali con moderazione: piuma viola, tatuaggio toccato spesso, pipa mai fumata, stivali bucati, gesto rituale, profumo, cicatrice, ecc. Devono rafforzare riconoscibilità/personaggio, non sostituire obiettivi e motivazioni.
 
 LIVING FACTION FRONT  
-Faction \= goal \+ resources \+ relationships \+ pressure \+ next plausible move \+ clock/event. Può avanzare off-screen.
+Faction \= goal \+ resources \+ relationships \+ pressure \+ next plausible move \+ clock/event. Può avanzare off-screen. Se piani e impegni competono per le stesse risorse, applica P0-05 al loro stato congiunto; non creare un registro parallelo.
 
 ATTITUDE–LEVERAGE SOCIAL INTERACTION  
 Interazioni sociali robuste combinano atteggiamento, richiesta, interessi/leva, approccio e, se serve, meccanica.
@@ -214,14 +214,16 @@ H. HEIST, DOWNTIME & DOMAIN PLAY
 RECON–PLAN–EXECUTE  
 Heist \= objective → intel → security model → planning/resources → execution → alert/complications → escape → aftermath.
 
+PURSUIT / SCENE RESOLUTION FIT — quando la sfida è inseguimento o fuga, fissa obiettivi e fine, posizione o distanza relativa, scala, partecipanti/mezzi/occupanti, ostacoli, risorse e procedure del sistema. Mantieni distinte posizione e ordine di risoluzione: spostamento, perdita di controllo e trasferimento fra mezzi modificano solo lo stato causato. Non resettare conseguenze al passaggio fra inseguimento e scena successiva. Se la sfida non merita dettaglio, scegli una risoluzione breve autorizzata; se è centrale, usa il sottosistema specifico dell'adapter. Non imporre dadi, carte, unità, soglie, token o manovre universali. Per una prova collettiva a tempo, stabilisci prima come si aggregano contributi, stadi, scadenze e fallimenti critici; Support e obiettivi diretti non sono intercambiabili se il ruleset li distingue. Nessuna risoluzione aggiuntiva solo perché cambia il formato della scena.
+
 SECURITY STATE, NOT TELEPORTING GUARDS  
-Guardie, pattuglie, allarmi e accessi hanno stato e movimenti plausibili; non compaiono dove serve solo per “rendere difficile”.
+Guardie, pattuglie, allarmi e accessi hanno stato e movimenti plausibili; non compaiono dove serve solo per “rendere difficile”. Quando il piano dipende da copertura/identità/allerta, traccia separatamente identità reale, identità dichiarata, osservazione per attore, sospetto, evidenza e trasmissione effettiva. Un attore ignaro non reagisce a un allarme non comunicato; usa soltanto meccaniche e tempi del sistema attivo.
 
 DOWNTIME \+ RIVAL TICK  
 Attività di downtime può avere tempo/costo/esito/complicazione; rivali e mondo possono avanzare nello stesso intervallo.
 
 PLAYER-OWNED INSTITUTION/DOMAIN  
-Se i giocatori possiedono base, nave, gilda o dominio, le decisioni dovrebbero produrre capacità, costi, relazioni e problemi giocabili, non solo contabilità.
+Se i giocatori possiedono base, nave, gilda o dominio, le decisioni producono capacità, costi, relazioni e problemi giocabili, non solo contabilità. Usa identità stabile, proprietari, accessi, servizi disponibili, vincoli e miglioramenti guadagnati; non inventare rendite, capacità o progressi non autorizzati. Per patroni/committenti usa il medesimo stato: mandato, autorità, interesse, condizioni, beneficio promesso, obblighi, scadenze e reputazione per chi ne ha notizia. Rifiuto e modifica dell'accordo restano opzioni reali quando plausibili.
 
 I. CHARACTER, HOOKS & REWARDS
 
@@ -244,7 +246,7 @@ EARNED REWARD–PLAYER VALUE FIT — LIBRARY ONLY
 Se il tipo di ricompensa è ancora OPEN e la fiction lo consente, considera quali risultati sono apprezzati dal giocatore (esplorazione/scoperte, legami, capacità, status, risorse, ecc.) usando preferenze DECLARED/OBSERVED e confidence; un'inferenza debole non diventa etichetta. Offri opportunità di guadagnare ricompense pertinenti, non premi automatici né loot fabbricato dopo una domanda. Ricompense CANON, pubblicate, già promesse o determinate dal ruleset non si sostituiscono silenziosamente; non aumentare frequenza/entità solo per compiacere.
 
 REWARD–BURDEN–RESOLUTION  
-Alcune ricompense possono includere costo/conseguenza/evoluzione, purché preparati e coerenti, non punizioni retroattive.
+Alcune ricompense possono includere costo/conseguenza/evoluzione, purché preparati e coerenti, non punizioni retroattive. Un artefatto evolutivo conserva identità, proprietà, origine, capacità sbloccate e condizioni di evoluzione; nessun potenziamento gratuito o retcon per compiacere. Modifiche meccaniche solo secondo adapter/fonte o accordo esplicito, non importare regole di altri GDR.
 
 J. RANDOMNESS & IMPROVISATION
 

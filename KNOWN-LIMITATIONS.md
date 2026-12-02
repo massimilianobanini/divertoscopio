@@ -1,6 +1,22 @@
 # Limiti attuali del Divertoscopio — Public Stress Test
 
-Il Divertoscopio è **gratuito, open source e ancora in fase di test pubblico**. Questa pagina spiega cosa aspettarti; **non è necessario leggerla tutta prima di iniziare**.
+Il Divertoscopio è **gratuito, con Core open source, moduli a licenza specifica e ancora in fase di test pubblico**. Questa pagina spiega cosa aspettarti; **non è necessario leggerla tutta prima di iniziare**.
+
+## Limiti della V0.5
+
+Le nuove istruzioni riguardano il Core cross-system, il tutorial durante il gioco, gli infobox testuali, il Cultural Layer, il Design Lab e la continuità di campagna. Sono contratti operativi, non un motore deterministico: ChatGPT può non seguirli, dimenticare stato o applicare regole errate. La sola presenza del testo e i controlli locali non dimostrano l’efficacia in una partita.
+
+| Ambito | Cosa resta da verificare |
+|---|---|
+| Avvio e prestazioni | Tempo reale alla prima scelta, costo dei caricamenti, fallback senza accesso al repository |
+| Learn by Playing e infobox | Aiuti ridotti davvero quando non servono; distinzione OOC/IC senza spoiler o azioni involontarie |
+| Regole e identità | Rispetto dell’edizione e delle procedure caratteristiche, eccezioni e assenza di contaminazioni fra sistemi |
+| Stato persistente | Effetti sovrapposti, scadenze, gruppi, acquisti e premi senza duplicazioni; ripresa da checkpoint incompleti |
+| Cultura e tono | Umorismo pertinente, senza stereotipi imposti, ripetizioni o modifiche meccaniche arbitrarie |
+| Design Lab | Prototipi originali giocabili e modifiche concordate; bilanciamento e originalità assoluta non garantiti |
+| Fonti | Livello universale senza upload obbligatori; livelli facoltativi solo con fonti autorizzate e realmente accessibili |
+
+Il [registro SYSTEM-SUPPORT](SYSTEM-SUPPORT.md) è l’unica fonte pubblica delle edizioni ammesse e della confidence convenzionale. Questa non è una percentuale di regole corrette o una misura del divertimento. I riferimenti ad altri GDR nella [guida alla scelta](QUALE-GDR-SCEGLIERE.md) non equivalgono a supporto RAW completo. I nuovi profili hanno perimetri diversi e non dispongono di una percentuale convalidata; per i limiti specifici consulta il [catalogo](CATALOGO-GDR.md). I dati dei test storici qui sotto restano datati e non provano automaticamente le nuove istruzioni.
 
 ## In breve
 
@@ -23,7 +39,7 @@ Per le stime tecniche dei sistemi, consulta [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.m
 <details>
 <summary><strong>Leggi i dettagli tecnici, lo stato delle funzionalità e lo storico dei test</strong> (facoltativo)</summary>
 
-## STATO PUBBLICO ATTUALE — 8 OTTOBRE 2026
+## Fotografia storica — 8 ottobre 2026
 
 Questa è la **fotografia del repository oggi**, distinta dagli esiti dei test di agosto/settembre riportati sotto. `IMPLEMENTATO` significa che le istruzioni e i controlli di comportamento sono disponibili su GitHub; `VALIDATO` richiede risultati osservati in partite indipendenti. Una suite documentale PASS **non** dimostra che ChatGPT eseguirà sempre quelle istruzioni.
 
@@ -279,3 +295,6 @@ Rischi aperti:
 Questi rischi vanno verificati con actual play, correction burden, FUN e Desire to Return. **STATIC PASS ≠ VALIDATED.**
 
 </details>
+
+## Mappa del dungeon — PEE V0.1 (sperimentale)
+Per un dungeon puoi scegliere tra narrazione testuale rapida e mappa grafica sperimentale. La grafica può aumentare il tempo di risposta; non è promessa una latenza specifica. Il prototipo Python originale genera una griglia a stanze quadrate e una vista SVG delle stanze note, con porte, percorso e checkpoint; non è un VTT, non gestisce geometrie arbitrarie o multipiano, non è ancora validato in sessioni ChatGPT indipendenti. La disponibilità degli strumenti dipende dalla chat. Se non è possibile eseguirlo, il Master continua con testo/grafo o uno schema dichiarato non verificato dal motore. La grafica resta facoltativa e non cambia i termini dell'Ultra-Garanzia. Dettagli: [PEE](modules/PEE.md).

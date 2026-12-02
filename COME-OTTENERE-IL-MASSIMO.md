@@ -10,15 +10,15 @@
 
 L'obiettivo non è impostare tutto in anticipo: è **ridurre gli ostacoli prima del divertimento, senza togliere le attività che ti piace fare**.
 
-## Tre livelli: scegli quanto approfondire
+## Tre modi per organizzare l’esperienza
 
-| Livello | Cosa fare | Quando sceglierlo |
+| Percorso | Cosa fare | Quando sceglierlo |
 |---|---|---|
 | **1. Gioca subito** | Apri il [Divertoscopio](https://massimilianobanini.github.io/divertoscopio/) oppure incolla in ChatGPT il [repository](https://github.com/massimilianobanini/divertoscopio) e scrivi «Iniziamo.» | Vuoi arrivare rapidamente al gioco o porre una domanda da Master |
 | **2. Personalizza** | Specifica sistema, esperienza, tono, rischio, preferenze e attività da non delegare | Vuoi che il supporto rispetti meglio i tuoi gusti |
 | **3. Conserva la campagna** | Usa checkpoint versionati e, se ti è utile, un archivio esterno TXT/Markdown o Google Drive | Giochi su più sessioni e vuoi riprendere con meno ricostruzione manuale |
 
-**Nessun livello successivo è obbligatorio.** Se non vuoi configurare nulla, inizia dal primo; potrai modificare le preferenze durante il gioco. I tempi di configurazione indicativi nel percorso Player sono circa 1 minuto per «Gioca subito», 5 minuti per «Personalizza prima» e 15 o più minuti per «Personalizza a fondo»: sono obiettivi progettuali, **non tempi di risposta garantiti**.
+**Nessun percorso successivo è obbligatorio.** Se non vuoi configurare nulla, inizia dal primo; potrai modificare le preferenze durante il gioco. I tempi di configurazione indicativi nel percorso Player sono circa 1 minuto per «Gioca subito», 5 minuti per «Personalizza prima» e 15 o più minuti per «Personalizza a fondo»: sono obiettivi progettuali, **non tempi di risposta garantiti**.
 
 ## 1. Inizia senza complicarti la vita
 
@@ -31,6 +31,10 @@ L'obiettivo non è impostare tutto in anticipo: è **ridurre gli ostacoli prima 
 
 Il percorso più testato è **D&D 5e 2014 / SRD 5.1**, soprattutto in solo e in chat. Altri sistemi hanno livelli di verifica differenti: consulta [Sistema e supporto](SYSTEM-SUPPORT.md).
 
+Se non sai quale GDR scegliere, usa la [guida facoltativa alla scelta](QUALE-GDR-SCEGLIERE.md): chiarisce come cambiano le decisioni e l’esperienza, anche fra giochi con ambientazione simile. La lista effettivamente supportata resta nel registro.
+
+**Impara giocando.** Puoi scrivere «Sono principiante: spiegami solo la regola che mi serve per la prossima scelta». Se sei esperto, chiedi di saltare i suggerimenti didattici. Le spiegazioni possono apparire come MASTER → GIOCATORE, separate dalla fiction MASTER → PERSONAGGIO. Una domanda fuori gioco non è un’azione del PG: se chiedi «Quanto costa?», non hai ancora comprato nulla.
+
 ### Se sei un Master
 
 Puoi partire senza chiedere all'AI di progettare un'intera avventura:
@@ -39,6 +43,8 @@ Puoi partire senza chiedere all'AI di progettare un'intera avventura:
 
 Il Divertoscopio può aiutarti a fare diagnosi, preparare, rivedere idee o approfondire tecniche. **La decisione finale resta tua.** Non devi delegare ciò che trovi piacevole: mappe, PNG, disegni, worldbuilding e dadi possono restare completamente umani.
 
+Se vuoi creare un regolamento originale, scegli **Voglio creare il mio GDR** nel percorso Master. Descrivi l’esperienza desiderata; prova un prototipo, concorda eventuali modifiche e salva separatamente il regolamento (`GDR-PERSONALE.md`) e lo stato della campagna (`SALVATAGGIO-CAMPAGNA.md`). Le modifiche non cambiano retroattivamente una prova già risolta.
+
 ## 2. Digli cosa ti piace, e soprattutto cosa NON vuoi delegare
 
 Le preferenze non devono diventare un questionario infinito. Puoi indicarne poche all'inizio e aggiungerle quando diventano utili.
@@ -46,12 +52,12 @@ Le preferenze non devono diventare un questionario infinito. Puoi indicarne poch
 | Area | Esempi da comunicare |
 |---|---|
 | **Esperienza** | Sono principiante / esperto; spiegami le regole solo quando servono |
-| **GDR e regole** | D&D 5e 2014, 2024, Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0), altro; specifica eventuali house rule |
+| **GDR e regole** | Indica sistema ed edizione dal [registro del supporto](SYSTEM-SUPPORT.md) oppure un altro GDR; specifica eventuali house rule |
 | **Atmosfera** | Avventuroso, comico, investigativo, oscuro, serio; puoi combinarli |
 | **Rischio e conseguenze** | Combattimenti impegnativi, mortalità, fallimenti significativi, misteri da risolvere |
 | **Ritmo** | Scene brevi, meno preamboli, descrizioni dettagliate quando importanti |
 | **Autonomia** | Non suggerire le soluzioni; non scegliere azioni o emozioni del mio PG |
-| **Dadi** | Tiro io dadi fisici e ti comunico il risultato / tira tu mostrando i calcoli |
+| **Dadi e altri randomizzatori** | Comunico risultati grezzi reali / autorizzo l’AI a usare uno strumento casuale disponibile. Per carte e token uso la procedura del GDR scelto |
 | **Limiti personali** | Temi che non voglio incontrare; contenuti da evitare o da trattare con discrezione |
 | **Creatività del Master** | Invento io PNG, mappe e trame: aiutami solo con coerenza e punti deboli |
 
@@ -64,6 +70,14 @@ Le preferenze non devono diventare un questionario infinito. Puoi indicarne poch
 > Amo preparare a mano mappe, incontri e storie. Non farli al posto mio: controlla contraddizioni, possibili tempi morti e alternative per i giocatori. Se manca un dato, chiedimelo invece di inventarlo.
 
 Le preferenze possono cambiare. Non occorre configurare tutto prima della prima sessione.
+
+### Fonti: tre livelli facoltativi, stesso gioco
+
+- **Universale (default):** Core e adapter pubblici disponibili; niente upload o ricerca esterna obbligatori.
+- **Ottimizzato:** scegli tu fonti specifiche legittime (per esempio un chiarimento ufficiale) da consultare quando servono.
+- **Specializzato:** fornisci nella tua chat soltanto materiale pertinente per cui disponi dei diritti d’uso necessari, compreso l’uso tramite AI. L’acquisto non equivale automaticamente a tale autorizzazione.
+
+Non sono tre abbonamenti o percentuali diverse. Puoi cambiare livello su richiesta senza cambiare edizione o stato valido. Se una fonte non è accessibile, il Divertoscopio deve dichiararlo; per una regola decisiva puoi concordare un ruling circoscritto, non spacciarlo per RAW. Non caricare manuali, dati personali o appunti riservati senza verificare diritti e accessi.
 
 ## 3. Velocità o risposte più ragionate?
 
@@ -91,6 +105,7 @@ Una chat lunga può perdere dettagli o confondere persone, luoghi e decisioni. I
 - preferenze sui dadi, sul tono e sul ruolo dell'AI;
 - informazioni incerte o da verificare, invece di inventare collegamenti;
 - versione/data e punto esatto da cui riprendere.
+- azioni ancora pendenti, effetti con scadenza, ricompense già riscosse e assistenza concordata, se pertinenti.
 
 **Comando pratico:**
 

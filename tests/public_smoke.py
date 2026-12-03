@@ -62,7 +62,10 @@ def browser_checks(view):
                 buttons.nth(i).click()
                 assert page.locator('#prompt-modal').is_visible()
                 notice = page.locator('#guarantee-start-notice')
-                assert notice.is_visible() and 'un contenuto di terzi' in notice.inner_text()
+                assert notice.is_visible() and notice.inner_text().strip() == 'Condizioni dell’Ultra-Garanzia'
+                assert notice.locator('a').get_attribute('href').endswith('/ULTRA-GARANZIA.md')
+                assert page.locator('#faq a[href$="/ULTRA-GARANZIA.md"]').count() >= 1
+                assert 'un contenuto di terzi che non possiamo' not in page.locator('body').inner_text()
                 assert notice.evaluate('(e)=>Boolean(e.compareDocumentPosition(document.getElementById("copy-and-open")) & Node.DOCUMENT_POSITION_FOLLOWING)')
                 assert page.locator('#generated-prompt').input_value() == 'https://github.com/massimilianobanini/divertoscopio\n\nIniziamo'
                 page.keyboard.press('Escape')

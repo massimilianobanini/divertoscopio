@@ -61,12 +61,13 @@ def browser_checks(view):
             for i in range(buttons.count()):
                 buttons.nth(i).click()
                 assert page.locator('#prompt-modal').is_visible()
-                notice = page.locator('#guarantee-start-notice')
-                assert notice.is_visible() and notice.inner_text().strip() == 'Condizioni dell’Ultra-Garanzia'
-                assert notice.locator('a').get_attribute('href').endswith('/ULTRA-GARANZIA.md')
+                assert page.locator('#guarantee-start-notice').count() == 0
+                assert page.locator('#prompt-modal a[href$="/ULTRA-GARANZIA.md"]').count() == 0
+                assert page.locator('#prompt-modal [aria-describedby="modal-description"]').count() == 1
+                assert page.locator('#garanzia a[href$="/ULTRA-GARANZIA.md"]').count() >= 1
                 assert page.locator('#faq a[href$="/ULTRA-GARANZIA.md"]').count() >= 1
+                assert 'La sola indisponibilità di contenuti protetti' in page.locator('#faq').text_content()
                 assert 'un contenuto di terzi che non possiamo' not in page.locator('body').inner_text()
-                assert notice.evaluate('(e)=>Boolean(e.compareDocumentPosition(document.getElementById("copy-and-open")) & Node.DOCUMENT_POSITION_FOLLOWING)')
                 assert page.locator('#generated-prompt').input_value() == 'https://github.com/massimilianobanini/divertoscopio\n\nIniziamo'
                 page.keyboard.press('Escape')
                 assert not page.locator('#prompt-modal').is_visible()

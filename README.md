@@ -274,3 +274,6 @@ I moduli NC-SA seguono le notice locali e la [politica dei moduli non commercial
 
 ### Ripresa e aiuto contestuale
 Scrivi «Riprendiamo» e fornisci il checkpoint per continuare senza rifare il setup; «Pausa», «Salva», «Mostra mappa» e «Torniamo al testo» sono richieste naturali. Le mappe sperimentali sono facoltative: la vista HTML è uno snapshot offline, non un VTT sincronizzato. Le funzionalità effettive dipendono da strumenti disponibili e adapter.
+
+### Integrità della partita (sperimentale)
+Il [registro di integrità](modules/INTEGRITA.md) è un piccolo modulo eseguibile per controllare alcune risorse e i fatti espliciti della partita. Non sostituisce le regole del GDR né garantisce memoria perfetta. È facoltativo, dopo l'avvio, quando serve e gli strumenti sono disponibili. Le istruzioni per la varietà narrativa e l'aiuto contestuale non aggiungono passaggi al menu iniziale.

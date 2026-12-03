@@ -1,4 +1,4 @@
-# Procedural Environment Engine — PEE V0.4D candidata (legacy V0.1 preservata)
+# Motore delle mappe — PEE V0.4D sperimentale (V0.1 conservata per compatibilità)
 
 Modulo originale del Divertoscopio. Attivalo dopo il gate, su richiesta di esplorazione/mappa o quando la precisione spaziale è necessaria alla procedura dell'adapter. Non è un sistema di risoluzione e non sostituisce le regole del GDR attivo. Nessuna nuova domanda o mappa obbligatoria nell'avvio rapido. Se il grafo del Core è sufficiente, continua senza caricare codice o coordinate. Modalità grafica sempre facoltativa. Se il regolamento richiede precisione, mantieni almeno distanze e posizioni necessarie senza imporre un disegno.
 
@@ -36,3 +36,6 @@ Non cambiare la topologia al cambio vista. Dopo opt-in e solo necessità, il pac
 
 ## UX2 — visualizzatore offline
 La mappa HTML è una mappa salvata, non uno stato live. Consente selezione diretta di elementi osservati, righello a due punti, scelta del segnalino, pan, minimappa del ritaglio, quote degli estremi e bozze da copiare in chat. Queste bozze non sono azioni eseguite. Il Master controlla revisione, stato e regole prima di risolvere; parametri degli incantesimi da fonti consentite, mai inventati. Vedi `../UX-INTERAZIONI.md`.
+
+### Autorità e integrazione
+Il PEE è l'autorità dei soli fatti spaziali migrati e verificati. Il registro sperimentale di integrità della partita è separato e non esegue transazioni atomiche fra i due motori. Per azioni che coinvolgono entrambi, prepara l'esito secondo l'adapter, controlla revisioni e autorizzazioni, conserva gli identificativi delle ricevute e riconcilia lo stato prima di narrare; se un aggiornamento fallisce, non ripetere consumi o movimento alla cieca. Ferma la sola risoluzione incoerente e applica una correzione autorizzata. Non dichiarare sincronizzazione o integrazione completa.

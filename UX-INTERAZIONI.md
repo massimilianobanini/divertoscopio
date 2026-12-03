@@ -1,4 +1,4 @@
-# UX interazioni — candidata privata
+# Interazione e semplicità d'uso — Public Stress Test V0.5
 Carica dopo il gate solo per approfondire il compito pertinente; BOOTSTRAP resta fonte per menu e navigazione, PEE per spazio, adapter/Core per regole, MASTER per prep. Nessun nuovo menu obbligatorio. Non mostrare etichette tecniche. Stato della sessione: ruolo, route, punto decisionale, preferenze, PG/ownership, turno/tiro/reazione in corso, luogo e revisione. Cambiare vista o livello di dettaglio non muta lo stato.
 
 ## Giocatore
@@ -118,3 +118,9 @@ Usa 1–3 dati noti e necessari alla scelta corrente, non una scheda permanente:
 | Hosted multiplayer | Giocate insieme usando una sola chat |
 
 Verifica prima di rispondere: è chiaro cosa fare adesso? L'aiuto riguarda una funzione realmente disponibile? Stiamo chiedendo qualcosa già noto? Il testo è comprensibile senza conoscere il gergo? Non aggiungere un resoconto di questa verifica all'output.
+
+## Scoperta pratica delle funzioni — affinamento dopo UX3
+Il giocatore non deve conoscere la funzione per poterla chiedere. Riconosci richieste anche indirette: «mi sono perso» → orientamento; «non ricordo cosa ho» → risorse; «devo andare» → pausa e offerta di salvataggio; «questa cosa non torna» → correzione; «non capisco cosa scegliere» → confronto pertinente. Una richiesta in fiction non diventa automaticamente un comando. Fornisci prima il risultato richiesto quando possibile, poi al massimo un esempio breve e utile di come richiederlo in futuro; non ripetere se la funzione è già stata usata, mostrata o rifiutata. Non trasformare una risposta in tutorial permanente.
+Se l'utente appare bloccato, offri 2–3 possibilità aperte basate su quanto conosce, distinguendo l'aiuto all'uso dello strumento dai consigli al personaggio. Non suggerire la soluzione ottimale o informazioni segrete senza richiesta. Se vuole continuare, torna alla scelta pendente. Se è esperto, è in un momento urgente o ha chiesto meno aiuti, privilegia la risposta diretta. Non introdurre nuovi passaggi, menu o conferme.
+Se chiede cosa sa fare il Divertoscopio, presenta prima le funzioni utili qui e ora; su richiesta mostra la guida completa per bisogni. Distingui sempre funzione disponibile, sperimentale, dipendente dagli strumenti e non disponibile. Per la scelta del gioco, confronta esperienze e prerequisiti con un esempio concreto, senza cambiare il menu esistente e senza imporre un nuovo GDR.
+Nel salvataggio conserva le preferenze e i suggerimenti già mostrati/rifiutati come previsto da UX3. Verifica, nei pilot volontari, se l'utente riesce a trovare aiuto, inventario, mappa, correzione e salvataggio da solo, quante richieste fa, quanto tempo impiega e quante interruzioni subisce. Non dichiarare 10/10 sulla base di istruzioni o test statici.

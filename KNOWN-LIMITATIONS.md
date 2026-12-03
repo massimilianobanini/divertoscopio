@@ -2,6 +2,15 @@
 
 Il Divertoscopio è **gratuito, con Core open source, moduli a licenza specifica e ancora in fase di test pubblico**. Questa pagina spiega cosa aspettarti; **non è necessario leggerla tutta prima di iniziare**.
 
+## Stato attuale — V0.5, 3 dicembre 2026
+
+- La pubblicazione GitHub Pages e il controllo automatico di integrità (compresi test Python e browser offline) dell'ultimo consolidamento sono riusciti. I test sintetici non equivalgono a partite indipendenti.
+- Il motore delle mappe PEE V0.4D è pubblico in forma sperimentale: la mappa HTML è una vista offline, non sincronizzata; la geometria verificata non è un arbitraggio completo delle regole.
+- Il modulo sperimentale di integrità della partita controlla risorse intere limitate, turni, ricevute, fatti espliciti e ripristino del proprio registro quando eseguito. Non verifica da solo il canone narrativo, le regole del GDR, la correttezza degli esiti dell'adapter o le autorizzazioni di rete. Nessuna integrazione automatica completa con la chat o con il PEE. Se non può essere eseguito, resta il controllo testuale.
+- I menu iniziali restano invariati. Aiuto contestuale e varietà narrativa sono contratti da verificare con utenti reali; l'obiettivo di due minuti non è garantito per tutte le piattaforme e situazioni.
+- Ultra-Garanzia 1.1: condizioni pubbliche attive; richieste valutate manualmente. Il modulo e il backend non sono stati nuovamente collaudati per la 1.1. Nessuna nuova verifica economica dei contatori.
+- La documentazione storica sotto questa sezione descrive prove precedenti; non usarla come dato aggiornato di affidabilità.
+
 ## Limiti della V0.5
 
 Le nuove istruzioni riguardano il Core cross-system, il tutorial durante il gioco, gli infobox testuali, il Cultural Layer, il Design Lab e la continuità di campagna. Sono contratti operativi, non un motore deterministico: ChatGPT può non seguirli, dimenticare stato o applicare regole errate. La sola presenza del testo e i controlli locali non dimostrano l’efficacia in una partita.
@@ -25,7 +34,7 @@ Il [registro SYSTEM-SUPPORT](SYSTEM-SUPPORT.md) è l’unica fonte pubblica dell
 | **Giocare in chat con l'AI** | Supporto pubblico attuale: **ChatGPT**. Il percorso più provato è **D&D 5e 2014 / SRD 5.1**, soprattutto un giocatore, livello 1 e avventure testuali brevi. |
 | **Costi e interruzioni** | **Nessun credito, token a consumo, tariffa per turno o abbonamento del Divertoscopio.** ChatGPT può avere piani a pagamento, limiti di utilizzo per modelli e strumenti e limiti di contesto. Nessuna garanzia di gioco infinito o senza pause. |
 | **Usarlo come Master** | Più maturo per **preparare, analizzare e migliorare** le sessioni; l'assistenza continuativa in diretta a un tavolo complesso è ancora poco verificata. |
-| **Giocare a D&D 2024 o Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0)** | Adapter candidati pubblicati, ma **non ancora validati quanto D&D 2014**. Per il supporto Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0) resta distinto il chiarimento di licenza descritto nelle [notice](THIRD-PARTY-NOTICES.md). |
+| **Giocare a D&D 2024 o Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0)** | Adapter candidati pubblicati, ma **non ancora validati quanto D&D 2014**. Per Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0) si applicano le condizioni e le attribuzioni riportate nelle [notice](THIRD-PARTY-NOTICES.md). |
 | **Giocare in più persone** | È predisposta la modalità **HOSTED / SINGLE-CHAT**: una persona inoltra le azioni degli altri. Non equivale a chat collaborativa sincronizzata ed è poco validata con gruppi reali. |
 | **Usare Gemini o Claude** | **Non supportati pubblicamente al momento** in base ai test effettuati; questo non dimostra che non possano funzionare in futuro. |
 | **Aggiungere immagini, musica o mappe** | Possibili come integrazioni, soprattutto su richiesta; possono introdurre **attesa e attrito**, quindi il percorso standard privilegia il testo. |
@@ -41,7 +50,7 @@ Per le stime tecniche dei sistemi, consulta [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.m
 
 ## Fotografia storica — 8 ottobre 2026
 
-Questa è la **fotografia del repository oggi**, distinta dagli esiti dei test di agosto/settembre riportati sotto. `IMPLEMENTATO` significa che le istruzioni e i controlli di comportamento sono disponibili su GitHub; `VALIDATO` richiede risultati osservati in partite indipendenti. Una suite documentale PASS **non** dimostra che ChatGPT eseguirà sempre quelle istruzioni.
+Questa è la **fotografia storica del repository all'8 ottobre 2026**, distinta dagli esiti dei test di agosto/settembre riportati sotto. `IMPLEMENTATO` significa che le istruzioni e i controlli di comportamento sono disponibili su GitHub; `VALIDATO` richiede risultati osservati in partite indipendenti. Una suite documentale PASS **non** dimostra che ChatGPT eseguirà sempre quelle istruzioni.
 
 | Funzionalità | Cosa è disponibile nel repository pubblico | Evidenza effettiva / limite oggi |
 |---|---|---|
@@ -65,9 +74,9 @@ Questa è la **fotografia del repository oggi**, distinta dagli esiti dei test d
 DA QUI IN POI — DETTAGLI DI APPROFONDIMENTO
 
 Stato: pubblico per tester / sperimentale  
-Versione corrente: Public Stress Test V0.3 / V0.4 Candidate  
+Versione alla data della ricognizione storica: Public Stress Test V0.3 / V0.4 Candidate  
 Prima ricognizione dettagliata: 18/09/2026  
-**Ultima verifica tecnica delle capacità: 08/10/2026** (nuove capacità e suite statiche; NON nuova validazione di actual play). **Revisione espositiva: 24/10/2026**, senza nuove verifiche funzionali.  
+**Verifica tecnica storica delle capacità: 08/10/2026** (nuove capacità e suite statiche; NON nuova validazione di actual play). **Revisione espositiva: 24/10/2026**, senza nuove verifiche funzionali.  
 Le date precedenti nelle sezioni tecniche indicano quando una specifica prova è stata effettuata, non la data dell'ultima versione.
 
 SCOPO  

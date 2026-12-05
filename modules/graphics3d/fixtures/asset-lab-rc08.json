@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "scene": "lab-rc08",
+  "revision": "lab-rc08-0",
+  "scale": 1.5,
+  "basis": "Laboratorio di asset originale: non una sessione di gioco.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    },
+    {
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio"
+    }
+  ],
+  "entities": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Guerriero",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": true,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "goblin",
+      "type": "goblin",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "label": "Goblin",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 180,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "color": "#6d543b"
+      }
+    },
+    {
+      "id": "civilian",
+      "type": "civilian",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "label": "Civile",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "color": "#426a83",
+        "robe": true
+      }
+    },
+    {
+      "id": "guard",
+      "type": "guard",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "label": "Guardia",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 180,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "equipment": "staff",
+        "color": "#726150"
+      }
+    },
+    {
+      "id": "skeleton_guard",
+      "type": "skeleton_guard",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "label": "Scheletro attivo",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "aged": true,
+        "equipment": "sword"
+      }
+    },
+    {
+      "id": "wolf",
+      "type": "wolf",
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "label": "Lupo",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 180,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "color": "#8c867c"
+      }
+    },
+    {
+      "id": "spider",
+      "type": "spider",
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "label": "Ragno",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "rat",
+      "type": "rat",
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "label": "Ratto",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 180,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "bed",
+      "type": "bed",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "label": "Letto",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "bench",
+      "type": "bench",
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "label": "Panca",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 180,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "wardrobe",
+      "type": "wardrobe",
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "label": "Armadio",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "chest",
+      "type": "chest",
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "label": "Forziere",
+      "description": "Modello dimostrativo originale.",
+      "memory": false,
+      "owned": false,
+      "facing": 180,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    }
+  ],
+  "edges": []
+}

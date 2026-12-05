@@ -39,3 +39,7 @@ La mappa HTML è una mappa salvata, non uno stato live. Consente selezione diret
 
 ### Autorità e integrazione
 Il PEE è l'autorità dei soli fatti spaziali migrati e verificati. Il registro sperimentale di integrità della partita è separato e non esegue transazioni atomiche fra i due motori. Per azioni che coinvolgono entrambi, prepara l'esito secondo l'adapter, controlla revisioni e autorizzazioni, conserva gli identificativi delle ricevute e riconcilia lo stato prima di narrare; se un aggiornamento fallisce, non ripetere consumi o movimento alla cieca. Ferma la sola risoluzione incoerente e applica una correzione autorizzata. Non dichiarare sincronizzazione o integrazione completa.
+
+## Motore grafico sperimentale (facoltativo)
+
+Solo se il giocatore chiede una mappa grafica avanzata, consultare `modules/graphics3d/README.md` (dal root) e proporre la demo locale se disponibile. Il viewer non determina regole, percorribilità, esiti o visibilità: usa esclusivamente proiezioni PEE/Master player-safe e scambio manuale. Rilievi visivi non implicano nuove collisioni; rampe tattiche non disponibili nel PEE pubblico. Nessun MCP o collegamento persistente a ChatGPT. Per il gioco testuale non leggere né caricare modulo, renderer, cataloghi o asset; mantenere il fallback esistente.

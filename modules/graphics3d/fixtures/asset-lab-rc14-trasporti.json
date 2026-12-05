@@ -1,0 +1,396 @@
+{
+  "schema": 1,
+  "scene": "lab-rc14-trasporti",
+  "revision": "lab-rc14-trasporti-0",
+  "scale": 1.5,
+  "basis": "Laboratorio sintetico RC14; rappresentazioni visuali senza conseguenze canoniche.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        1,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        1,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        2,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        3,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        1,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        2,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    },
+    {
+      "at": [
+        3,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "trasporti",
+      "material": "asphalt"
+    }
+  ],
+  "edges": [],
+  "entities": [
+    {
+      "id": "asset-0",
+      "type": "wagon",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Carro",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-1",
+      "type": "car",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "label": "Automobile",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-2",
+      "type": "truck",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "label": "Autocarro",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-3",
+      "type": "motorcycle",
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "label": "Motocicletta",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-4",
+      "type": "boat",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "label": "Barca",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-5",
+      "type": "railcar",
+      "at": [
+        2,
+        4,
+        0
+      ],
+      "label": "Vagone",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    }
+  ]
+}

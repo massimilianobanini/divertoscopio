@@ -277,3 +277,7 @@ Scrivi «Riprendiamo» e fornisci il checkpoint per continuare senza rifare il s
 
 ### Integrità della partita (sperimentale)
 Il [registro di integrità](modules/INTEGRITA.md) è un piccolo modulo eseguibile per controllare alcune risorse e i fatti espliciti della partita. Non sostituisce le regole del GDR né garantisce memoria perfetta. È facoltativo, dopo l'avvio, quando serve e gli strumenti sono disponibili. Le istruzioni per la varietà narrativa e l'aiuto contestuale non aggiungono passaggi al menu iniziale.
+
+## Motore grafico sperimentale (opzionale)
+
+[Guida al viewer locale](modules/graphics3d/README.md). Non necessario per il gioco testuale e senza connessione automatica a ChatGPT.

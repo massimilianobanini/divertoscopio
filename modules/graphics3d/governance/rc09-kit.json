@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "original": true,
+  "basetta": false,
+  "types": {
+    "desk": "Scrivania",
+    "fireplace": "Camino",
+    "stove": "Stufa",
+    "rug": "Tappeto",
+    "screen": "Paravento",
+    "throne": "Trono",
+    "banner": "Stendardo",
+    "well": "Pozzo",
+    "stalagmite": "Stalagmite",
+    "crystal": "Cristalli",
+    "mine_cart": "Carrello da miniera",
+    "rails": "Binari",
+    "support_beam": "Trave di sostegno",
+    "anvil": "Incudine",
+    "stool": "Sgabello",
+    "washbasin": "Lavabo"
+  },
+  "parameters": {
+    "facing": "rotation",
+    "visual_scale": [
+      0.65,
+      1.25
+    ],
+    "color": "main material where defined"
+  },
+  "recipes": {
+    "casa": [
+      "desk",
+      "fireplace",
+      "rug",
+      "screen",
+      "washbasin",
+      "bed",
+      "wardrobe",
+      "chair",
+      "civilian"
+    ],
+    "locanda": [
+      "stove",
+      "stool",
+      "bench",
+      "table",
+      "barrel",
+      "crate",
+      "fireplace",
+      "rug",
+      "civilian"
+    ],
+    "castello": [
+      "throne",
+      "banner",
+      "screen",
+      "rug",
+      "pillar",
+      "guard",
+      "bench",
+      "chest",
+      "brazier"
+    ],
+    "miniera": [
+      "stalagmite",
+      "crystal",
+      "mine_cart",
+      "rails",
+      "support_beam",
+      "anvil",
+      "well",
+      "rat",
+      "crate"
+    ]
+  },
+  "rule": "Decorative only; do not infer collision, traversability, inventory or illumination. No third-party model files."
+}

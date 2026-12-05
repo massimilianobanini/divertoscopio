@@ -1,0 +1,549 @@
+{
+  "schema": 1,
+  "scene": "lab-rc10-museo",
+  "revision": "lab-rc10-museo-0",
+  "scale": 1.5,
+  "basis": "Laboratorio sintetico: non una sessione di gioco.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio museo",
+      "material": "marble"
+    }
+  ],
+  "entities": [
+    {
+      "id": "display_case",
+      "type": "display_case",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Teca espositiva",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "pedestal",
+      "type": "pedestal",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "label": "Piedistallo",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "statue",
+      "type": "statue",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "label": "Statua",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "painting",
+      "type": "painting",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "label": "Quadro",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "rope_barrier",
+      "type": "rope_barrier",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "label": "Cordone espositivo",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "pillar",
+      "type": "pillar",
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "label": "pillar",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "guard",
+      "type": "guard",
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "label": "guard",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "bench",
+      "type": "bench",
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "label": "bench",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "civilian",
+      "type": "civilian",
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "label": "civilian",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "0-0-N",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "0-0-W",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "0-1-W",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "0-2-W",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "0-3-W",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "0-3-S",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "dir": "S",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "1-0-N",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "2-0-N",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "2-3-S",
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "dir": "S",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "3-0-N",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "3-0-E",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "3-1-E",
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "3-2-E",
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "3-3-S",
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "dir": "S",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    },
+    {
+      "id": "3-3-E",
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall",
+      "material": "plaster"
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "schema": 1,
+  "scene": "lab-rc09-castello",
+  "revision": "lab-rc09-castello-0",
+  "scale": 1.5,
+  "basis": "Laboratorio sintetico: non una sessione di gioco.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        1,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    },
+    {
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "Laboratorio castello",
+      "material": "marble"
+    }
+  ],
+  "entities": [
+    {
+      "id": "throne",
+      "type": "throne",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Trono",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "banner",
+      "type": "banner",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "label": "Stendardo",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "screen",
+      "type": "screen",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "label": "Paravento",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "rug",
+      "type": "rug",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "label": "Tappeto",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "pillar",
+      "type": "pillar",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "label": "pillar",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "guard",
+      "type": "guard",
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "label": "guard",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "bench",
+      "type": "bench",
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "label": "bench",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "chest",
+      "type": "chest",
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "label": "chest",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "brazier",
+      "type": "brazier",
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "label": "brazier",
+      "description": "Modello originale dimostrativo; nessuna azione risolta.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "0-0-N",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "0-0-W",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "0-1-W",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "0-2-W",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "0-3-W",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "dir": "W",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "0-3-S",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "dir": "S",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "1-0-N",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "2-0-N",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "2-3-S",
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "dir": "S",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "3-0-N",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "dir": "N",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "3-0-E",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "3-1-E",
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "3-2-E",
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "3-3-S",
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "dir": "S",
+      "memory": false,
+      "state": "wall"
+    },
+    {
+      "id": "3-3-E",
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "dir": "E",
+      "memory": false,
+      "state": "wall"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "scene": "lab-rc24-rilievo",
+  "scale": 1.5,
+  "basis": "Ultima proiezione PEE autorizzata; quote celle e attori autorizzate; quote dei muri e dei volumi osservati; modelli illustrativi, non misure tattiche.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0.0,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        230,
+        -70
+      ]
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0.0,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -70,
+        230,
+        90,
+        -210
+      ]
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0.0,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -210,
+        90,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0.3,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        230,
+        -70
+      ]
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0.3,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -70,
+        230,
+        90,
+        -210
+      ]
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0.3,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -210,
+        90,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0.6,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        230,
+        -70
+      ]
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0.6,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -70,
+        230,
+        90,
+        -210
+      ]
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0.6,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -210,
+        90,
+        150,
+        -150
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "label": "Darian",
+      "description": "Ultima osservazione autorizzata.",
+      "memory": false,
+      "owned": true,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    }
+  ],
+  "edges": [],
+  "revision": "v-348221675b421435fdcc"
+}

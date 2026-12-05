@@ -1,0 +1,760 @@
+{
+  "schema": 1,
+  "scene": "lab-rc14-nemici3",
+  "revision": "lab-rc14-nemici3-0",
+  "scale": 1.5,
+  "basis": "Laboratorio sintetico RC14; rappresentazioni visuali senza conseguenze canoniche.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        0,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        0,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        1,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        2,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        3,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        4,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    },
+    {
+      "at": [
+        5,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "nemici3",
+      "material": "dirt"
+    }
+  ],
+  "edges": [],
+  "entities": [
+    {
+      "id": "asset-0",
+      "type": "creature",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "ghost",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "ghost"
+      }
+    },
+    {
+      "id": "asset-1",
+      "type": "creature",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "label": "specter",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "specter"
+      }
+    },
+    {
+      "id": "asset-2",
+      "type": "creature",
+      "at": [
+        4,
+        0,
+        0
+      ],
+      "label": "animated_armor",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "animated_armor"
+      }
+    },
+    {
+      "id": "asset-3",
+      "type": "creature",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "label": "snake",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "snake"
+      }
+    },
+    {
+      "id": "asset-4",
+      "type": "creature",
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "label": "giant_snake",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "giant_snake"
+      }
+    },
+    {
+      "id": "asset-5",
+      "type": "creature",
+      "at": [
+        4,
+        2,
+        0
+      ],
+      "label": "insect_swarm",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "insect_swarm"
+      }
+    },
+    {
+      "id": "asset-6",
+      "type": "creature",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "label": "spider_swarm",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "spider_swarm"
+      }
+    },
+    {
+      "id": "asset-7",
+      "type": "creature",
+      "at": [
+        2,
+        4,
+        0
+      ],
+      "label": "wolf",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "canine"
+      }
+    },
+    {
+      "id": "asset-8",
+      "type": "creature",
+      "at": [
+        4,
+        4,
+        0
+      ],
+      "label": "construct",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "golem"
+      }
+    },
+    {
+      "id": "asset-9",
+      "type": "creature",
+      "at": [
+        0,
+        6,
+        0
+      ],
+      "label": "raptor",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "family": "raptor"
+      }
+    }
+  ]
+}

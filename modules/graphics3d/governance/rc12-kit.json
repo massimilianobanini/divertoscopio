@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "original": true,
+  "basetta": false,
+  "types": {
+    "hospital_bed": "Letto ospedaliero",
+    "iv_stand": "Asta per flebo",
+    "wheelchair": "Sedia a rotelle",
+    "medical_cabinet": "Armadio sanitario",
+    "patient_monitor": "Monitor paziente",
+    "conveyor": "Nastro trasportatore",
+    "pipe_valve": "Tubazione con valvola",
+    "industrial_motor": "Motore industriale",
+    "workbench": "Banco da lavoro",
+    "pallet": "Pallet",
+    "control_console": "Consolle di comando",
+    "cryo_pod": "Capsula fantascientifica",
+    "airlock_panel": "Pannello di portello",
+    "server_rack": "Armadio elettronico",
+    "cargo_pod": "Modulo di carico"
+  },
+  "recipes": {
+    "ospedale": [
+      "hospital_bed",
+      "iv_stand",
+      "wheelchair",
+      "medical_cabinet",
+      "patient_monitor",
+      "civilian",
+      "desk",
+      "chair",
+      "marker"
+    ],
+    "industria": [
+      "conveyor",
+      "pipe_valve",
+      "industrial_motor",
+      "workbench",
+      "pallet",
+      "civilian",
+      "desk",
+      "chair",
+      "marker"
+    ],
+    "astronave": [
+      "control_console",
+      "cryo_pod",
+      "airlock_panel",
+      "server_rack",
+      "cargo_pod",
+      "civilian",
+      "desk",
+      "chair",
+      "marker"
+    ]
+  },
+  "rule": "Decorative only; no implied occupancy, medical effect, electrical power, machine function, pressure, collision or access."
+}

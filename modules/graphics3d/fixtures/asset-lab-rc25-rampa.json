@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "scene": "lab-rc25-rampa",
+  "scale": 1.5,
+  "basis": "Ultima proiezione PEE autorizzata; quote celle e attori autorizzate; quote dei muri e dei volumi osservati; modelli illustrativi, non misure tattiche.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0.0,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0.0,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0.0,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0.3,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0.3,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0.3,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0.6,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0.6,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0.6,
+      "label": "Prato osservato",
+      "memory": false,
+      "illumination": "bright",
+      "material": "grass",
+      "relief_mm": [
+        -150,
+        150,
+        150,
+        -150
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "hero",
+      "type": "humanoid",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Darian",
+      "description": "Ultima osservazione autorizzata.",
+      "memory": false,
+      "owned": true,
+      "facing": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {
+        "armor": "plate",
+        "hand": "sword",
+        "offhand": "shield",
+        "pose": "combat",
+        "role": "fighter",
+        "species": "human"
+      }
+    },
+    {
+      "id": "link-25c170e680964d2858ef",
+      "type": "marker",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Partenza: cammino — [1, 0, 0] · 0.3 m",
+      "description": "Estremo di partenza di un collegamento diretto; altro estremo [1, 0, 0], modalità cammino. Nessuna geometria o percorribilità dedotta; chiedere al Master.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0.22,
+        0.22
+      ],
+      "state": "",
+      "variant": {},
+      "link": {
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "to": [
+          1,
+          0,
+          0
+        ],
+        "from_z": 0.0,
+        "to_z": 0.3,
+        "mode": "walk",
+        "role": "start"
+      }
+    },
+    {
+      "id": "link-ded45293c36372239e14",
+      "type": "marker",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "label": "Arrivo: cammino — [0, 0, 0] · 0 m",
+      "description": "Estremo di arrivo di un collegamento diretto; altro estremo [0, 0, 0], modalità cammino. Nessuna geometria o percorribilità dedotta; chiedere al Master.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0.22,
+        0.22
+      ],
+      "state": "",
+      "variant": {},
+      "link": {
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "to": [
+          1,
+          0,
+          0
+        ],
+        "from_z": 0.0,
+        "to_z": 0.3,
+        "mode": "walk",
+        "role": "end"
+      }
+    }
+  ],
+  "edges": [],
+  "revision": "v-6328ab9537e7d220641f"
+}

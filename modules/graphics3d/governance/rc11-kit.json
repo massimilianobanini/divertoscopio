@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "original": true,
+  "basetta": false,
+  "types": {
+    "checkout": "Cassa commerciale",
+    "shelf": "Scaffale commerciale",
+    "shopping_cart": "Carrello della spesa",
+    "fridge": "Frigorifero espositivo",
+    "display_counter": "Banco espositivo",
+    "office_desk": "Scrivania da ufficio",
+    "office_chair": "Sedia da ufficio",
+    "computer": "Computer",
+    "filing_cabinet": "Classificatore",
+    "printer": "Stampante",
+    "school_desk": "Banco scolastico",
+    "blackboard": "Lavagna",
+    "locker": "Armadietto",
+    "book_cart": "Carrello dei libri",
+    "lectern": "Leggio"
+  },
+  "recipes": {
+    "negozio": [
+      "checkout",
+      "shelf",
+      "shopping_cart",
+      "fridge",
+      "display_counter",
+      "civilian",
+      "crate",
+      "bench",
+      "marker"
+    ],
+    "ufficio": [
+      "office_desk",
+      "office_chair",
+      "computer",
+      "filing_cabinet",
+      "printer",
+      "civilian",
+      "desk",
+      "chair",
+      "marker"
+    ],
+    "scuola": [
+      "school_desk",
+      "blackboard",
+      "locker",
+      "book_cart",
+      "lectern",
+      "bookshelf",
+      "chair",
+      "civilian",
+      "marker"
+    ]
+  },
+  "rule": "Decorative only; no implied contents, electrical state, function, collision or access."
+}

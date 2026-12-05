@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "scene": "lab-rc19-aree",
+  "revision": "lab-rc19-aree-1",
+  "scale": 1.5,
+  "basis": "Laboratorio sintetico: volumi grafici dimostrativi, non incantesimi o partita reale.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    },
+    {
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "z": 0,
+      "label": "Sala di prova",
+      "memory": false
+    }
+  ],
+  "entities": [
+    {
+      "id": "volume-demo-fire",
+      "type": "volume",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Fuoco",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "fire"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    },
+    {
+      "id": "volume-demo-frost",
+      "type": "volume",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "label": "Gelo",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "frost"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    },
+    {
+      "id": "volume-demo-poison",
+      "type": "volume",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "label": "Veleno",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "poison"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    },
+    {
+      "id": "volume-demo-lightning",
+      "type": "volume",
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "label": "Fulmine",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "lightning"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    },
+    {
+      "id": "volume-demo-arcane",
+      "type": "volume",
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "label": "Arcano",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "arcane"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    },
+    {
+      "id": "volume-demo-radiant",
+      "type": "volume",
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "label": "Radiante",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "radiant"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    },
+    {
+      "id": "volume-demo-shadow",
+      "type": "volume",
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "label": "Ombra",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "shadow"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    },
+    {
+      "id": "volume-demo-mist",
+      "type": "volume",
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "label": "Nebbia",
+      "description": "Volume sintetico dimostrativo; nessuna conseguenza di gioco.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "variant": {
+        "height_m": 1.2,
+        "effect": "mist"
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "z": 0.03
+    }
+  ],
+  "edges": []
+}

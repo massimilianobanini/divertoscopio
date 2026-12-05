@@ -1,0 +1,28 @@
+name: Repository capacity gate
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  repository-budget:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Validate tracked tree budgets
+        run: python3 modules/graphics3d/governance/budget_check.py --repo . --ref HEAD --base-ref HEAD^
+      - name: Test capacity gate
+        run: python3 -m unittest discover -s modules/graphics3d/tests -p test_budget.py -v
+      - name: Test public graphics contracts
+        run: node --test modules/graphics3d/tests/*.test.cjs
+      - name: Test public bridge and compatibility
+        working-directory: modules/graphics3d
+        env:
+          PYTHONPATH: tests:.
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 -m unittest test_bridge test_kit test_legacy_real test_rc09 test_rc10 test_rc11 test_rc12 test_rc13 test_rc14 test_rc17 test_rc18 test_tactical_real test_volume_real

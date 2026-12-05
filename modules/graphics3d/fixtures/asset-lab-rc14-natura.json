@@ -1,0 +1,524 @@
+{
+  "schema": 1,
+  "scene": "lab-rc14-natura",
+  "revision": "lab-rc14-natura-0",
+  "scale": 1.5,
+  "basis": "Laboratorio sintetico RC14; rappresentazioni visuali senza conseguenze canoniche.",
+  "cells": [
+    {
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        0,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        1,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        2,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        3,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        4,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        0,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        5,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        0,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        6,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        0,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        1,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        2,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    },
+    {
+      "at": [
+        3,
+        7,
+        0
+      ],
+      "z": 0,
+      "memory": false,
+      "label": "natura",
+      "material": "grass"
+    }
+  ],
+  "edges": [],
+  "entities": [
+    {
+      "id": "asset-0",
+      "type": "pine",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "label": "Conifera",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-1",
+      "type": "oak",
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "label": "Quercia",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-2",
+      "type": "bush",
+      "at": [
+        0,
+        2,
+        0
+      ],
+      "label": "Cespuglio",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-3",
+      "type": "boulder",
+      "at": [
+        2,
+        2,
+        0
+      ],
+      "label": "Masso",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-4",
+      "type": "mountain_rock",
+      "at": [
+        0,
+        4,
+        0
+      ],
+      "label": "Roccia montana",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-5",
+      "type": "fallen_log",
+      "at": [
+        2,
+        4,
+        0
+      ],
+      "label": "Tronco caduto",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-6",
+      "type": "tent",
+      "at": [
+        0,
+        6,
+        0
+      ],
+      "label": "Tenda",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    },
+    {
+      "id": "asset-7",
+      "type": "campfire",
+      "at": [
+        2,
+        6,
+        0
+      ],
+      "label": "Fal\u00f2 scenografico",
+      "description": "Modello procedurale di prova.",
+      "memory": false,
+      "owned": false,
+      "facing": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "state": "",
+      "variant": {}
+    }
+  ]
+}

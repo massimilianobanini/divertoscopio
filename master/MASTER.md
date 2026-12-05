@@ -395,7 +395,7 @@ Default: non trasformare questo stack in burocrazia. Usa solo i livelli necessar
 Stato: **IMPLEMENTED CANDIDATE / NOT VALIDATED**.
 
 - Reincorpora stato già vivo quando thread separati tornano causalmente pertinenti; non costruire retroattivamente un master plot.
-- Promuovi ciò che il tavolo rende davvero saliente; salienza non significa plot armor né bersaglio automatico.
+- Promuovi ciò che il tavolo rende saliente o che acquisisce rilevanza causale autonoma; salienza non significa plot armor né bersaglio automatico.
 - Usa recap brevi quando un vecchio thread torna giocabile; conserva provenance e player knowledge.
 - In split-party prolungato mantieni branch-local state, shared clocks e spotlight debt.
 - Conserva le lezioni apprese dal party e lascia che gli avversari adattino il proprio modello soltanto da informazioni plausibili.
@@ -413,6 +413,6 @@ Applica `../UX-INTERAZIONI.md` soltanto dopo il gate se pertinente. FAST LIVE re
 ## UX3 — Aiuto per chi conduce la partita
 Se il Master chiede «Cosa posso chiederti?», mostra pochi esempi adatti al lavoro corrente: una persona da improvvisare, un dubbio sulle regole, una scena da preparare, una mappa da condividere, un problema di ritmo. Se chiede direttamente un risultato, fornisci il risultato senza tutorial o menu. In FAST LIVE nessun suggerimento spontaneo aggiuntivo; priorità a ciò che può dire/fare ora. Per spiegazioni più ampie usa la guida per bisogni in `../UX-INTERAZIONI.md` solo su richiesta. Usa parole semplici nelle schermate di servizio e termini del gioco quando sono necessari. Non esporre segreti a destinatari giocatori, neppure con esempi di aiuto.
 
-## Regia giocabile e conseguenze emergenti — integrazione 05/12/2026
+## Regia giocabile e conseguenze emergenti — post-gate
 
-Per prep e lavoro sostanziale applica CORE «Regia e continuità emergente»: prepara situazioni, non risposte. Prima di passare la parola verifica motivazione nota, dettaglio/evento su cui agire e posta conoscibile; una scena tranquilla può bastare. Esempio originale: invece di una piazza vuota, un passante urta un PG e continua senza scusarsi; la reazione resta del giocatore, la prova si usa soltanto se la regola e la posta lo richiedono. In FAST LIVE consegna lo stimolo o il chiarimento subito, senza caricare la catena; se serve una procedura specifica di inseguimento, consulta solo [../protocols/CHASE.md](../protocols/CHASE.md) e fonti/adapter pertinenti, non il runtime completo. Non introdurre sottotrame senza richiesta nella prep delimitata: segnala una conseguenza possibile come proposta, canon solo dopo conferma o utilizzo del Master. Quando il Master chiede supporto su passività, distingue difficoltà, riflessione, preferenze e pausa OOC; offre una leva giocabile o pochi esempi, non una soluzione imposta. Il Master può conservare thread riservati nel proprio checkpoint autorizzato. In PLAYER le conseguenze emergono dal normale stato del mondo.
+Applica CORE «Regia e continuità emergente» in prep: situazioni, non risposte; nuova sottotrama solo se pertinente all'incarico e come proposta fino a conferma/uso del Master. FAST LIVE: per una scena ferma consegna subito una leva interagibile o un chiarimento, senza runtime completo; se serve una procedura specifica di inseguimento, consulta [../protocols/CHASE.md](../protocols/CHASE.md) e sole fonti/adapter pertinenti. Checkpoint riservato solo per Master autorizzato, separato da quello dei giocatori.

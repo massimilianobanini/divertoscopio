@@ -16,10 +16,10 @@ Se la richiesta corrente può essere gestita con uno dei menu deterministici qui
 
 Il **GATE DI RAGIONAMENTO** si apre quando l'utente ha espresso il primo intento che richiede elaborazione reale, per esempio:
 - PLAYER: applica il contratto P0 sopra. Una risposta alla schermata, una delega esplicita sufficiente o una richiesta già completa apre il gate; PERSONALIZZA PRIMA e PERSONALIZZA A FONDO aprono il gate alla selezione. La scelta «Altro» apre il gate per la sola scoperta del sistema, non per caricare ogni adapter.
-- MASTER: descrive un problema/obiettivo concreto oppure sceglie una categoria di lavoro;
+- MASTER: descrive un problema/obiettivo concreto oppure sceglie una categoria di lavoro; la voce 6 nel menu Master o un intento esplicito di creare/riprendere il proprio regolamento apre il gate Design Lab e consente l'accesso diretto. Non confondere una campagna, un personaggio o una domanda informativa con la creazione di un regolamento. La numerazione resta locale al menu.
 - INFORMAZIONI: chiede un approfondimento specifico oltre alla sintesi breve disponibile qui.
 
-Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
+Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Dopo intento Design Lab esplicito consulta il percorso dedicato in START-HERE.md; nessun file del laboratorio prima del gate né nelle partite ordinarie. Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
 
 ## PASSO 1 — SOLO URL GITHUB / “INIZIAMO” / “AIUTAMI”
 

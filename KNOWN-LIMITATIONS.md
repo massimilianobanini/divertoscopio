@@ -22,7 +22,7 @@ Le nuove istruzioni riguardano il Core cross-system, il tutorial durante il gioc
 | Regole e identità | Rispetto dell’edizione e delle procedure caratteristiche, eccezioni e assenza di contaminazioni fra sistemi |
 | Stato persistente | Effetti sovrapposti, scadenze, gruppi, acquisti e premi senza duplicazioni; ripresa da checkpoint incompleti |
 | Cultura e tono | Umorismo pertinente, senza stereotipi imposti, ripetizioni o modifiche meccaniche arbitrarie |
-| Design Lab | Prototipi originali giocabili e modifiche concordate; bilanciamento e originalità assoluta non garantiti |
+| Design Lab | Progettazione conversazionale, prove assistite e strumenti locali limitati per regole, calcoli, test e backup testuale. Nessuna garanzia di bilanciamento, originalità, assenza di spoiler, persistenza automatica o disponibilità degli strumenti su ChatGPT Free. Validazione indipendente non ancora eseguita: rilascio sperimentale per raccogliere evidenze. |
 | Fonti | Livello universale senza upload obbligatori; livelli facoltativi solo con fonti autorizzate e realmente accessibili |
 
 Il [registro SYSTEM-SUPPORT](SYSTEM-SUPPORT.md) è l’unica fonte pubblica delle edizioni ammesse e della confidence convenzionale. Questa non è una percentuale di regole corrette o una misura del divertimento. I riferimenti ad altri GDR nella [guida alla scelta](QUALE-GDR-SCEGLIERE.md) non equivalgono a supporto RAW completo. I nuovi profili hanno perimetri diversi e non dispongono di una percentuale convalidata; per i limiti specifici consulta il [catalogo](CATALOGO-GDR.md). I dati dei test storici qui sotto restano datati e non provano automaticamente le nuove istruzioni.

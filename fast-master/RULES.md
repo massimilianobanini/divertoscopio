@@ -1,4 +1,4 @@
-# Fast Master — regole al volo (FM-RC3 privata)
+# Fast Master Live — regole al volo
 Solo dopo intento pertinente FAST LIVE. Nessun caricamento per nomi, battute, descrizioni o improvvisazione semplice. Il Core §9, l'adapter attivo, P0-09/P0-17 e il tavolo conservano autorità; non creare un regolamento o un registro parallelo. Usa QUICK.md per la lunghezza, MEMORY.md per lo stato. Non chiedere di nuovo dati già noti.
 
 ## Prima riga utile

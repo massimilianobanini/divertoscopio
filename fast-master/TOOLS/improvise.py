@@ -39,11 +39,20 @@ def validate_catalog(rows):
         text(r['label'],160);text(r['detail'],500)
     return rows
 
+def unique_object(pairs):
+    result={}
+    for key,value in pairs:
+        need(key not in result)
+        result[key]=value
+    return result
+
 def load_catalog():
-    with CATALOG.open('rb') as f: raw=f.read(256001)
-    need(len(raw)<=256000)
-    try: return validate_catalog(json.loads(raw.decode('utf-8')))
-    except (ValueError,UnicodeError,RecursionError) as e: raise Invalid('Catalogo non valido') from e
+    try:
+        with CATALOG.open('rb') as f: raw=f.read(256001)
+        need(len(raw)<=256000)
+        return validate_catalog(json.loads(raw.decode('utf-8'),object_pairs_hook=unique_object))
+    except (OSError,ValueError,UnicodeError,RecursionError):
+        raise Invalid('Catalogo non disponibile o non valido') from None
 
 def propose(request):
     """Return original candidates only. Context tags are caller-confirmed, not inferred.
@@ -79,7 +88,7 @@ def quote(unit_price,quantity,currency):
     Integer minor units; no conversion, discount, stock change or purchase.
     """
     p=integer(unit_price,0,10**9);q=integer(quantity,1,10**6)
-    text(currency,40);need('\n' not in currency and '\t' not in currency)
+    text(currency,40);need(not any(c in '\n\t\u2028\u2029' for c in currency))
     return {'unit_price':p,'quantity':q,'currency':currency,'total':p*q,'committed':False,'basis':'caller-supplied'}
 
 
@@ -100,7 +109,7 @@ def draw_encounter(request, candidates):
         out=[ident(v) for v in values];need(len(set(out))==len(out));return set(out)
     features=ids(request['features'],100);excluded=ids(request['excluded_ids'],500)
     need(type(candidates) is list and len(candidates)<=500)
-    pool=[];seen=set()
+    pool=[];seen=set();excluded_flash=set()
     for row in candidates:
         need(type(row) is dict and set(row)=={'id','scene','difficulty','kind','combat','tension_min','tension_max','requires','flash','detail'})
         k=ident(row['id']);need(k not in seen);seen.add(k)
@@ -112,11 +121,20 @@ def draw_encounter(request, candidates):
         req=ids(row['requires'],100)
         flash=text(row['flash'],500);detail=text(row['detail'],2000)
         need(len(flash.split())<=30)
+        if sc==scene and k in excluded:
+            excluded_flash.add(norm(flash))
         if sc==scene and d==difficulty and low<=tension<=high and (request['allow_combat'] or not row['combat']) and req<=features and k not in excluded:
-            pool.append((k,kind,flash,detail))
+            pool.append((k,kind,flash))
     result={'status':'no_match','difficulty':difficulty,'basis':'caller-reviewed-estimate','committed':False,'method':'seeded-candidate-selection','proposal':None}
-    if pool:
-        k,kind,flash,detail=random.Random(seed).choice(sorted(pool))
+    # One visible Flash per distinct normalized text in this scene. Stable ID
+    # representative prevents duplicate wording from increasing selection weight.
+    distinct={}
+    for item in sorted(pool):
+        key=norm(item[2])
+        if key not in excluded_flash:
+            distinct.setdefault(key,item)
+    if distinct:
+        k,kind,flash=random.Random(seed).choice(list(distinct.values()))
         # Detail stays deferred; selecting a candidate does not expand it.
         result.update(status='proposal',proposal={'id':k,'kind':kind,'flash':flash})
     return result

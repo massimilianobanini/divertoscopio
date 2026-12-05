@@ -331,3 +331,7 @@ Richiedono ancora verifiche specifiche: progressione del personaggio e gioco ai 
 D&D 2024 / SRD 5.2.1 usa un adapter separato: non trasferire automaticamente meccaniche o livelli di affidabilità fra edizioni.
 
 Per lo stato pubblico dei limiti consultare `KNOWN-LIMITATIONS.md` e `SYSTEM-SUPPORT.md`. Non presentare la compatibilità come perfetta o universalmente validata.
+
+## Inseguimenti — profilo 2014 / SRD 5.1 (on-demand)
+
+Quando serve un sottosistema di inseguimento usa [../../protocols/CHASE.md](../../protocols/CHASE.md), sezione 2014. Mantieni azioni, movimento, condizioni, risorse e tiri dell'edizione attiva; non importare la tabella di affaticamento o l'errata 2024. La procedura opzionale DMG 2014 non è automaticamente inclusa nel solo SRD. Se il tavolo la adotta, verifica i parametri pertinenti tramite fonte consentita (CORE 9), oppure usa un esito del Master/ruling concordato e dichiarato non RAW. Nessuna tabella proprietaria ripubblicata. Nessun caricamento anticipato.

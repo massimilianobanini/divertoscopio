@@ -487,3 +487,7 @@ Independent play sessions are still needed to evaluate:
 - consistent behaviour across models and platforms.
 
 If a rule cannot be verified, apply CORE 9 and its agreed-ruling contract. Do not present this adapter as fully validated.
+
+## Inseguimenti — profilo 2024 / SRD 5.2.1 (on-demand)
+
+Quando serve un sottosistema di inseguimento usa [../../protocols/CHASE.md](../../protocols/CHASE.md), sezione 2024. Mantieni azioni, movimento, condizioni, risorse e tiri 2024; non importare soglie o effetti 2014. Se il tavolo attiva la procedura opzionale DMG 2024, verifica i parametri pertinenti tramite fonte consentita (CORE 9) e l'errata ufficiale del 30/04/2025 indicata nel protocollo; separa l'affaticamento derivante dall'inseguimento da quello preesistente per applicare solo il recupero autorizzato. La procedura non è automaticamente inclusa nel solo SRD. Se mancano dati, esito del Master/ruling concordato e dichiarato non RAW. Nessuna tabella proprietaria ripubblicata. Nessun caricamento anticipato.

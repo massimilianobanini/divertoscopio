@@ -281,3 +281,7 @@ Il [registro di integrità](modules/INTEGRITA.md) è un piccolo modulo eseguibil
 ## Motore grafico sperimentale (opzionale)
 
 [Guida al viewer locale](modules/graphics3d/README.md). Non necessario per il gioco testuale e senza connessione automatica a ChatGPT.
+
+## Aggiornamento narrativo sperimentale — 05/12/2026
+
+La V0.5 integra istruzioni trasversali per scene subito giocabili, aiuto adattivo senza scelte imposte, conseguenze indirette e differite, PNG autonomi, ritorni narrativi e continuità compatta. Un [protocollo per gli inseguimenti](protocols/CHASE.md) è attivabile solo quando serve, rispettando sistema, edizione e fonti consentite. Sono istruzioni pubbliche sperimentali, non risultati di actual play validato né promessa di salvataggio segreto tra chat o copertura integrale RAW. Vedi [limiti](KNOWN-LIMITATIONS.md) e [casi di regressione proposti](tests/NARRATIVE-CHASE-REGRESSION.md). Nessuna modifica all'Ultra-Garanzia, ai menu iniziali o alla matrice di supporto.

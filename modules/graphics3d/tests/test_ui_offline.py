@@ -1,11 +1,11 @@
 """RC27 public portable demo: offline browser, no network host, opt-in and mobile layout."""
 from pathlib import Path
-import sys,json
+import sys,json,os
 from playwright.sync_api import sync_playwright
 out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
 html=Path(sys.argv[1]).read_text()
 with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-webgl'])
+ b=pw.chromium.launch(**({'executable_path':os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}),headless=True,args=['--disable-webgl'])
  for width in (390,1100):
   p=b.new_page(viewport={'width':width,'height':1000},reduced_motion='reduce');errors=[];network=[]
   p.on('pageerror',lambda e:errors.append(str(e)));p.route('**/*',lambda route:(network.append(route.request.url),route.abort()))

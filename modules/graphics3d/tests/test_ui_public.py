@@ -1,6 +1,6 @@
 """RC27 public distribution: real CSP over loopback, no network host, opt-in and portable demo."""
 from pathlib import Path
-import functools,http.server,threading,sys,json
+import functools,http.server,threading,sys,json,os
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parents[1]
 class Handler(http.server.SimpleHTTPRequestHandler):
@@ -11,7 +11,7 @@ with http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Handler,d
   origin=f'http://127.0.0.1:{server.server_port}'
   out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
   with sync_playwright() as pw:
-   b=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-webgl']);p=b.new_page(viewport={'width':1100,'height':1000},reduced_motion='reduce')
+   b=pw.chromium.launch(**({'executable_path':os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}),headless=True,args=['--disable-webgl']);p=b.new_page(viewport={'width':1100,'height':1000},reduced_motion='reduce')
    errors=[];requests=[];blocked=[];responses={}
    p.on('pageerror',lambda e:errors.append(str(e)));p.on('request',lambda r:requests.append(r.url));p.on('response',lambda r:responses.update({r.url:r.status}))
    p.route('**/*',lambda route:route.continue_() if route.request.url.startswith(origin+'/') else (blocked.append(route.request.url),route.abort()))

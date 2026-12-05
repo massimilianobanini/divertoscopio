@@ -13,8 +13,8 @@ def need(ok,msg):
     if not ok: raise pio.Invalid(msg)
 
 def shape(x,keys): need(isinstance(x,dict) and set(x)==set(keys),'Campi mancanti o non riconosciuti')
-def clean(x):
-    need(isinstance(x,str) and bool(x.strip()) and len(x)<=MAX_TEXT,'Testo mancante o troppo lungo')
+def clean(x,*,allow_blank=False):
+    need(isinstance(x,str) and (allow_blank or bool(x.strip())) and len(x)<=MAX_TEXT,'Testo mancante o troppo lungo')
     need(all(c in '\n\t' or (ord(c)>=32 and ord(c)!=127 and not 0x80<=ord(c)<=0x9f and not 0x202a<=ord(c)<=0x202e and not 0x2066<=ord(c)<=0x2069 and ord(c) not in (0x061c,0x200e,0x200f,0x2028,0x2029,0x2060,0xfeff) and not 0xd800<=ord(c)<=0xdfff) for c in x),'Caratteri di controllo non consentiti')
     return x
 
@@ -47,7 +47,8 @@ def preview(p, selection):
             need(audience=='master' or not f['private'],'Campo riservato: escluso dal kit giocatori')
             value=f['value']; value=('Sì' if value else 'No') if type(value) is bool else str(value)
             # No private identifiers, unselected values or raw sheet object.
-            lines.append(clean(f['label'])+': '+(clean(value) if value else ''))
+            value=clean(value,allow_blank=True)
+            lines.append(clean(f['label'])+': '+(value if value.strip() else 'Da definire'))
         add('sheet','\n'.join(lines))
     need(isinstance(selection['drafts'],list) and len(selection['drafts'])<=100,'Materiali non validi')
     for draft in selection['drafts']:

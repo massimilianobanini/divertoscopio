@@ -37,9 +37,15 @@ def call(spec,state,action,inputs):
         return 'ok',r.run_action(spec,state,action,inputs)
     except r.Invalid: return 'rule-error',None
 
+def action_work(spec):
+    derived_cost=sum(r.formula_nodes(d['expr']) for d in spec['derived'])
+    costs={name:max(1,3*derived_cost+2*sum(r.formula_nodes(g) for g in a['guards'])+sum(r.formula_nodes(e['expr']) for e in a['effects'])) for name,a in spec['actions'].items()}
+    return derived_cost,costs
+
 def validate_cases(spec,cases):
     ids=set()
-    for c in r.seq(cases,MAX_CASES):
+    r.need(bool(r.seq(cases,MAX_CASES)),'Serve almeno un caso di regressione')
+    for c in cases:
         r.shape(c,{'id','steps'}); k=r.ident(c['id']); r.need(k not in ids,'ID caso duplicato'); ids.add(k)
         steps=r.seq(c['steps'],MAX_STEPS); r.need(bool(steps),'Caso vuoto')
         for s in steps:
@@ -51,6 +57,9 @@ def validate_cases(spec,cases):
 
 def regress(project,cases):
     spec=r.get_spec(project); validate_cases(spec,cases); result=[]
+    derived_cost,costs=action_work(spec)
+    work=sum(derived_cost+sum(costs.get(s['action'],1) for s in c['steps']) for c in cases)
+    r.need(work<=MAX_WORK,'Regressione troppo estesa: suddividi i casi in gruppi più piccoli')
     for c in cases:
         state=r.initial(spec); rows=[]; first=None
         for i,s in enumerate(c['steps']):
@@ -96,9 +105,8 @@ def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempt
     inputs,sampled=choices(spec); start=r.initial(spec); key=lambda s:tuple(sorted(s.items()))
     seen={key(start)}; q=collections.deque([(start,[])])
     paths={key(start):[]}; edges=collections.defaultdict(list)
-    derived_cost=sum(r.formula_nodes(d['expr']) for d in spec['derived'])
+    derived_cost,action_cost=action_work(spec)
     predicate_cost=sum(derived_cost+r.formula_nodes(x['expr']) for x in invariants+terminal)
-    action_cost={name:max(1,3*derived_cost+2*sum(r.formula_nodes(g) for g in a['guards'])+sum(r.formula_nodes(e['expr']) for e in a['effects'])) for name,a in spec['actions'].items()}
     attempts=0; counts=collections.Counter(); findings={}; limits=set(); inspected=0;work=0
     if sampled: limits.add('input-sampling')
     def record(kind,label,state,path,**extra):

@@ -1,13 +1,26 @@
 """RC2 local persistence utility. No network, external code execution or archive extraction."""
 import argparse, copy, hashlib, io, json, math, os, re, sys, tempfile, uuid, zipfile, zlib, stat
 from pathlib import Path
-from jsonschema import Draft202012Validator
+from functools import lru_cache
 ROOT=Path(__file__).resolve().parents[1]
-SCHEMAS={v:json.loads((ROOT/'SCHEMAS'/f).read_text()) for v,f in [('0.1','project.schema.json'),('0.2','project-v02.schema.json')]}
+SCHEMAS={'0.1':'project.schema.json','0.2':'project-v02.schema.json'}
 MAX=8*1024*1024
 KEYS=('world','campaign','playtest','expansions','materials')
 FILES={'PROGETTO.json','LEGGIMI.txt','MANIFEST.json'}
 class Invalid(ValueError): pass
+
+@lru_cache(maxsize=2)
+def schema_validator(version):
+    # Math-only operations use the bounded parser without a schema dependency.
+    try:
+        from jsonschema import Draft202012Validator
+    except ImportError as e:
+        raise Invalid('Validazione del progetto non disponibile: manca jsonschema (vedi design-lab/requirements.txt)') from e
+    try:
+        schema=json.loads((ROOT/'SCHEMAS'/SCHEMAS[version]).read_text(encoding='utf-8'))
+    except (OSError,ValueError) as e:
+        raise Invalid('Schema del progetto non disponibile o non leggibile: recupera i file SCHEMAS della stessa versione') from e
+    return Draft202012Validator(schema)
 
 def pairs(items):
     out={}
@@ -75,7 +88,7 @@ def validate(p):
                 if n>256 or edges>50000: raise Invalid('Troppe dipendenze per un singolo progetto')
     sections=p.get('sections')
     if isinstance(sections,dict) and sum(len(v) for v in sections.values() if isinstance(v,list))>2000: raise Invalid('Troppi materiali per un singolo progetto')
-    error=next(Draft202012Validator(SCHEMAS[p['schema_version']]).iter_errors(p),None)
+    error=next(schema_validator(p['schema_version']).iter_errors(p),None)
     if error is not None: raise Invalid('Struttura del progetto non valida ('+str(error.validator)+')')
     if type(p['revision']) is not int or (p.get('lineage') and type(p['lineage']['revision']) is not int): raise Invalid('Revisione non intera')
     if not re.fullmatch(r'[0-9]{1,12}\.[0-9]{1,12}\.[0-9]{1,12}',p['rules_version']): raise Invalid('Versione delle regole non valida')

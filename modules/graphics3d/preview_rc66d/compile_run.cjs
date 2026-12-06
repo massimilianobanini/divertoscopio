@@ -1,0 +1,5 @@
+'use strict';
+const fs=require('fs'),path=require('path');const G=path.resolve(__dirname,'..');
+const S=require(G+'/src/state.js'),A=require(G+'/assets/3d/library.js'),P=require(G+'/chat-native/scene_assets.cjs');const B=require('./compile_motion.cjs');
+function compile(before,d){if(d.motion!=='step'||d.cue)throw Error('Corsa senza passo autorizzato');let p=B.compile(before,d);if(!p||p.kind!=='walk')return null;let st=new S.Store(before);st.apply(d);let e=st.view.entities.find(q=>q.id===p.actor);let local={...e,at:[0,0,0],offset:[0,0],z:0,memory:false};let opts={scale:st.view.scale,z:new Map(),style:'stone',quality:'detail',grid:false,lighting:true,previewActor:e.id};let phases=[16,19,22,25,28,31,34,37,40];p.frames=phases.map((phase,i)=>P.pack(A.asset({...local,variant:i===0||i===8?local.variant:{...local.variant,pose:'running'}},{...opts,previewPhase:phase}).data));if(p.frames.reduce((n,f)=>n+f.b64.length,0)>80000||p.frames.reduce((n,f)=>n+f.triangles,0)>60000)throw Error('Budget corsa');return {...p,kind:'run'}}
+if(require.main===module)process.stdout.write(JSON.stringify(compile(...JSON.parse(fs.readFileSync(0,'utf8')))));module.exports={compile};

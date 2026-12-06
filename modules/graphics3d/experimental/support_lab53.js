@@ -1,0 +1,6 @@
+/* Diagnostic renderer adapter, never used in gameplay. */
+(function(root){'use strict';const load=typeof module==='object',U=load?require('./supports53'):root.RC53Supports,T=load?require('./terrain_lab45'):root.RC45TerrainLab;
+function create(canvas,raw){let ctx=T.create(canvas,raw),a=ctx.v.entities.find(e=>e.owned),group=ctx.r.groups.find(g=>g.id==='e:'+a?.id);if(!group)throw Error('Campione non disponibile');ctx.r.cam.angle=115;ctx.r.cam.elev=21;ctx.r.cam.zoom=ctx.v.cells.length<=2?1.7:1.15;ctx.r.draw();return {...ctx,raw,actor:a.id,group,original:group.obj};}
+function redraw(ctx){ctx.r.vertexCount=ctx.r.groups.reduce((n,g)=>n+g.obj.count,0);ctx.r.shadowCache=null;ctx.r.draw();}
+function render(ctx,p,delta=null,t=0,mode='adapted'){if(!['adapted','unadapted','original'].includes(mode))throw Error('Modalità non valida');if(mode==='original'){ctx.group.obj=ctx.original;redraw(ctx);return {status:'original'};}try{let q=U.frame(U.surface(ctx.raw,ctx.actor,delta,t),p,mode==='adapted');ctx.group.obj={buffer:q.buffer,count:q.count};redraw(ctx);return {status:mode,...q};}catch(e){ctx.group.obj=ctx.original;redraw(ctx);return {status:'fallback',reason:e.message};}}
+const api={create,render,redraw};if(load)module.exports=api;else root.RC53SupportLab=api;})(globalThis);

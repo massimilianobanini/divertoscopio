@@ -20,6 +20,20 @@ function particleSample(effect, seed, k, time){
  }
  return {x,y,z,size,alpha,shape};
 }
+// RC32: bilinear coverage of four depth comparisons, not interpolated depths.
+// Samples outside the authorized shadow map never occlude; no new light sources.
+function softCoverage(shadow,x,y,z){
+ const px=x-.5,py=y-.5,ix=Math.floor(px),iy=Math.floor(py),a=px-ix,b=py-iy,N=shadow.N,d=shadow.depth,threshold=z-shadow.bias;
+ let v=0;
+ // RC33: common interior path, preserve RC32 accumulation order and bias.
+ if(ix>=0&&ix+1<N&&iy>=0&&iy+1<N){const i=iy*N+ix,top=1-b,left=1-a;
+  if(threshold>d[i])v+=left*top;if(threshold>d[i+1])v+=a*top;
+  if(threshold>d[i+N])v+=left*b;if(threshold>d[i+N+1])v+=a*b;return v;
+ }
+ if(iy>=0&&iy<N){if(ix>=0&&ix<N&&threshold>d[iy*N+ix])v+=(1-a)*(1-b);if(ix+1>=0&&ix+1<N&&threshold>d[iy*N+ix+1])v+=a*(1-b);}
+ if(iy+1>=0&&iy+1<N){if(ix>=0&&ix<N&&threshold>d[(iy+1)*N+ix])v+=(1-a)*b;if(ix+1>=0&&ix+1<N&&threshold>d[(iy+1)*N+ix+1])v+=a*b;}
+ return v;
+}
 class SoftwareRenderer extends Renderer {
  constructor(canvas){super(canvas,true);this.ctx=canvas.getContext('2d',{alpha:false});if(!this.ctx)throw Error('Canvas 2D non disponibile');this.backend='software';this.hitIds=[];this.ids=null;}
  createMesh(data){return {buffer:new Float32Array(data)};}
@@ -46,13 +60,23 @@ class SoftwareRenderer extends Renderer {
  draw(){const c=this.canvas,w=c.width,h=c.height;if(!this.ctx||!w||!h)return;
   const {r,u,f}=this.axes(),span=this.cam.radius/this.cam.zoom,sx=w/(2*span*Math.max(1,w/h)),sy=h/(2*span*Math.max(1,h/w)),center=this.cam.center;
   const img=this.ctx.createImageData(w,h),pixels=img.data,zbuf=new Float32Array(w*h),ids=new Uint32Array(w*h);zbuf.fill(Infinity);for(let i=0;i<pixels.length;i+=4){pixels[i]=14;pixels[i+1]=22;pixels[i+2]=27;pixels[i+3]=255;}
-  const groups=this.visibleGroups(),shadow=this.shadowMap(groups),hits=[null],light=[-.35,-.65,1.2],ll=Math.hypot(...light),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];let shadowPixels=new Uint8Array(w*h),annotations=new Set(this.view.entities.filter(e=>['volume','marker'].includes(e.type)).map(e=>e.id));
-  for(const g of groups){const hit=g.hit?hits.push(g.hit)-1:0,buf=g.obj.buffer,offset=this.offsetFor(g),tint=this.effectTint(g),annotation=g.id.startsWith('fp:')||(g.hit?.kind==='entity'&&annotations.has(g.hit.id));
+  const groups=this.visibleGroups(),shadow=this.shadowMap(groups),hits=[null],light=[-.35,-.65,1.2],ll=Math.hypot(...light),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];let shadowPixels=new Uint8Array(w*h),softPixels=new Uint8Array(w*h),annotations=new Set(this.view.entities.filter(e=>['volume','marker'].includes(e.type)).map(e=>e.id));
+  const artistic=!!shadow&&this.opts.style!=='voxel',memory=new Set(this.view.entities.filter(e=>e.memory).map(e=>'e:'+e.id)),memoryCells=new Set(this.view.cells.filter(c=>c.memory||c.surface===false).map(c=>'c:'+c.at.join(','))),memoryEdges=new Set(this.view.edges.filter(e=>e.memory).flatMap(e=>['w:'+e.id,'wl:'+e.id]));
+  for(const g of groups){const hit=g.hit?hits.push(g.hit)-1:0,buf=g.obj.buffer,offset=this.offsetFor(g),tint=this.effectTint(g),annotation=g.id.startsWith('fp:')||(g.hit?.kind==='entity'&&annotations.has(g.hit.id)),art=artistic&&!annotation&&!memory.has(g.id)&&!memory.has('e:'+g.hit?.id)&&!memoryCells.has(g.id)&&!memoryEdges.has(g.id);
    for(let j=0;j<buf.length;j+=27){let X=[],Y=[],Z=[],Q=[];for(let k=0;k<3;k++){let i=j+9*k,p=[buf[i]+offset[0],buf[i+1]+offset[1],buf[i+2]+offset[2]],v=p.map((t,i)=>t-center[i]);X.push(w/2+dot(v,r)*sx);Y.push(h/2-dot(v,u)*sy);Z.push(-dot(v,f));if(shadow&&!annotation)Q.push(shadow.project(p));}
     let [a,b,d]=X,[A,B,D]=Y,den=(B-D)*(a-d)+(d-b)*(A-D);if(Math.abs(den)<1e-8)continue;
     let x0=Math.max(0,Math.floor(Math.min(...X))),x1=Math.min(w-1,Math.ceil(Math.max(...X))),y0=Math.max(0,Math.floor(Math.min(...Y))),y1=Math.min(h-1,Math.ceil(Math.max(...Y)));if(x1<x0||y1<y0)continue;
     let diffuse=Math.max(0,dot([buf[j+3],buf[j+4],buf[j+5]],light)/ll),shade=(this.opts.lighting?.5+.5*diffuse:1)*tint,R=Math.round(buf[j+6]*shade*255),G=Math.round(buf[j+7]*shade*255),B2=Math.round(buf[j+8]*shade*255);
-    for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){let q=((B-D)*(x+.5-d)+(d-b)*(y+.5-D))/den,t=((D-A)*(x+.5-d)+(a-d)*(y+.5-D))/den,v=1-q-t;if(q< -1e-7||t< -1e-7||v< -1e-7)continue;let z=q*Z[0]+t*Z[1]+v*Z[2],i=y*w+x;if(z>=zbuf[i]-1e-7)continue;zbuf[i]=z;ids[i]=hit;let m=i*4,shade2=1;shadowPixels[i]=0;if(Q.length&&diffuse>.1){let lx=Math.floor(q*Q[0][0]+t*Q[1][0]+v*Q[2][0]),ly=Math.floor(q*Q[0][1]+t*Q[1][1]+v*Q[2][1]),lz=q*Q[0][2]+t*Q[1][2]+v*Q[2][2];if(lx>=0&&lx<shadow.N&&ly>=0&&ly<shadow.N&&lz>shadow.depth[ly*shadow.N+lx]+shadow.bias){shade2=.67;shadowPixels[i]=1;}}pixels[m]=Math.round(R*shade2);pixels[m+1]=Math.round(G*shade2);pixels[m+2]=Math.round(B2*shade2);}
+    // RC30: match the GPU's interpolated vertex lighting on curved surfaces.
+    // Preserve the original fast path for flat normals, unlit rendering and every old mesh.
+    const smooth=this.opts.lighting&&(buf[j+3]!==buf[j+12]||buf[j+4]!==buf[j+13]||buf[j+5]!==buf[j+14]||buf[j+3]!==buf[j+21]||buf[j+4]!==buf[j+22]||buf[j+5]!==buf[j+23]);let d1=diffuse,d2=diffuse;if(smooth){d1=Math.max(0,dot([buf[j+12],buf[j+13],buf[j+14]],light)/ll);d2=Math.max(0,dot([buf[j+21],buf[j+22],buf[j+23]],light)/ll);}
+    const flatArt=art&&!smooth,flatSh=flatArt?(.5+.5*diffuse)*tint*255:0,flatR=buf[j+6]*flatSh*(.91+.19*diffuse),flatG=buf[j+7]*flatSh*(.99+.025*diffuse),flatB=buf[j+8]*flatSh*(1.12-.18*diffuse);
+    for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){let q=((B-D)*(x+.5-d)+(d-b)*(y+.5-D))/den,t=((D-A)*(x+.5-d)+(a-d)*(y+.5-D))/den,v=1-q-t;if(q< -1e-7||t< -1e-7||v< -1e-7)continue;let z=q*Z[0]+t*Z[1]+v*Z[2],i=y*w+x;if(z>=zbuf[i]-1e-7)continue;zbuf[i]=z;ids[i]=hit;let m=i*4,shade2=1,df=smooth?q*diffuse+t*d1+v*d2:diffuse;shadowPixels[i]=0;softPixels[i]=0;
+      if(art){let occ=0;if(Q.length&&df>.1){occ=softCoverage(shadow,q*Q[0][0]+t*Q[1][0]+v*Q[2][0],q*Q[0][1]+t*Q[1][1]+v*Q[2][1],q*Q[0][2]+t*Q[1][2]+v*Q[2][2]);if(occ>0)shadowPixels[i]=1;if(occ>1e-6&&occ<1-1e-6)softPixels[i]=1;}
+       // Warm lit faces, cool ambient fill; only cosmetic RGB, not visibility.
+       if(flatArt){pixels[m]=Math.round(flatR*(1-.39*occ));pixels[m+1]=Math.round(flatG*(1-.33*occ));pixels[m+2]=Math.round(flatB*(1-.24*occ));}else{let sh=(.5+.5*df)*tint*255;pixels[m]=Math.round(buf[j+6]*sh*(.91+.19*df)*(1-.39*occ));pixels[m+1]=Math.round(buf[j+7]*sh*(.99+.025*df)*(1-.33*occ));pixels[m+2]=Math.round(buf[j+8]*sh*(1.12-.18*df)*(1-.24*occ));}
+      }else{if(Q.length&&df>.1){let lx=Math.floor(q*Q[0][0]+t*Q[1][0]+v*Q[2][0]),ly=Math.floor(q*Q[0][1]+t*Q[1][1]+v*Q[2][1]),lz=q*Q[0][2]+t*Q[1][2]+v*Q[2][2];if(lx>=0&&lx<shadow.N&&ly>=0&&ly<shadow.N&&lz>shadow.depth[ly*shadow.N+lx]+shadow.bias){shade2=.67;shadowPixels[i]=1;}}if(smooth){let sh=(.5+.5*df)*tint*shade2*255;pixels[m]=Math.round(buf[j+6]*sh);pixels[m+1]=Math.round(buf[j+7]*sh);pixels[m+2]=Math.round(buf[j+8]*sh);}else{pixels[m]=Math.round(R*shade2);pixels[m+1]=Math.round(G*shade2);pixels[m+2]=Math.round(B2*shade2);}}}
+
    }
   }
   this.particleCount=0;this.particlePixels=0;
@@ -66,11 +90,11 @@ class SoftwareRenderer extends Renderer {
     }
    }this.particleCount=count;
   }
-  this.ctx.putImageData(img,0,0);this.ids=ids;this.hitIds=hits;this.shadowPixels=shadowPixels.reduce((n,x)=>n+x,0);
+  this.ctx.putImageData(img,0,0);this.ids=ids;this.hitIds=hits;this.shadowPixels=shadowPixels.reduce((n,x)=>n+x,0);this.softShadowPixels=softPixels.reduce((n,x)=>n+x,0);
  }
  pick(x,y){let c=this.canvas,px=Math.floor(x*c.width/c.clientWidth),py=Math.floor(y*c.height/c.clientHeight);return this.ids&&px>=0&&py>=0&&px<c.width&&py<c.height?this.hitIds[this.ids[py*c.width+px]]??null:null;}
  destroy(){this.cache.clear();this.groups=[];this.ids=null;this.hitIds=[];this.shadowCache=null;}
 }
-SoftwareRenderer.particleSample=particleSample;
+SoftwareRenderer.particleSample=particleSample;SoftwareRenderer.softCoverage=softCoverage;
 if(typeof module==='object')module.exports=SoftwareRenderer;else root.GraphicsSoftwareRenderer=SoftwareRenderer;
 })(globalThis);

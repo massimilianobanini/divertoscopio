@@ -1,0 +1,43 @@
+/* RC37 experimental module: original bounded anatomical morphs, no gameplay input.
+ * Shared topology, smooth regional transforms, deterministic seed. No rig, no imported assets. */
+(function(root){'use strict';const A=typeof module==='object'?require('./anatomy.js'):root.RC36Anatomy;
+const clamp=(x,l=0,h=1)=>Math.min(h,Math.max(l,x)),smooth=(a,b,x)=>{let t=clamp((x-a)/(b-a));return t*t*(3-2*t)},bell=(x,c,r)=>Math.exp(-(((x-c)/r)**2)),mix=(a,b,t)=>a+(b-a)*t;
+const defaults=Object.freeze({height:1,build:0,shoulders:0,hips:0,legs:0,head:0,face:0,hand:0,foot:0,seed:0});
+const ranges=Object.freeze({height:[.85,1.15],build:[-1,1],shoulders:[-1,1],hips:[-1,1],legs:[-1,1],head:[-1,1],face:[-1,1],hand:[-1,1],foot:[-1,1],seed:[0,4294967295]});
+Object.values(ranges).forEach(Object.freeze);
+const presets=Object.freeze({balanced:Object.freeze({}),slender:Object.freeze({build:-.7,shoulders:-.5,hips:-.3,legs:.45,head:-.2,hand:-.25}),robust:Object.freeze({build:.8,shoulders:.65,hips:.3,legs:-.2,head:.15,hand:.4}),compact:Object.freeze({height:.88,build:.45,shoulders:.3,hips:.5,legs:-.65,head:.55,foot:.25})});
+function recipe(input={}){if(!input||typeof input!=='object'||Array.isArray(input)||Object.getPrototypeOf(input)!==Object.prototype)throw Error('Recipe object required');let q={...defaults};for(const k of Object.keys(input)){if(!Object.hasOwn(ranges,k))throw Error('Unknown recipe key: '+k);let v=input[k],[a,b]=ranges[k];if(typeof v!=='number'||!Number.isFinite(v)||v<a||v>b||(k==='seed'&&!Number.isInteger(v)))throw Error('Invalid '+k);q[k]=Object.is(v,-0)?0:v;}return Object.freeze(q);}
+// Channel-specific hash: changing a parameter or adding a channel does not resequence other channels.
+function noise(seed,channel){let n=(seed^channel)>>>0;n=Math.imul(n^(n>>>16),0x7feb352d);n=Math.imul(n^(n>>>15),0x846ca68b);n=(n^(n>>>16))>>>0;return n/4294967295*2-1;}
+const base=new Map();function neutral(pose,detail=1){if(!['rest','gesture'].includes(pose)||![0,1].includes(detail))throw Error('Invalid pose/detail');let k=pose+':'+detail;if(!base.has(k))base.set(k,A.cage(pose,detail,true));return base.get(k);}
+function geometry(pose,input,detail=1){const q=recipe(input),m=neutral(pose,detail);let shape={build:q.build+.08*noise(q.seed,11),shoulders:q.shoulders+.08*noise(q.seed,23),hips:q.hips+.08*noise(q.seed,37),face:q.face+.12*noise(q.seed,71)};let v=m.v.map(([x0,y0,z0])=>{let x=x0,y=y0,z=z0,az=Math.abs(x0),head=smooth(.82,.88,z0),trunk=smooth(.43,.50,z0)*(1-smooth(.79,.85,z0)),leg=1-smooth(.38,.51,z0),shoulder=bell(z0,.735,.12),hip=bell(z0,.48,.12),arm=smooth(.15,.23,az)*(1-head),hand=pose==='gesture'&&x0>0?smooth(.365,.41,x0)*bell(z0,.65,.045):smooth(.25,.275,az)*bell(z0,.407,.055),foot=(1-smooth(.045,.11,z0));
+// Morph in rest geometry; transforms are continuous and bounded, not skeletal kinematics.
+let width=1+.09*shape.build*(1-head)+.09*shape.shoulders*shoulder+.08*shape.hips*hip+.08*q.head*head;
+x*=width;y*=1+.15*shape.build*(trunk+.4*leg+.25*arm)+.07*q.head*head;
+// Leg-to-torso proportion: piecewise monotone map anchored to floor and crown.
+const split=.49,target=split+.055*q.legs;z=z0<=split?z0*target/split:target+(z0-split)*(1-target)/(1-split);
+// Smooth face landmarks on the same closed head surface. Front is -Y.
+let front=smooth(.015,.055,-y0)*head,side=smooth(.035,.065,az)*head;
+y-=front*(.020*bell(x0,0,.021)*bell(z0,.915,.017)*(1+.25*shape.face)+.008*bell(x0,0,.043)*bell(z0,.878,.014)+.005*bell(az,.037,.023)*bell(z0,.90,.023));
+y+=front*.004*bell(az,.033,.016)*bell(z0,.936,.013);x+=Math.sign(x0)*side*.010*bell(z0,.916,.023)*bell(y0,0,.033);
+// Palm and thumb contour only: no individually articulated fingers.
+y-=hand*(.004+.005*(q.hand+1))*(pose==='gesture'&&x0>0?bell(x0,.410,.022):bell(z0,.421,.02));x+=Math.sign(x0)*hand*.004*q.hand;
+// Forefoot elongation and taper, retaining continuous floor support.
+y*=1+.16*q.foot*foot*smooth(.0,.04,-y0);x+=Math.sign(x0)*foot*.003*q.foot*bell(y0,-.055,.035);
+return [x,y,z];});
+return {v,f:m.f.map(a=>a.slice()),components:m.components,recipe:q,pose,...(detail===0?{detail}: {})};}
+const palette=Object.freeze([[.65,.47,.32],[.49,.32,.22],[.79,.61,.45],[.36,.24,.18]]);
+// Project original cosmetic face patches onto the refined head. They are separate
+// visible surface layers (not part of the closed skin, not eyeballs or a rig).
+function faceLayers(m){let q=m.recipe,ref=neutral(m.pose).v,headFaces=m.f.filter(f=>f.every(i=>ref[i][2]>.85)).map(f=>{let [a,b,c]=f.map(i=>m.v[i]),d=(b[2]-c[2])*(a[0]-c[0])+(c[0]-b[0])*(a[2]-c[2]);if(Math.abs(d)<1e-12)return null;return {a,b,c,d,loX:Math.min(a[0],b[0],c[0])-1e-8,hiX:Math.max(a[0],b[0],c[0])+1e-8,loZ:Math.min(a[2],b[2],c[2])-1e-8,hiZ:Math.max(a[2],b[2],c[2])+1e-8};}).filter(Boolean),frontAt=(x,z)=>{let y=Infinity;for(let t of headFaces){if(x<t.loX||x>t.hiX||z<t.loZ||z>t.hiZ)continue;let {a,b,c,d}=t,u=((b[2]-c[2])*(x-c[0])+(c[0]-b[0])*(z-c[2]))/d,v=((c[2]-a[2])*(x-c[0])+(a[0]-c[0])*(z-c[2]))/d,w=1-u-v;if(Math.min(u,v,w)>=-1e-8)y=Math.min(y,u*a[1]+v*b[1]+w*c[1]);}if(!Number.isFinite(y))throw Error('Face patch outside head');return y;},zMap=z=>.49+.055*q.legs+(z-.49)*(1-.49-.055*q.legs)/(1-.49),layers=[];
+function patch(name,cx,cz,rx,rz,color,offset){const N=12,verts=[[cx,0,cz]];for(let i=0;i<N;i++){let t=2*Math.PI*i/N;verts.push([cx+rx*Math.cos(t),0,cz+rz*Math.sin(t)]);}for(let p of verts)p[1]=frontAt(p[0],p[2])-offset;let f=Array.from({length:N},(_,i)=>[0,i+1,(i+1)%N+1]); // normal -Y
+// Check barycentric interior samples against the actual head, not just vertices.
+// Shift a patch outward as a unit only if necessary, with a fixed maximum lift.
+let extra=0;for(let t of f){let [a,b,c]=t.map(i=>verts[i]);for(let i=0;i<=4;i++)for(let j=0;j<=4-i;j++){let u=i/4,v=j/4,w=1-u-v,x=u*a[0]+v*b[0]+w*c[0],z=u*a[2]+v*b[2]+w*c[2],y=u*a[1]+v*b[1]+w*c[1];extra=Math.max(extra,y-frontAt(x,z)+.0003);}}if(extra>.0035)throw Error('Face patch lift exceeded');if(extra>0)for(let p of verts)p[1]-=extra;layers.push({name,v:verts,f,color,offset:offset+Math.max(0,extra)});}
+let s=1+.08*q.head,dz=(1-.49-.055*q.legs)/(1-.49),skin=palette[Math.floor((noise(q.seed,97)+1)*1.999)],edge=skin.map(v=>v*.60),iris=[.19,.13,.09];for(let side of [-1,1]){let x=side*.032*s,z=zMap(.934);patch('lid',x,z,.014*s,.0068*dz,edge,.0010);patch('sclera',x,z,.0118*s,.0046*dz,[.77,.74,.66],.0020);patch('iris',x,z,.0049*s,.0044*dz,iris,.0030);patch('pupil',x,z,.0025*s,.0026*dz,[.055,.045,.038],.0037);patch('brow',x,zMap(.948),.013*s,.0024*dz,[.23,.15,.10],.0012);}patch('mouth',0,zMap(.888),.017*s,.0025*dz,skin.map((v,i)=>v*[.72,.59,.56][i]),.0011);return layers;}
+function buffer(m){const q=m.recipe,skin=palette[Math.floor((noise(q.seed,97)+1)*1.999)],raw=A.buffer(m,q.height,skin),ref=neutral(m.pose,m.detail??1).v;let k=0;for(let f of m.f)for(let i of f){let [x,y,z]=ref[i],head=smooth(.84,.88,z),hair=smooth(.956,.982,z);if(head>.1){let c=skin.map((v,j)=>mix(v,[.26,.17,.12][j],.92*hair));for(let j=0;j<3;j++)raw[k+6+j]=mix(raw[k+6+j],c[j],head);}k+=9;}
+let min=Math.min(...m.v.map(p=>p[2])),max=Math.max(...m.v.map(p=>p[2])),s=q.height/(max-min),layers=m.detail===0?[]:faceLayers(m),out=new Float32Array(raw.length+layers.reduce((n,l)=>n+l.f.length*27,0));out.set(raw);k=raw.length;for(let l of layers)for(let f of l.f)for(let i of f){let p=l.v[i];out.set([p[0]*s,p[1]*s,(p[2]-min)*s,0,-1,0,...l.color],k);k+=9;}return out;}
+// Cache stores only generated meshes. Callers receive detached copies; cap by count and
+// typed-buffer byte count (not JS heap size). Validation is a lab gate, not a gameplay claim.
+class Cache{constructor(limit=12,maxBytes=5*1024*1024){if(!Number.isInteger(limit)||limit<1||limit>64||!Number.isInteger(maxBytes)||maxBytes<1||maxBytes>32*1024*1024)throw Error('Invalid cache limits');this.limit=limit;this.maxBytes=maxBytes;this.map=new Map();this.bytes=0;this.hits=0;this.misses=0;}get(pose,input={}){let q=recipe(input),key=JSON.stringify([pose,q]),e=this.map.get(key);if(e){this.hits++;this.map.delete(key);this.map.set(key,e);}else{this.misses++;let m=geometry(pose,q),b=buffer(m);e={m,b};if(b.byteLength<=this.maxBytes){while(this.map.size>=this.limit||this.bytes+b.byteLength>this.maxBytes){let [k,v]=this.map.entries().next().value;this.bytes-=v.b.byteLength;this.map.delete(k);}this.map.set(key,e);this.bytes+=b.byteLength;}}return {m:{...e.m,v:e.m.v.map(a=>a.slice()),f:e.m.f.map(a=>a.slice())},buffer:e.b.slice()};}stats(){return {entries:this.map.size,bufferBytes:this.bytes,hits:this.hits,misses:this.misses};}clear(){this.map.clear();this.bytes=0;}}
+const api={recipe,presets,ranges,geometry,buffer,faceLayers,Cache};if(typeof module==='object')module.exports=api;else root.RC37Morph=api;})(typeof globalThis==='object'?globalThis:this);

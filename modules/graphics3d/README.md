@@ -28,3 +28,7 @@ Al limite, un nuovo evento viene rifiutato **prima** di modificare la vista; rep
 `node --test tests/*.test.cjs` e `python -m unittest discover -s tests -p test_budget.py`. Test del bridge: `PYTHONPATH=tests:. python -m unittest test_bridge test_kit`; per i test PEE reali impostare `PEE_ADVANCED_PATH` alla directory del package pubblico `pee` e `PEE_LEGACY_PATH` al PEE legacy. Verifica fisica di GPU e mobile ancora necessaria.
 
 Codice originale: licenza MIT del repository; testi originali: CC BY 4.0 nei limiti del file LICENSE-DOCS.md. Le anteprime sono generate proceduralmente dal codice originale, non asset commerciali importati; nessuna concessione CC0 separata è dichiarata. L'approvazione del titolare per la distribuzione delle anteprime è parte del gate privato.
+
+## Anteprima grafica sperimentale (ramo di prova)
+
+Nel ramo sperimentale è disponibile il [viewer di prova separato](experimental/README.md) per mappe quadrate/esagonali, scene sintetiche e modelli V2. Non fa parte del percorso narrativo o della visualizzazione stabile. Le anteprime binarie preesistenti restano riferimenti storici V1 e non rappresentano necessariamente il rendering del ramo sperimentale. Non è un collegamento MCP a ChatGPT.

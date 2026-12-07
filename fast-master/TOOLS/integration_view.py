@@ -83,7 +83,7 @@ def map_gate(view, expected, *, private_master=False):
             'mismatch':mismatch,'geometry_verified':False,'action_authorized':False,'committed':False}
 
 
-DOMAINS={'core','adapter','integrita','pee','rulings','memory'}
+DOMAINS={'core','adapter','integrita','spatial','rulings','memory'}
 META=('campaign','session','system','edition','profile','runtime')
 
 

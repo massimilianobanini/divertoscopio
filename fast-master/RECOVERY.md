@@ -1,6 +1,6 @@
 # Fast Master — emergenze e recupero (FM-RC7)
 
-Solo su richiesta pertinente dopo il gate Master. Per un errore evidente e innocuo basta il contratto rapido; nessuna lettura aggiuntiva obbligatoria. Il tavolo decide la correzione; Core/PROTOCOLS, adapter, PEE e INTEGRITA mantengono le rispettive autorità. Non trasformare il recupero in un secondo diario, una revisione totale o un nuovo menu.
+Solo su richiesta pertinente dopo il gate Master. Per un errore evidente e innocuo basta il contratto rapido; nessuna lettura aggiuntiva obbligatoria. Il tavolo decide la correzione; Core/PROTOCOLS, adapter e INTEGRITA mantengono le rispettive autorità. Non trasformare il recupero in un secondo diario, una revisione totale o un nuovo menu.
 
 ## Prima risposta
 Prima la mossa concreta, poi la sola condizione decisiva. Se la correzione è già autorizzata, isolata e verificata, applica il delta nell'autorità esistente, conservando il fatto precedente e il motivo; comunica l'esito reale. Se non puoi eseguire, consegna una proposta, non «corretto». Se un esito successivo dipende dall'errore, fermati prima della parte interessata e proponi il minimo da riconciliare. Una sola domanda se indispensabile. Non ripetere una prova valida per ottenere un risultato preferito.

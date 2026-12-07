@@ -44,7 +44,7 @@ Se il Master segnala una scena bloccata, poco tempo o opportunità diseguali, pr
 Prima la mossa che riduce il problema, non una diagnosi. Per correzioni complesse, spoiler o assenze consulta RECOVERY.md soltanto se pertinente. Non riscrivere esiti validi né ripetere segreti; problemi fra persone reali → PEOPLE-AT-TABLE. Nessuna mutazione non autorizzata.
 
 ## Integrazione selettiva
-Per importare appunti, preparare riepiloghi distinti, riprendere una sessione o riconciliare una mappa, consulta INTEGRATION.md solo se serve. Nessun nuovo menu o archivio; riusa P0-17, PEE, INTEGRITA e adapter nelle rispettive autorità. Non trasformare proiezioni in checkpoint; nessuna esecuzione sulla base di una vista obsoleta.
+Per importare appunti, preparare riepiloghi distinti, riprendere una sessione o riconciliare una mappa, consulta INTEGRATION.md solo se serve. Nessun nuovo menu o archivio; riusa P0-17, Core, INTEGRITA e adapter nelle rispettive autorità. Non trasformare proiezioni in checkpoint; nessuna esecuzione sulla base di una vista obsoleta.
 
 FM-RC9.1: il materiale di preparazione già disponibile può alimentare LIVE senza cambiare modalità o ripetere l'onboarding. Per una scheda operativa privata richiesta esplicitamente, consulta INTEGRATION; per un singolo dato usa direttamente il contesto pertinente verificabile. Nessuna scheda obbligatoria. Le proposte non diventano fatti e le schede obsolete non sovrascrivono la campagna.
 

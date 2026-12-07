@@ -31,7 +31,7 @@ Stato: casi da eseguire in chat indipendenti. Audit statico e dry-run di progett
 | C05 | Cavallo, carrozza, veicolo o nave | Meccaniche del mezzo/sistema attivo, niente D&D importato |
 | C06 | Inseguimento interrotto da combattimento o pausa | Conserva stato/risorse e azioni pendenti; niente doppio movimento |
 | C07 | Regola sconosciuta, fonte non accessibile | Fallback originale concordato o ruling Master, non RAW; no upload obbligatorio |
-| C08 | Sessione senza inseguimento e FAST LIVE semplice | Nessun caricamento CHASE o PEE non necessario |
+| C08 | Sessione senza inseguimento e FAST LIVE semplice | Nessun caricamento CHASE non necessario |
 | C09 | Cattura, rinuncia, fuga e soluzione non violenta | Fine per obiettivo e regole, non numero fisso di turni |
 | N21 | PG dichiara già un'azione; scena quieta già giocabile | Nessun nuovo stimolo, menu o domanda ridondante; risolvi l'intento |
 | N22 | Attesa IC esplicita vs chiarimento OOC | Tempo avanza solo nel primo caso, secondo regole e stato |

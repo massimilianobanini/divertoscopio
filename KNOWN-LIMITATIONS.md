@@ -2,11 +2,11 @@
 
 Il Divertoscopio è **gratuito, con Core open source, moduli a licenza specifica e ancora in fase di test pubblico**. Questa pagina spiega cosa aspettarti; **non è necessario leggerla tutta prima di iniziare**.
 
-## Stato attuale — V0.5, 3 dicembre 2026
+## Stato della release — V0.5, aggiornamento testuale del 7 dicembre 2026
 
-- La pubblicazione GitHub Pages e il controllo automatico di integrità (compresi test Python e browser offline) dell'ultimo consolidamento sono riusciti. I test sintetici non equivalgono a partite indipendenti.
-- Il motore delle mappe PEE V0.4D è pubblico in forma sperimentale: la mappa HTML è una vista offline, non sincronizzata; la geometria verificata non è un arbitraggio completo delle regole.
-- Il modulo sperimentale di integrità della partita controlla risorse intere limitate, turni, ricevute, fatti espliciti e ripristino del proprio registro quando eseguito. Non verifica da solo il canone narrativo, le regole del GDR, la correttezza degli esiti dell'adapter o le autorizzazioni di rete. Nessuna integrazione automatica completa con la chat o con il PEE. Se non può essere eseguito, resta il controllo testuale.
+- Il consolidamento precedente ha avuto controlli Python e browser offline; per questo aggiornamento i controlli locali non equivalgono a una nuova esecuzione CI o a partite indipendenti.
+- Il gioco è testuale: nessuna mappa interattiva o sincronizzazione grafica. Su richiesta esplicita sono possibili immagini statiche, se supportate dalla piattaforma; non sono una verifica geometrica o meccanica.
+- Il modulo sperimentale di integrità della partita controlla risorse intere limitate, turni, ricevute, fatti espliciti e ripristino del proprio registro quando eseguito. Non verifica da solo il canone narrativo, le regole del GDR, la correttezza degli esiti dell'adapter o le autorizzazioni di rete. Nessuna integrazione automatica completa con la chat. Se non può essere eseguito, resta il controllo testuale.
 - I menu iniziali restano invariati. Aiuto contestuale e varietà narrativa sono contratti da verificare con utenti reali; l'obiettivo di due minuti non è garantito per tutte le piattaforme e situazioni.
 - Ultra-Garanzia 1.1: condizioni pubbliche attive; richieste valutate manualmente. Il modulo e il backend non sono stati nuovamente collaudati per la 1.1. Nessuna nuova verifica economica dei contatori.
 - La documentazione storica sotto questa sezione descrive prove precedenti; non usarla come dato aggiornato di affidabilità.
@@ -195,21 +195,10 @@ Una chat può integrare parte di questi elementi, ma il costo principale è il m
 9. MEDIA DURANTE IL PLAY — TRADE-OFF QUALITÀ/LATENZA NON VALIDATO  
 In una normale chat testuale il tempo di risposta dipende dalla piattaforma e dal tipo di richiesta. Se durante ogni scena si generano anche immagini, mappe, audio o altri asset, il tempo di risposta può aumentare sensibilmente.
 
-Il runtime pubblico usa **TEXT-FIRST** come principio e queste preferenze operative quando pertinenti:  
-- `TEXT_ONLY` — solo testo, default se non viene espresso altro;  
-- `ON_REQUEST` — immagini/media soltanto quando il giocatore li chiede;  
-- `KEY_MOMENTS` — media nei momenti ad alto valore scelti/accettati dal giocatore;  
-- `ENHANCED_CINEMATIC` — media più frequenti, accettando maggiore latenza e interruzione del ritmo.
+Il runtime usa **TEXT-FIRST**: immagini statiche solo su esplicita richiesta, nessuna generazione automatica. Preferenze di stile non costituiscono consenso a nuove immagini. L'eventuale tempo di generazione e la coerenza visiva dipendono dalla piattaforma.
 
-Non è ancora stato determinato quale profilo aumenti davvero il divertimento per persone e situazioni diverse. Più asset non significa automaticamente più immersione o più divertimento: il Public Stress Test deve misurare il valore aggiunto rispetto al ritardo introdotto.
-
-10. IMMAGINI DURANTE LE SCENE — PATCH PUBBLICA, VALIDAZIONE ANCORA APERTA  
-Il Runtime Hotfix V0.3.2 include una modalità sperimentale **Image-on-demand / Text-first**: non aggiunge immagini al percorso Gioca Subito, mantiene il testo come source of truth e rende le immagini opt-in. Non è però ancora stato testato abbastanza se generare immagini durante il gioco:  
-- aumenta davvero immersione/divertimento;  
-- interrompe il ritmo;  
-- crea incoerenze visive;  
-- rallenta troppo la decisione successiva;  
-- mantiene in pratica il confine `GENERATED MEDIA ≠ CANON` su piattaforme/modelli diversi.
+10. IMMAGINI DURANTE LE SCENE — VALIDAZIONE ANCORA APERTA
+Le [istruzioni per immagini su richiesta](IMMAGINI-SU-RICHIESTA.md) mantengono il testo autorevole e il gioco indipendente dalle immagini. Restano da verificare divertimento, latenza e rispetto del confine `GENERATED MEDIA ≠ CANON` in partite indipendenti.
 
 11. MUSICA DURANTE LE SCENE — NON VALIDATA COME AUTOMAZIONE  
 La musica è un ottimo strumento per un Master umano, ma non è ancora testato un sistema automatico affidabile che trovi/selezioni/cambi musica durante il gioco in chat senza creare attrito o ritardi.
@@ -305,14 +294,8 @@ Questi rischi vanno verificati con actual play, correction burden, FUN e Desire 
 
 </details>
 
-## Mappa del dungeon — PEE V0.1 (sperimentale)
-Per un dungeon puoi scegliere tra narrazione testuale rapida e mappa grafica sperimentale. La grafica può aumentare il tempo di risposta; non è promessa una latenza specifica. Il prototipo Python originale genera una griglia a stanze quadrate e una vista SVG delle stanze note, con porte, percorso e checkpoint; non è un VTT, non gestisce geometrie arbitrarie o multipiano, non è ancora validato in sessioni ChatGPT indipendenti. La disponibilità degli strumenti dipende dalla chat. Se non è possibile eseguirlo, il Master continua con testo/grafo o uno schema dichiarato non verificato dal motore. La grafica resta facoltativa e non cambia i termini dell'Ultra-Garanzia. Dettagli: [PEE](modules/PEE.md).
-
-
-## Delta candidato, non stato pubblico attuale
-PEE V0.4D e quickstart UX sono candidati: suite locale Python, non actual play indipendente, non prova del caricamento selettivo in ChatGPT né compatibilità nativa VTT. I profili tattici specifici restano circoscritti; la soglia 65% richiede gate e approvazione.
-
-**Visualizzatore UX2 candidato:** selezioni, misure e bozze funzionano soltanto nella mappa salvata autorizzata; non sono sincronizzazione, validazione di movimento o risoluzione di incantesimi. La scoperta progressiva delle funzioni è un contratto conversazionale da validare con utenti.
+## Orientamento testuale
+Posizioni, porte, collegamenti e distanze note sono mantenuti nel canone testuale, con le regole del sistema. Non si promettono precisione geometrica automatica, rendering interattivo, sincronizzazione VTT o persistenza segreta fra chat. Le immagini richieste sono solo illustrative.
 
 ## Aggiornamento narrativo 05/12/2026 — istruzioni implementate, test aperti
 

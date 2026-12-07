@@ -32,7 +32,7 @@ oppure semplicemente:
 
 > “Scegli tutto tu.”
 
-Il percorso più rapido è pensato per portarti dalla configurazione al gioco vero in pochi minuti. **Per ridurre i tempi, di default usa soltanto testo:** non vengono richieste immagini, pulsanti o moduli interattivi. Puoi chiederli durante la partita. Al primo tiro del personaggio basta comunicare direttamente il risultato del dado, oppure scrivere «Tira tu» per affidarlo al Divertoscopio: non c'è una scelta preliminare obbligatoria.
+Il percorso più rapido è pensato per portarti dalla configurazione al gioco vero in pochi minuti. **Per ridurre i tempi, di default usa soltanto testo:** non vengono richieste immagini, pulsanti o moduli interattivi. Puoi chiedere un’illustrazione statica della scena durante la partita, se la piattaforma lo consente. Al primo tiro del personaggio basta comunicare direttamente il risultato del dado, oppure scrivere «Tira tu» per affidarlo al Divertoscopio: non c'è una scelta preliminare obbligatoria.
 
 ### Se sei un Master
 
@@ -168,7 +168,7 @@ Queste modalità non sono una classifica. Ottimizzano esigenze diverse e possono
 | Regole e continuità | Guardrail, rules contract, state/checkpoint/resume; ancora sperimentali e dipendenti dall'AI sottostante | Dipendono da modello, prompt, contesto e correzioni dell'utente | Dipendono dal Master/tavolo | Master umano + eventuali automazioni/schede persistenti |
 | Agency del PG | Protezione esplicita delle decisioni volontarie del giocatore | Dipende dal prompt/modello | Dipende dal Master e dal contratto del tavolo | Come tavolo umano, mediato online |
 | Relazione sociale | Limitata se giochi solo con AI; può essere usato anche come assistente/ibrido | Limitata se giochi solo con AI | Presenza fisica e segnali non verbali | Interazione umana reale mediata da voce/video/chat |
-| Mappe/media | Possibili, ma **TEXT-FIRST** di default; immagini e altri media sono opt-in | Dipende dalla piattaforma e dal lavoro dell'utente | Miniature, mappe, prop o theatre of mind | Mappe, token, fog of war, handout e automazioni sono punti di forza |
+| Mappe/media | **TEXT-FIRST**; orientamento testuale e immagini statiche solo su richiesta esplicita | Dipende dalla piattaforma e dal lavoro dell'utente | Miniature, mappe, prop o theatre of mind | Mappe, token, fog of war, handout e automazioni sono punti di forza |
 | Ideale per chi… | Vuole usare AI nel GDR con meno burden manuale e più guardrail, oppure assistere un Master umano | Vuole sperimentare direttamente con l'AI e guidarla/correggerla | Cerca soprattutto gioco sociale umano in presenza | Vuole un gruppo umano remoto con strumenti digitali/tattici |
 | Trade-off principale | Prodotto ancora sperimentale; supporto pubblico corrente limitato a ChatGPT | Affidabilità, continuità e burden possono variare molto | Scheduling, disponibilità Master/gruppo e prep | Attrito tecnico e minore presenza fisica; serve comunque coordinare il gruppo |
 
@@ -273,14 +273,14 @@ I moduli NC-SA seguono le notice locali e la [politica dei moduli non commercial
 
 
 ### Ripresa e aiuto contestuale
-Scrivi «Riprendiamo» e fornisci il checkpoint per continuare senza rifare il setup; «Pausa», «Salva», «Mostra mappa» e «Torniamo al testo» sono richieste naturali. Le mappe sperimentali sono facoltative: la vista HTML è uno snapshot offline, non un VTT sincronizzato. Le funzionalità effettive dipendono da strumenti disponibili e adapter.
+Scrivi «Riprendiamo» e fornisci il checkpoint per continuare senza rifare il setup; «Pausa», «Salva» e «Dove siamo?» sono richieste naturali. Il Master conserva posizioni, collegamenti e distanze note nello stato testuale. Scrivi «Fammi vedere la scena» se desideri un’illustrazione statica.
 
 ### Integrità della partita (sperimentale)
 Il [registro di integrità](modules/INTEGRITA.md) è un piccolo modulo eseguibile per controllare alcune risorse e i fatti espliciti della partita. Non sostituisce le regole del GDR né garantisce memoria perfetta. È facoltativo, dopo l'avvio, quando serve e gli strumenti sono disponibili. Le istruzioni per la varietà narrativa e l'aiuto contestuale non aggiungono passaggi al menu iniziale.
 
-## Motore grafico sperimentale (opzionale)
+## Immagini su richiesta
 
-[Guida al viewer locale](modules/graphics3d/README.md). Non necessario per il gioco testuale e senza connessione automatica a ChatGPT.
+Il Divertoscopio gioca in testo. Su richiesta esplicita può generare una singola illustrazione dettagliata della scena, di un personaggio, di un oggetto o una mappa statica illustrativa, se la piattaforma lo permette. Non servono configurazioni, asset da importare o conferme tecniche. Il testo rimane l'unica fonte della fiction; niente spoiler o immagini automatiche. [Istruzioni per le immagini su richiesta](IMMAGINI-SU-RICHIESTA.md).
 
 ## Aggiornamento narrativo sperimentale — 05/12/2026
 

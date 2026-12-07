@@ -30,21 +30,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Compile the public PEE package and run deterministic smoke tests
+      - name: Verify the text-first runtime and independent tools
         run: |
-          python -m compileall -q modules/pee_v04d/pee
-          python tests/public_smoke.py
-          python -m unittest discover -s tests -p 'test_integrita.py' -v
-      - name: Install Chromium test dependency
-        run: |
-          python -m pip install playwright==1.57.0
-          python -m playwright install --with-deps chromium
-      - name: Browser regressions (offline)
-        run: python tests/public_smoke.py --browser
-      - name: Graphics viewer regressions (offline and loopback HTTP)
-        working-directory: modules/graphics3d
-        run: |
-          python tests/build_demo.py "$RUNNER_TEMP/graphics-demo.html"
-          python tests/test_ui_offline.py "$RUNNER_TEMP/graphics-demo.html" "$RUNNER_TEMP/graphics-offline"
-          python tests/test_ui_save_hotfix.py "$RUNNER_TEMP/graphics-demo.html" "$RUNNER_TEMP/graphics-save"
-          python tests/test_ui_public.py "$RUNNER_TEMP/graphics-demo.html" "$RUNNER_TEMP/graphics-http"
+          python -m compileall -q modules/integrita fast-master/TOOLS
+          python -m unittest discover -s tests -p 'test_*.py' -v
+          node tests/check-narrative-contract.mjs

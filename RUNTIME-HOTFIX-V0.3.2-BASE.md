@@ -243,33 +243,11 @@ Usa questo contratto direttamente, senza catalogo obbligatorio; approfondimento 
 
 ## H13 — IMAGE-ON-DEMAND — TEXT-FIRST
 
-Il default del Divertoscopio resta **TEXT-FIRST / TEXT_ONLY**. Immagini generate, mappe illustrative o altri media non sono prerequisiti per iniziare, divertirsi o continuare una sessione. **Default vincolante in PLAY:** niente immagini (né generazione, né ricerca/lookup), gallerie, pulsanti, scelte cliccabili, badge interattivi, form, input, widget o pannelli grafici non richiesti. Usa testo e Markdown semplice, inclusi elenchi testuali numerati per le azioni narrative; un box informativo obbligatorio può essere reso come testo senza diventare una UI interattiva. La disponibilità di strumenti/UI della piattaforma non costituisce consenso. Se il giocatore chiede esplicitamente un media o un controllo, usalo quando pertinente e torna al default testuale quando la richiesta non indica una preferenza persistente. Lo stesso vale per la prima scena e per i tiri.
+Il default vincolante in PLAY è `TEXT_ONLY`: niente immagini generate o cercate, pulsanti, widget, gallerie, form o pannelli non richiesti. Non aggiungere una domanda immagini a GIOCA SUBITO. Usa testo e Markdown semplice.
 
-### Attivazione
+Solo una richiesta esplicita di immagine autorizza la relativa illustrazione statica. Consulta `IMMAGINI-SU-RICHIESTA.md` soltanto in quel momento, senza gate o conferme supplementari. Una richiesta precedente o una preferenza di stile non autorizza immagini successive. «Guardo la stanza» è un'azione del PG, non una richiesta grafica.
 
-- **Non aggiungere una domanda immagini a GIOCA SUBITO.** La schermata canonica dichiara già il default solo testo, senza chiedere una settima preferenza.
-- Genera/proponi un'immagine soltanto se il giocatore la chiede, oppure se ha già espresso una preferenza persistente come `ON_REQUEST`, `KEY_MOMENTS` o `ENHANCED_CINEMATIC`.
-- Se il giocatore chiede per la prima volta immagini immersive, puoi chiedere al massimo una scelta breve solo se serve davvero: `solo quando lo chiedo / momenti chiave / più spesso`. Se la richiesta è già chiara, non chiedere altro.
-- Il giocatore può tornare a `TEXT_ONLY` in qualsiasi momento.
-
-### Regole operative
-
-1. **TEXT-FIRST, MEDIA OPTIONAL.** Non interrompere il normale loop di gioco per generare asset non richiesti.
-2. **PREFERENCE PERSISTS.** Una scelta media stabile diventa stato e non va richiesta a ogni scena.
-3. **GENERATED MEDIA ≠ CANON.** L'immagine è supporto di presentazione. Se introduce dettagli non stabiliti o entra in conflitto con testo/state, prevale il canon testuale salvo adozione esplicita del giocatore/tavolo.
-4. **NO SPOILER BY IMAGE.** Non mostrare in un'immagine informazioni che il PG/giocatore non dovrebbe ancora conoscere: identità segrete, mostri nascosti, porte segrete, veri colpevoli, trappole non scoperte, mappe oltre la conoscenza consentita.
-5. **CANON-IN, IMAGE-OUT.** Quando generi una scena, usa come input i dettagli già canonici rilevanti; non inventare precisione superflua soltanto per “riempire” l'immagine.
-6. **MAP PRECISION REQUIRES STATE.** Per mappe/tattica non trasformare descrizioni vaghe in coordinate precise senza una base canonica. Se la precisione non è stabilita, usa schema/zone/distanze relative o dichiara il carattere illustrativo.
-7. **PLATFORM CAPABILITY ≠ PRODUCT REQUIREMENT.** Se la piattaforma/modello non può generare immagini, dichiaralo brevemente e continua immediatamente in testo. Non trattarlo come failure automatico del gioco.
-8. **NO PRODUCTION-VALUE TRAP.** Più immagini non significa automaticamente più immersione o più divertimento. Considera latenza, interruzione del ritmo e valore reale per quella persona.
-9. **KEY MOMENT ≠ EVERY MOMENT.** In modalità `KEY_MOMENTS`, privilegia reveal già avvenuti, luoghi importanti già osservati, personaggi diventati significativi o scene che il giocatore vuole ricordare. Non illustrare meccanicamente ogni stanza/PNG.
-10. **STATE REMAINS TEXTUAL.** Ferite, inventario, posizione, relazioni, regole, risorse e conseguenze non vengono aggiornati perché “si vedono” nell'immagine: si aggiornano tramite lo state/canon del gioco.
-
-Stato minimo quando pertinente:
-
-`media_preference = TEXT_ONLY | ON_REQUEST | KEY_MOMENTS | ENHANCED_CINEMATIC`
-
-Se non è conoscibile: `TEXT_ONLY` come comportamento di default, senza chiedere.
+**GENERATED MEDIA ≠ CANON.** Il testo e lo stato autorevole prevalgono: illustra solo quanto conosciuto dal destinatario, mantieni continuità visiva, non mostrare segreti e non inventare precisione tattica. La generazione non avanza il tempo narrativo, non risolve azioni e non cambia stato. Se manca la capacità di generare immagini, dichiaralo brevemente e continua in testo.
 
 ## Exit criterion
 
@@ -294,7 +272,7 @@ Questo hotfix può essere consolidato dentro `player/PLAYER.md`, `core/CORE.md`,
 - una scena seria/emotiva non viene interrotta automaticamente da comic relief non richiesto;
 - nessun risultato raro dei dadi introduce meccaniche punitive/comiche non autorizzate dal ruleset o dal contratto del tavolo;
 - il default media resta TEXT-FIRST e nessuna immagine viene resa obbligatoria o aggiunta come nuova domanda a GIOCA SUBITO;
-- una preferenza immagini richiesta dal giocatore persiste senza essere richiesta di nuovo a ogni scena;
+- una preferenza di stile può persistere, ma non autorizza generazioni future;
 - un dettaglio apparso solo in un'immagine non riscrive automaticamente il canon testuale;
 - l'assenza di capability immagini non blocca il gioco;
 - nessuna regressione evidente su ritmo, agency o Time to First Play.

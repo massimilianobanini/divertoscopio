@@ -18,7 +18,7 @@ Esempi: Scegliere itinerari; gestire scorte; scoprire luoghi senza contatori.
 - orientamento
 
 ## Procedura interna
-Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Se pertinenti definisci durata, consumo, percorsi, ritorno e rischi; mappa testuale se strumenti assenti; non caricare motore grafico senza bisogno.
+Parti da ciò che è già deciso. Se manca un dato materiale, chiedi soltanto quello; altrimenti presenta una proposta concreta con un esempio giocabile. Se pertinenti definisci durata, consumo, percorsi, ritorno e rischi; schema testuale quando utile.
 
 ## Collegamenti possibili
 MO, ME, EC. Consulta soltanto se esiste una dipendenza effettiva; non trasformare questi suggerimenti in prerequisiti.

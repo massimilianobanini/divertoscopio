@@ -164,11 +164,11 @@ I titoli sono esempi, non file che il Divertoscopio crea automaticamente.
 
 Per privacy e sicurezza usa un archivio dedicato, permessi minimi e soltanto dati necessari. Non condividere involontariamente chat, link privati, indirizzi, dati sensibili o informazioni di persone che non hanno acconsentito.
 
-## 7. Immagini, mappe e musica? Quando aggiungono valore
+## 7. Illustrazioni su richiesta
 
 Puoi richiedere immagini di personaggi, luoghi o momenti significativi quando la piattaforma supporta la funzione. Sono **opzionali**. Ogni generazione può aggiungere attesa e interrompere il ritmo del gioco; un'immagine non deve introdurre automaticamente elementi canonici o spoiler.
 
-La stessa regola vale per mappe, musica e altri strumenti: usali se migliorano *la tua* esperienza, non perché «si devono usare» per sfruttare il prodotto al massimo. L'integrazione sincronizzata con VTT e la gestione automatica dei media non sono funzionalità completamente validate del test pubblico.
+Chiedi un’illustrazione statica solo quando la desideri; il gioco prosegue in testo senza immagini automatiche. Per orientarti puoi chiedere uno schema testuale. [Istruzioni](IMMAGINI-SU-RICHIESTA.md).
 
 ## 8. Riduci le distrazioni durante l'avventura
 
@@ -203,9 +203,9 @@ Per i limiti documentati e lo stato di validazione consulta [KNOWN-LIMITATIONS.m
 
 
 ### Ripresa rapida e mappe
-Scrivi «Riprendiamo» e fornisci il checkpoint: non devi rifare il menu iniziale. «Pausa» non conclude l’avventura; «Salva» prepara un checkpoint, non implica scrittura automatica su Drive. Se usi una mappa salva revisione, piano, quote, scala, posizioni, effetti e conoscenze con lo stato; non condividere il checkpoint Master. «Mostra mappa», «centrami», «misura da A a B», «torniamo al testo» sono richieste naturali. Il visualizzatore offline è una fotografia dello stato noto, non un VTT in tempo reale.
+Scrivi «Riprendiamo» e fornisci il checkpoint: non devi rifare il menu iniziale. «Pausa» non conclude l’avventura; «Salva» prepara un checkpoint, non implica scrittura automatica su Drive. Conserva posizioni, collegamenti, tempo, effetti e conoscenze nello stato testuale; non condividere il checkpoint Master. Chiedi «Dove sono?» o «Quanto dista la porta?» per orientarti.
 
-**Aiuti durante il gioco:** chiedi liberamente «Cosa so fare?», «Dove sono?», «Salva la partita», «Correggi questo errore». Non serve imparare comandi. Nel visualizzatore offline puoi selezionare elementi e preparare una richiesta da copiare in chat; non viene eseguita automaticamente.
+**Aiuti durante il gioco:** chiedi liberamente «Cosa so fare?», «Dove sono?», «Salva la partita», «Correggi questo errore». Non serve imparare comandi.
 
 ## Scopri le funzioni senza studiare questa guida
 Parla normalmente. Puoi scrivere «Aiuto» o «Cosa posso chiederti?» mentre giochi o prepari una partita. Il Divertoscopio mostra pochi esempi adatti alla situazione, senza far passare tempo nella storia. Se non conosci i giochi, puoi chiedere «Quale gioco fa per me?» o confrontare due nomi; [qui trovi gli esempi dei giochi disponibili](QUALE-GDR-SCEGLIERE.md). Per una partita lunga salva anche gli aiuti già mostrati o rifiutati e le preferenze, se disponibili. Non occorre leggere questa pagina prima di giocare.

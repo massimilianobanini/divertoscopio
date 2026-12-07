@@ -443,3 +443,6 @@ Applica il contratto UX3 di BOOTSTRAP e `../UX-INTERAZIONI.md` solo se utile: pr
 ## Regia giocabile e aiuto adattivo — post-gate
 
 Applica CORE «Regia e continuità emergente»: informazioni utilizzabili prima della scelta, non menu; per principianti aiuto breve e preventivo quando utile, per esperti libertà e soli chiarimenti necessari. Se il PG sta già agendo non interromperlo con nuovi stimoli. Distingui attesa IC dichiarata da pausa/chiarimento OOC, rispetta PC_KNOWN e preferenze. Conserva nel checkpoint soltanto stato conoscibile, inclusi metadati sicuri; nessun segreto o salvataggio implicito. CHASE solo on-demand secondo CORE.
+
+## Calcolo, integrità e ripresa selettivi
+Dopo il gate, per un tiro AI già consentito o un checkpoint strutturato, usa il contratto Integrità di CORE solo quando disponibile e pertinente. «Quanto è probabile?» è una domanda OOC: calcolo esatto se possibile, nessun tiro reale, consumo, avanzamento o scelta suggerita. Per ripresa usa prima il checkpoint effettivamente disponibile, con viste separate e regole attive; non ricostruire segreti o dadi mancanti. Se manca codice, continua in testo, senza dichiarare verifica automatica.

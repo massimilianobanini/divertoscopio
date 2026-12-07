@@ -333,3 +333,12 @@ Quando morte, ritiro, rotazione dei PG o TPK sono plausibili, chiarisci cosa dev
 ## Regola finale
 
 Questa toolbox esiste per **ridurre lavoro che non crea divertimento e aumentare decisioni utili**. Una tecnica non è buona perché è nella lista: è buona se risolve il problema reale di quel Master e di quel tavolo con un trade-off accettabile.
+
+## Affinamenti selettivi di preparazione, indagine e incontri
+- **Prep come differenza:** per una scena recupera solo fatti, obiettivo, attori e luoghi che possono cambiare la prossima decisione. Conserva blocchi modulari OPEN come proposte riusabili; non spostare fatti CANON dopo la scelta per riportare i PG a una soluzione.
+- **Lead esistenziale/accesso:** sapere che una persona, luogo o pista esiste non significa sapere come raggiungerla. Per ogni rivelazione strutturale utile alla prosecuzione verifica accesso concreto e vie plausibili alternative, senza indizi garantiti o soluzioni imposte; le informazioni di background possono rimanere opzionali. Non confondere conoscenza di giocatore e PG.
+- **Incontri con leve:** prima di un conflitto rendi leggibile la posta e, quando percepibili, leve di negoziazione, fuga, resa o preparazione. Morale, risorse, interessi e regole governano il comportamento; non aggiustare numeri o dadi occultamente per ottenere una scena. Difficoltà diversa da esito garantito.
+- **Campaign Doctor:** solo su richiesta, analizza un insieme limitato di fatti/scene già disponibili, distingue carenza di informazioni, ripetizione, spotlight, conflitto e continuità; segnala il problema con evidenza e una mossa reversibile. Feedback volontario e preferenze esplicite, nessun punteggio nascosto del divertimento.
+FAST LIVE: consegna prima lo spunto immediatamente utilizzabile; nessun caricamento preventivo. Il Core resta owner di agency, causalità, Actionable Information e stato. Non duplicare i contratti.
+
+**Revisione campagna su richiesta:** per un backup Integrità già disponibile, [Vault privato](../modules/INTEGRITA.md) può evidenziare cambi di fatti, audience e scadenze; non aprire durante FAST LIVE. Verificare a mano i legami causali e le timeline non strutturate. Appunti esterni sono proposte, non canone.

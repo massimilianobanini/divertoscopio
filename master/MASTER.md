@@ -417,3 +417,6 @@ Se il Master chiede «Cosa posso chiederti?», mostra pochi esempi adatti al lav
 ## Regia giocabile e conseguenze emergenti — post-gate
 
 Applica CORE «Regia e continuità emergente» in prep: situazioni, non risposte; nuova sottotrama solo se pertinente all'incarico e come proposta fino a conferma/uso del Master. FAST LIVE: per una scena ferma consegna subito una leva interagibile o un chiarimento, senza runtime completo; se serve una procedura specifica di inseguimento, consulta [../protocols/CHASE.md](../protocols/CHASE.md) e sole fonti/adapter pertinenti. Checkpoint riservato solo per Master autorizzato, separato da quello dei giocatori.
+
+## Calcoli, homebrew e audit mirati
+Per richieste quantitative esplicite, usa il Math Lab condiviso, senza aprire il Design Lab salvo intento di progettare un GDR. Per una regola, rispondi prima con esito pratico, condizione decisiva, edizione e fonte verificata; approfondisci su richiesta. Per creare materiale originale usa [Creative Tools](../design-lab/CREATIVE-TOOLS.md) solo se utile: una proposta resta proposta, anche se matematicamente analizzata. Non trasferire numeri o procedure tra edizioni. Per la preparazione e la diagnosi narrativa usa 1–3 tecniche pertinenti dalla toolbox; FAST LIVE semplice resta autosufficiente.

@@ -1,0 +1,48 @@
+{
+  "format": "DIV-RUNTIME-MANIFEST-1",
+  "scope": "QA offline; no preload, no new runtime authority",
+  "pre_gate": [
+    "BOOTSTRAP.md"
+  ],
+  "fast_live_narrative": [
+    "BOOTSTRAP.md"
+  ],
+  "post_gate_order": [
+    "RUNTIME-HOTFIX-V0.3.2-BASE.md",
+    "RUNTIME-HOTFIX-V0.3.3.md",
+    "RUNTIME-HOTFIX-V0.3.4.md",
+    "RUNTIME-HOTFIX-V0.3.5.md",
+    "RUNTIME-HOTFIX-V0.3.6.md",
+    "RUNTIME-V0.4-CANDIDATE.md",
+    "V0.4-CANDIDATE.md"
+  ],
+  "sha256": {
+    "BOOTSTRAP.md": "154afcdbe671f98d51cec08dc47b6e04bf5c08f3e866107f5cd93afe0f5075d0",
+    "START-HERE.md": "4ea4fa0fa9b595b519de8789e841a40502cca523b4b0d942a6792a5c88ad33d3",
+    "RUNTIME-HOTFIX-V0.3.2.md": "f884fbc19de9fc9bbcbbf19ba0e4f249e2f757be1fd5dd457998b100f96673fb",
+    "core/CORE.md": "4cdaf23ce9b58bb6aca875061d9ddc0da3443cc33a4e782b13d261fc98971482",
+    "player/PLAYER.md": "2067b76c22df0bac5f61b7dc3015adf04598d35c2b527a623e54930c9cb8a62c",
+    "master/MASTER.md": "12c9dad21abaa060a964ff924d799e8fb37a06da2d6c13fe5846c5201b2b4e1c",
+    "SYSTEM-SUPPORT.md": "0c53805da7ea114ccb112bb91320c59aa8afbee0fe4215b929fd4d563360b7e9",
+    "SYSTEM-QUICKSTARTS.md": "8acb2738a7a8151c04490d73c705fbe3f87c3f985ffea16f94d8bf17684095f8",
+    "protocols/PROTOCOLS.md": "67269c42ce835ae41dbabbe3291ebe95d6b692af788021d9d63468fa70a990be",
+    "RUNTIME-HOTFIX-V0.3.2-BASE.md": "2ddf9e27a9b86fffaccb9363ee423df98c6f6f01e67afbfad4850065c02b551a",
+    "RUNTIME-HOTFIX-V0.3.3.md": "b2fbbd2a73bdd6eec9a8fd3b84b3424ee54147b1351478eb69c307151b55e246",
+    "RUNTIME-HOTFIX-V0.3.4.md": "bfd94a6f0adc0e8158dc482a2e69b2f05a110b74165bf82aa1e923a6e81bdcc6",
+    "RUNTIME-HOTFIX-V0.3.5.md": "bd1c5555fabe14a603a0245482ee8e179be7fe424ebaceb2a2fbe17acb74e6d6",
+    "RUNTIME-HOTFIX-V0.3.6.md": "1093b9341fcc329b096c41c6f1db54aa5b9ce14204431497b1e90d83c028aa28",
+    "RUNTIME-V0.4-CANDIDATE.md": "daf180383c27f3e1c7e347105fc8dad3c74c3d9e6747fe22a4f17cc6f5f18c59",
+    "V0.4-CANDIDATE.md": "c60f7508f2a4454a5055496439ec9446a61be066f8d060c5397ba264d9cef44b",
+    "protocols/CHASE.md": "2adc8c659b04e14899fc2716162c55f67618ae0e244aae46a9e83a2b7d3e9a3f",
+    "modules/INTEGRITA.md": "a18e4de35f7dfd46d9051b84aacbc0f54659aa2341f39c5b280550ce24ea3d89",
+    "modules/integrita/engine.py": "8e105549fe8364eed76a0a6cd014ee4b254cf7195233e70c5f3f08a4f07dc8d6",
+    "modules/integrita/vault.py": "958c61dbea528decce7e962c766f293c9caef5d9801fe48dc959df4a8e4a16ac",
+    "library/RULES-INDEX.json": "1f473a2e343163d644a1a373e83864700f44751812daf26a8b2f2bb0d5f6757d",
+    "library/RULES-LOOKUP.md": "ba0f432bc7f1f333c4a6fcd09c149087ceab98608c2a13b5aecf667c4071504b",
+    "library/rules_lookup.py": "130a8c81d94727e67b867edb357a14cab4e51898a352035d51ee5f7bbbbc47af",
+    "design-lab/MATH-LAB/SPEC.md": "7289c93f0b64a225707333286102597d1a730ed3f805576ec489bce1e75fccd8",
+    "design-lab/TOOLS/math_lab.py": "57bed74d7ed51f3028c31b3558c602fb76544a4e0aed80aae9698d3f231c0216",
+    "design-lab/TOOLS/project_io.py": "5688bf5cca7f9f5a2ee7cf5b0449facdd45c7f29b93ecff9d8b934b09ac016e5",
+    "design-lab/TOOLS/creative_tools.py": "dd8c77fa710236d78dd9249b14870a31f24aa6a219a9cbbb17050051e3300f10"
+  }
+}

@@ -19,3 +19,6 @@ Non applicare la modifica automaticamente. Non mostrare la formula salvo richies
 
 ## Limiti da dire quando pertinenti
 Il laboratorio non misura direttamente divertimento, non prova equità tra classi o strategie dominanti in un gioco complesso; verifica solo il modello dichiarato. Le simulazioni non sono playtest umani. I risultati di un tiro non descrivono da soli una partita. I dati dei dadi si assumono equi e indipendenti; le sfide dipendenti richiedono probabilità condizionate esplicite. Un aumento di risorse in un modello ripetibile è un segnale da verificare, non prova di un abuso nel regolamento completo.
+
+## Richiesta da Master o Player
+Se chiede probabilità, rischio o confronto, usa direttamente la stessa utility e rispondi OOC. Non avviare un progetto, non chiedere nuovi menu, non effettuare tiri reali. Per pool, rilanci, esplosioni limitate e miscela di esiti usa i modelli di SPEC; mostra distribuzione solo su richiesta. Se il modello non è coperto, esplicita la limitazione invece di introdurre convenzioni. Il risultato non modifica schede, canone o regole.

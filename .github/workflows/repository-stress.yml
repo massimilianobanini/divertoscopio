@@ -35,3 +35,4 @@ jobs:
           python -m compileall -q modules/integrita fast-master/TOOLS
           python -m unittest discover -s tests -p 'test_*.py' -v
           node tests/check-narrative-contract.mjs
+          python tests/check_runtime_manifest.py

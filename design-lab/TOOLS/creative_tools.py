@@ -87,6 +87,22 @@ def eligible(m,owned):
     validate_material(m);need(m['kind']=='talents','Serve un albero di talenti');unique(owned);nodes={n['id']:n for n in m['nodes']};s=set(owned);need(s<=set(nodes),'Talento sconosciuto');need(all(set(nodes[k]['requires'])<=s for k in s),'Prerequisiti non rispettati')
     return [n['id'] for n in m['nodes'] if n['id'] not in s and set(n['requires'])<=s]
 
+def validate_homebrew(material):
+    """Passive proposal for an existing game; no live activation or RAW claim."""
+    shape(material,{'id','version','system','edition','kind','title','purpose','prerequisites','timing','cost','target','resolution','effect','duration','exceptions','interactions','source','status'})
+    need(ident(material['id']) and isinstance(material['version'],str) and re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+',material['version']),'ID/versione non validi')
+    need(material['kind'] in ('spell','feat','monster','item','class','subclass','species','background','trap','encounter','expansion'),'Tipo homebrew non valido')
+    need(material['status']=='PROPOSTA','Nessuna attivazione da import')
+    for k in ('system','edition','title','purpose','prerequisites','timing','cost','target','resolution','effect','duration','exceptions','interactions','source'):
+        need(isinstance(material[k],str) and bool(material[k].strip()) and len(material[k])<=4000,'Campo non valido: '+k)
+    return copy.deepcopy(material)
+
+
+def export_homebrew(material,*,expected_system,expected_edition,authorized=False):
+    need(authorized is True,'Serve consenso all’esportazione')
+    m=validate_homebrew(material);need(m['system']==expected_system and m['edition']==expected_edition,'Sistema/edizione incompatibili')
+    return {'format':'DIV-HOMEBREW-PROPOSAL-1','material':m,'digest':io.digest(io.canonical(m)),'active':False,'scope':'Contenuto passivo; non certifica regole, licenze o bilanciamento.'}
+
 def main():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('project');a.add_argument('material');a.add_argument('--save');a.add_argument('--approved',action='store_true');args=a.parse_args()
     try:

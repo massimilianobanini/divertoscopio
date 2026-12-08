@@ -35,3 +35,6 @@ MÖRK BORG is copyright Ockult Örtmästare Games and Stockholm Kartell.
 MÖRK BORG is ©2019 Ockult Örtmästare Games and Stockholm Kartell.
 
 I nomi dei giochi identificano il riferimento di compatibilità; progetto indipendente, nessuna affiliazione o approvazione implicita. I contenuti originali seguono la licenza generale, salvo notice locali. Non si acquisiscono diritti sui manuali, ambientazioni, marchi o altri materiali di terzi.
+
+## TUTOR-QUICKSTART-P0 — meccaniche distintive
+Applica il contratto obbligatorio [CORE](../../core/CORE.md) durante il gioco o nel perimetro di assistenza ammesso: insegnare proattivamente, non semplificare il regolamento. Insegna le procedure di RULES.md del profilo core 2019 senza classe: prove, combattimento, conseguenze, risorse e pericoli quando applicabili. Non inventare capacità di classi o supplementi fuori perimetro. Sono richiami alle procedure già verificabili, non nuove regole o estensioni di supporto. Spiega prima della decisione utile; niente lezioni ripetute, nuovi menu, opzioni illegali o ruling taciti.

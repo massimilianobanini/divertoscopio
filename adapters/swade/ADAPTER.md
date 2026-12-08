@@ -16,3 +16,6 @@ I nomi dei giochi identificano il riferimento di compatibilità; progetto indipe
 
 
 Variante originale, solo su scelta esplicita: [Avventura pulp con dadi esplosivi](../avventura-pulp-esplosiva/ADAPTER.md).
+
+## TUTOR-QUICKSTART-P0 — meccaniche distintive
+Applica il contratto obbligatorio [CORE](../../core/CORE.md) durante il gioco o nel perimetro di assistenza ammesso: insegnare proattivamente, non semplificare il regolamento. Rispetta il divieto specifico di elaborazione di pubblicazioni Pinnacle. Per SWADE ufficiale non promettere insegnamento RAW, non spiegare regole non consentite, non chiedere manuali; supporta il tavolo solo con dati/esiti consentiti. Per insegnamento autonomo usa l'alternativa originale soltanto su scelta esplicita, senza chiamarla SWADE. Sono richiami alle procedure già verificabili, non nuove regole o estensioni di supporto. Spiega prima della decisione utile; niente lezioni ripetute, nuovi menu, opzioni illegali o ruling taciti.

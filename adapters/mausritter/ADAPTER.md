@@ -68,3 +68,6 @@ Mausritter is copyright Losing Games.
 Riferimento: Mausritter di Losing Games e Isaac Williams, SRD sotto licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Istruzioni originali e adattate in italiano per il Divertoscopio; nessun manuale, illustrazione o avventura riprodotta.
 
 I nomi dei giochi identificano il riferimento di compatibilità; progetto indipendente, nessuna affiliazione o approvazione implicita. I contenuti originali seguono la licenza generale, salvo notice locali. Non si acquisiscono diritti sui manuali, ambientazioni, marchi o altri materiali di terzi.
+
+## TUTOR-QUICKSTART-P0 — meccaniche distintive
+Applica il contratto obbligatorio [CORE](../../core/CORE.md) durante il gioco o nel perimetro di assistenza ammesso: insegnare proattivamente, non semplificare il regolamento. Spiega le scelte distintive di esplorazione, inventario e risorse, prove di salvezza e gestione dei pericoli quando pertinenti. In combattimento e nel recupero, applica il profilo SRD attivo e chiarisci prima le conseguenze senza trasferire procedure D&D. Sono richiami alle procedure già verificabili, non nuove regole o estensioni di supporto. Spiega prima della decisione utile; niente lezioni ripetute, nuovi menu, opzioni illegali o ruling taciti.

@@ -60,3 +60,6 @@ Mantieni i menu esistenti. Se l'utente chiede quale gioco scegliere o è indecis
 ## Routing narrativo selettivo
 
 CORE «Regia e continuità emergente» integra V0.4/H12; START-HERE è fallback se CORE manca. CHASE e solo adapter/fonte pertinenti on-demand, mai pre-gate o per ogni turno. FAST LIVE narrativo resta a BOOTSTRAP; quesito meccanico specifico usa soli file necessari. Nessun nuovo menu.
+
+## TUTOR-QUICKSTART-P0 — controllo durante PLAY
+Dopo il normale gate e caricamento del solo adapter attivo, applica CORE «TUTOR-QUICKSTART-P0» e i trigger locali dell'ADAPTER. Questo controllo è parte della risposta di gioco (prima di impegno, risoluzione e scadenza delle finestre), non una lettura aggiuntiva, un nuovo menu o un tutorial prima della partita. Non lasciare regole distintive già accertate inattive finché l'utente non le ricorda. Fallback START-HERE quando CORE manca; nessuna modifica al percorso FAST LIVE o al perimetro legale.

@@ -1,5 +1,9 @@
 # Procedure funzionali di approfondimento — 7th Sea 2e
 
+## TUTOR-QUICKSTART-P0 — checkpoint di risoluzione
+Il ciclo in ADAPTER è obbligatorio, non un'opzione di approfondimento. Prima di chiedere dadi verifica tipo di risoluzione e scheda, approccio dichiarato, conseguenze/costi/opportunità, pool e risorse spendibili; dopo il tiro controlla reroll, raggruppamento disgiunto e acquisto dei residui PRIMA di spendere. Prima di ogni scelta verifica cambio di approccio, priorità, Bruti, manovre/finestre e Quirk/Hubris/Virtù/Vantaggi pertinenti. Spiega questi strumenti al primo uso, senza introdurre esiti o bonus non accertati. Il rischio basso non cambia le procedure. Per creazione e cataloghi mancanti usa solo dati consentiti, non improvvisare una scheda RAW; una variante richiede accordo esplicito. Non assumere che la stessa combinazione di Virtù/Hubris, nomi tradotti, disponibilità o limiti del Quickstart storico valgano nel Core 2e. Verifica alla fonte autorizzata. Registra saldi e usi una sola volta, niente bonus retroattivi.
+
+
 Contratto storico candidato recuperato. Usa solo le procedure accertate e pertinenti; prevalgono i limiti e il flusso di ADAPTER.md. Il testo non è un catalogo di abilità né una certificazione RAW; i dettagli ancora dubbi richiedono una verifica lecita.
 
 # Adapter sperimentale non ufficiale per 7th Sea — seconda edizione

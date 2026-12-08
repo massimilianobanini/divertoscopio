@@ -288,3 +288,6 @@ La V0.5 integra istruzioni trasversali per scene subito giocabili, aiuto adattiv
 
 ## Reliability & Continuity — aggiornamento sperimentale
 L'aggiornamento Reliability & Continuity consolida in forma sperimentale Integrità e checkpoint, calcolo delle probabilità, lookup selettivo e proposte homebrew. Gli strumenti sono facoltativi: nessun nuovo menu iniziale, motore grafico, adapter o ecosistema; nessuna modifica all'Ultra-Garanzia. Le verifiche locali del codice non sostituiscono partite indipendenti, misure di latenza o verifica completa delle fonti esterne. [Limiti e condizioni](KNOWN-LIMITATIONS.md).
+
+## Insegnamento dei regolamenti — aggiornamento sperimentale
+Il contratto TUTOR-QUICKSTART-P0 richiede, per tutti gli adapter, insegnamento progressivo e proattivo delle meccaniche specifiche del sistema selezionato: si semplifica l'apprendimento, non il regolamento. Il supporto resta limitato alle procedure accertate e ai diritti disponibili; ogni variante va dichiarata e concordata. Il profilo 7th Sea riceve un ciclo esplicito per approcci, sequenze, Incrementi, risorse e capacità. Nessun nuovo menu iniziale o modifica alle percentuali. [Casi di regressione proposti](tests/QUICKSTART-TEACHING-REGRESSION.md): la loro presenza non prova actual play né prestazioni.

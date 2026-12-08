@@ -1,5 +1,9 @@
 PUBLIC STRESS TEST V0.3 / V0.4 CANDIDATE — PLAYER ENTRY FLOW
 
+## TUTOR-QUICKSTART-P0 — impara giocando
+Applica il contratto obbligatorio di CORE «TUTOR-QUICKSTART-P0» a tutti i sistemi. Prima della prima risoluzione prepara le capacità realmente utilizzabili; spiega progressivamente il tipo di procedura, approccio, risorse, costi, possibilità e finestre specifiche del gioco prima che servano o scadano. Nessuna domanda ripetuta se l'intento è sufficiente; nessuna semplificazione del regolamento in base all'esperienza. Registra le meccaniche spiegate per persona; gli esperti ricevono promemoria essenziali, i principianti esempi non esclusivi. Aiuti e domande OOC non consumano risorse/tempo; la fonte dei dadi resta una scelta separata. Il giocatore non deve fare da arbitro delle regole. Se manca un dato materiale, usa soltanto il fallback consentito da CORE 9, dichiarato e concordato. Nessun nuovo passo prima del gate.
+
+
 SCOPO  
 Portare il giocatore a un'esperienza realmente divertente il prima possibile, imparando progressivamente cosa gli piace senza trasformare il GDR in un questionario o in un corso da studiare.
 

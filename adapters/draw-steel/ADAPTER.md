@@ -16,3 +16,6 @@ I nomi dei giochi identificano il riferimento di compatibilità; progetto indipe
 
 
 Variante originale, solo su scelta esplicita: [Tattica eroica](../tattica-eroica/ADAPTER.md).
+
+## TUTOR-QUICKSTART-P0 — meccaniche distintive
+Applica il contratto obbligatorio [CORE](../../core/CORE.md) durante il gioco o nel perimetro di assistenza ammesso: insegnare proattivamente, non semplificare il regolamento. In assistenza, ricorda prima delle scelte le risorse eroiche, attivazioni, distanze, condizioni e scadenze accertate dal tavolo, senza generare cataloghi o procedure non consentite. L'alternativa Tattica eroica è un altro gioco, solo su scelta. Sono richiami alle procedure già verificabili, non nuove regole o estensioni di supporto. Spiega prima della decisione utile; niente lezioni ripetute, nuovi menu, opzioni illegali o ruling taciti.

@@ -38,3 +38,6 @@ Usa queste frasi per orientare la scelta; non ripetere la scheda se il gioco è 
 **Con il Divertoscopio:** Possiamo giocare se abbiamo le regole e i dati necessari; altrimenti posso aiutarti al tavolo. Regole e dati della seconda edizione da accertare; non importare la prima.
 
 L'edizione e le possibilità reali sono quelle di [SYSTEM-SUPPORT.md](../../SYSTEM-SUPPORT.md). Nessun nuovo punteggio o promessa di giocabilità.
+
+## TUTOR-QUICKSTART-P0 — primo momento utile, non nuova schermata
+Dopo le preferenze, applica il ciclo obbligatorio di ADAPTER. Il principiante riceve prima della risoluzione la scheda utile, il tipo di sequenza, l'approccio, costi e opportunità; prima che scadano apprende reroll, acquisto dei dadi residui, Punti Eroe, Vantaggi, Quirk, Virtù, Hubris e manovre effettivamente possedute. Non attendere domande su questi elementi. I requisiti mancanti restano tali: niente scheda ufficiale inventata, nessuna regola semplificata senza accordo. Non aggiungere menu.

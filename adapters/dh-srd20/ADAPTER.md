@@ -626,3 +626,6 @@ Per feedback del Public Stress Test valgono le regole generali del repository.
 **Daggerheart™** is a trademark of Critical Role, LLC. This adapter is independent community content and is not affiliated with, sponsored by, or endorsed by Critical Role or Darrington Press.
 
 See also: [../../THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md).
+
+## TUTOR-QUICKSTART-P0 — meccaniche distintive
+Applica il contratto obbligatorio [CORE](../../core/CORE.md) durante il gioco o nel perimetro di assistenza ammesso: insegnare proattivamente, non semplificare il regolamento. Spiega al primo uso Hope/Fear, Action Roll, Reaction Roll, Spotlight, Group Action, Tag Team, spese di Hope, Stress e capacità effettive prima che scadano le finestre; applica esattamente il profilo SRD 2.0 e non importare turni D&D. Sono richiami alle procedure già verificabili, non nuove regole o estensioni di supporto. Spiega prima della decisione utile; niente lezioni ripetute, nuovi menu, opzioni illegali o ruling taciti.

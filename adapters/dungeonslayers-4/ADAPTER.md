@@ -35,3 +35,6 @@ I nomi dei giochi identificano il riferimento di compatibilità; progetto indipe
 
 ## Condizioni del modulo
 Consulta [LICENSE-NOTICE.md](LICENSE-NOTICE.md) prima di distribuire o riutilizzare; la licenza generale non estende i diritti NC-SA. Applica le procedure verificate; per le lacune usa fonti lecite o un ruling concordato.
+
+## TUTOR-QUICKSTART-P0 — meccaniche distintive
+Applica il contratto obbligatorio [CORE](../../core/CORE.md) durante il gioco o nel perimetro di assistenza ammesso: insegnare proattivamente, non semplificare il regolamento. Spiega la prova, il valore di prova, gli esiti, i talenti, le regole del combattimento e le risorse secondo 4; mostra le opzioni pertinenti prima del tiro e non importare la versione 3.5. Sono richiami alle procedure già verificabili, non nuove regole o estensioni di supporto. Spiega prima della decisione utile; niente lezioni ripetute, nuovi menu, opzioni illegali o ruling taciti.

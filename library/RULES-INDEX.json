@@ -8,7 +8,7 @@
       "edition": "D&D 2014 / SRD 5.1",
       "mode": "SRD",
       "path": "adapters/5e-srd51/ADAPTER.md",
-      "sha256": "b120dc290aee07501feb30ef85e542af65de8999323180e34c4292fb422ec95a",
+      "sha256": "f46600d66706ba9dcef648984dc385e51f14defc764d4ace482ad8c69d0c40c4",
       "source_metadata": {
         "source": "https://dnd.wizards.com/resources/systems-reference-document",
         "version": "SRD 5.1",
@@ -23,7 +23,7 @@
       "edition": "D&D 2024 / SRD 5.2.1",
       "mode": "SRD",
       "path": "adapters/5e-srd521/ADAPTER.md",
-      "sha256": "81b00caf9994b363caedc0957305fe0438e8c06c0794131850869319ef2bb730",
+      "sha256": "aa96858f44f4f5711fd7851a258155f7708e9f9af3091396b10229ea67ffbbec",
       "source_metadata": {
         "source": "https://www.dndbeyond.com/srd",
         "version": "SRD 5.2.1",
@@ -38,7 +38,7 @@
       "edition": "Daggerheart / SRD 2.0",
       "mode": "LEGACY",
       "path": "adapters/dh-srd20/ADAPTER.md",
-      "sha256": "7ef7d058b2429237a2846b88c14810b760f4ce010e83b56c379df0779723d4e1",
+      "sha256": "3e18dc14cdc29ec2f06ae789647f6133f62e7301c3407de58583ee05edc7093e",
       "source_metadata": {
         "source": "https://www.daggerheart.com/srd/",
         "version": "SRD 2.0",
@@ -54,7 +54,7 @@
       "edition": "Blades in the Dark / base 2017 / SRD",
       "mode": "SRD",
       "path": "adapters/blades-in-the-dark/ADAPTER.md",
-      "sha256": "099af63c89b71250a533513dcdaf612ad177268a28fcf3842c17166dd4cb5dc6",
+      "sha256": "6c952b2e5d3c2cb34682f9237bfe2c822f01cbb3571cd79c9f029756c92d1086",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -64,7 +64,7 @@
       "edition": "MÖRK BORG / core inglese 2019, senza classe",
       "mode": "COMPATIBILITA",
       "path": "adapters/mork-borg/ADAPTER.md",
-      "sha256": "6fc3498a20f5fdc4dcfab7223b1eee79979ead74fc92f093cd150d848f51b6d1",
+      "sha256": "eddd8cd835764ae6615dba2ceda988d4bd9713391093c4b956ca9a1b42cab5e4",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -74,7 +74,7 @@
       "edition": "Mausritter / SRD / base",
       "mode": "SRD",
       "path": "adapters/mausritter/ADAPTER.md",
-      "sha256": "6c5098effa5ce1efefd4329edb9e7b2a7305b9a2a57b9970805c6ce5ab87983b",
+      "sha256": "7e95617684ed4f4a8d24fdfbf434e5eb18f22167de0f86f7a4df633754d9cc31",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -84,7 +84,7 @@
       "edition": "Dungeonslayers 3.5 / EN 2009",
       "mode": "NC_SA",
       "path": "adapters/dungeonslayers-35/ADAPTER.md",
-      "sha256": "b1720f896967b28a3764df26e12c577fbe9ea8fe766916d685cba72ea75ed1cd",
+      "sha256": "94a5ebe6480b28e50720823e77768feefe9b25845ea9af98474ed0d0c0e17c0d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -94,7 +94,7 @@
       "edition": "Dungeonslayers 4 / EN 2012",
       "mode": "NC_SA",
       "path": "adapters/dungeonslayers-4/ADAPTER.md",
-      "sha256": "309adf2ffb8ad81452db80073415216fc96570fe32289ec48c40332ea8d00c65",
+      "sha256": "71eb05ef8d2fcf1c9084806385878372aa4f478638414c042347fc50dd0f8c8d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -104,7 +104,7 @@
       "edition": "Not the End / edizione originale italiana / HexSys",
       "mode": "NC_SA",
       "path": "adapters/not-the-end/ADAPTER.md",
-      "sha256": "67ad1fcae82732625b3078f525d88de1d4c8e76d7b19c2f692caf87daaa86217",
+      "sha256": "4371c96876833d46e8c2e7b3aa8911feffd6f3da6e4d8980080537dff8db2c96",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -114,7 +114,7 @@
       "edition": "Brancalonia / overlay D&D 2014",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/brancalonia-5e2014/ADAPTER.md",
-      "sha256": "e143c0e82131d167e7555c4a6ef819abb65ad7fdfe0d1b3d63aee149c46a5515",
+      "sha256": "f9f1424be6e3058446ed979717e2f2c81fcba781f679e95b86156f7a2ac14e5d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -124,7 +124,7 @@
       "edition": "Four Against Darkness / Classic rev4",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/four-against-darkness/ADAPTER.md",
-      "sha256": "7b2b483ca12ff9fcf622681c52461e3385749e964d8e8f9799be6b010d5c6674",
+      "sha256": "d59cf21d67f59893d5fc1f11e31a23868341ee5d2db0c33bd1c9ffe57a5a5a2b",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -134,7 +134,7 @@
       "edition": "Dread / 2005 / torre fisica",
       "mode": "ASSISTITO_FISICO",
       "path": "adapters/dread-tower/ADAPTER.md",
-      "sha256": "b7b5886dd643c7355f3c29ec7bf2166da539d4f0a11f42a7882e5b9a3658f139",
+      "sha256": "73785f96c683196bcdf5b7b94e90c3a76cc0f6ad7ce93fc0bb16d7fee2ecc0c9",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -144,7 +144,7 @@
       "edition": "Ten Candles / 1e 2015",
       "mode": "ASSISTITO_FISICO",
       "path": "adapters/ten-candles/ADAPTER.md",
-      "sha256": "c597bb188223fc767b339869351f16b31206cef792803ea3a3a06cef31898491",
+      "sha256": "91fbae2ad387dde1b4898ed2390432d2e65a6aa65ea02ae8dca6fc5823ff1128",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -154,7 +154,7 @@
       "edition": "Sine Requie / Anno XIII Gold 2011",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/sine-requie/ADAPTER.md",
-      "sha256": "3ec9fefb00a1408de5f152e47cbcee6fc0c9dcd6e8a01facb31d82f28314a7d5",
+      "sha256": "b76bf35b1a10c1609096c6e37e1c2788ca9d83c6afeadad0df6c97b51e6cf56e",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -164,7 +164,7 @@
       "edition": "Lex Arcana / Quickstarter classico o V (scelta esplicita)",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/lex-arcana/ADAPTER.md",
-      "sha256": "295d65ecc37e6e85702c347927f2e83d4cb1a067e33bf99611529e02fb6c0ab0",
+      "sha256": "ef00fc8dbf79db66592be7b3154e61e637ca077e7b34312ec785f2fdc0744327",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -174,7 +174,7 @@
       "edition": "La Leggenda dei Cinque Anelli / quinta edizione FFG 2018",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/l5r-5e-2018/ADAPTER.md",
-      "sha256": "6694e8d0db4bec3a9ae6f0994d3695070f74346328b64a9b0af2928356a4bab3",
+      "sha256": "0e20251b7c759dac1b144db23f996d84beaf6fca47c4b0660f1dfc10191129f4",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -184,7 +184,7 @@
       "edition": "Fiasco Classic / Classic a dadi",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/fiasco-classic/ADAPTER.md",
-      "sha256": "d541882e6c20cb7f165543c2f0812ad2777f7ea5623356f568f834bd43486d15",
+      "sha256": "a184ab2044d240ea3135516be422a6deb285a39021d7284c7a60a62986a0fae8",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -194,7 +194,7 @@
       "edition": "Kids on Bikes / Deluxe 2018 / 1e",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/kids-on-bikes-1e/ADAPTER.md",
-      "sha256": "7b95032f56fd8d689e74df540b1ce4935a257644d1123a3d2030d2cc72cbbe0f",
+      "sha256": "c9cbdbf0f0f796cf117d619385e4c86bb4065c8f4f62fa98700a0fd6f7dbbded",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -204,7 +204,7 @@
       "edition": "Kids on Brooms / 2020",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/kids-on-brooms-2020/ADAPTER.md",
-      "sha256": "d4a30df99df4ea65479401914cd8c988d2a92ed3a1aae8a11525e6fc2f1b1106",
+      "sha256": "41f8b244a00489a19a14201b91d4e60069b3fd649402e4caacb0f537ec88255c",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -214,7 +214,7 @@
       "edition": "Teens in Space / 2019",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/teens-in-space-2019/ADAPTER.md",
-      "sha256": "1fd80a2441480378550efa8dcc444785abb412db056308075af33b36eb15df91",
+      "sha256": "d6677cac347f2d258149f23083e0fcf4e37cccc201472b78d2bd3cb39ae4fb58",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -224,7 +224,7 @@
       "edition": "Alice Is Missing / base 2020",
       "mode": "FACILITATORE",
       "path": "adapters/alice-is-missing-2020/ADAPTER.md",
-      "sha256": "2b1a9e085244c836dbb7e26affca623461fe82a98d1a0c4ebcd833f72f987357",
+      "sha256": "aea6e6b2149e2c64a2d606972099f5f427a0b2e8a22a2ccf80caf87a33699057",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -234,7 +234,7 @@
       "edition": "Symbaroum / core originale 1.1.0",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/symbaroum-original/ADAPTER.md",
-      "sha256": "f6a63f660ad72f074a4bcad550bab00333e62ecc90f73803ba3d36f322d9fef9",
+      "sha256": "ac4c5e3b9f7676f4ecfa208042a165d5410c25093b8ea273fed4846c8e5731e3",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -244,7 +244,7 @@
       "edition": "Numenera / Discovery & Destiny 2018",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/numenera/ADAPTER.md",
-      "sha256": "c2d2493a374a723dda3f2cd4edfacb72ba9309866475ed0ff3ccb00ddea76753",
+      "sha256": "d435b7481f7e85703bf2179b559673443f17c3209deda3ee75cc6c22f7d7bc71",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -254,7 +254,7 @@
       "edition": "The Yellow King / QuickShock GUMSHOE SRD v3",
       "mode": "SRD",
       "path": "adapters/yellow-king-rpg/ADAPTER.md",
-      "sha256": "157dbb8e202ccfe3f4f0733c12609af3a88b89befc08e4909751597becf1e418",
+      "sha256": "e6f037a628cc496ecac082c1928a8f44a195202b4b876b7eb539783170fc2838",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -264,7 +264,7 @@
       "edition": "7th Sea / seconda edizione Core",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/7th-sea-2e/ADAPTER.md",
-      "sha256": "99f7b33f3add023193adeeb544599ee70644c5d7d86d3581af9c00cce9f98bf9",
+      "sha256": "3c86799978e521ca2489f099aa35bb351563325976f6d7e2f928f48b1e468670",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -274,7 +274,7 @@
       "edition": "Call of Cthulhu / 7a edizione",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/call-of-cthulhu-7e/ADAPTER.md",
-      "sha256": "132129bc379f6bcd4211b7597c59b65a793b459187efca176a2a97db27cb8006",
+      "sha256": "9336504c3b232031ce30b67d2e5dfb528d6f6e334270d4fbb17abaf7fafc25f2",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -284,7 +284,7 @@
       "edition": "Cyberpunk RED / core RED con errata pertinente",
       "mode": "AUSILIO_ASSISTITO",
       "path": "adapters/cyberpunk-red/ADAPTER.md",
-      "sha256": "b6367e469e4125a87652a316da7df09cccb8dac766234552739f2b4f5cd7ed31",
+      "sha256": "66385943fea17c0d3b98bab70c85b92e719e8c52a636adc91de4918cc16ca767",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -294,7 +294,7 @@
       "edition": "Draw Steel / 2025",
       "mode": "SCELTA_ALTERNATIVA",
       "path": "adapters/draw-steel/ADAPTER.md",
-      "sha256": "7ef0187a344979f500a4d6129dbd890db3d4f3aac58cb1763e047ab51431d6e8",
+      "sha256": "8cb71c21d90ea04b43bf91820a9652fda242ab9751f3c6f44fa6f33d0dcc5606",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -304,7 +304,7 @@
       "edition": "Savage Worlds / Adventure Edition",
       "mode": "SCELTA_ALTERNATIVA",
       "path": "adapters/swade/ADAPTER.md",
-      "sha256": "b917b056f2e1600d7bee5579e36713e14bcce713ea23ead86f2e4610527a104d",
+      "sha256": "0d884863c4c7656d13ec06bcc93175c6f2c94377f453f43bab29d8aba8f1b261",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -314,7 +314,7 @@
       "edition": "Pasión de las Pasiones / Quickstart",
       "mode": "SCELTA_ALTERNATIVA",
       "path": "adapters/pasion-de-las-pasiones-quickstart/ADAPTER.md",
-      "sha256": "8e00aceb88f87919b3992a460c9946a1b46ff52946b9954de3fee546cf307698",
+      "sha256": "dfb6660c793a23825e56d00d1a1f447c45bd7122fc1227675daf01a7e022bea6",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -324,7 +324,7 @@
       "edition": "Tattica eroica / originale",
       "mode": "ORIGINALE",
       "path": "adapters/tattica-eroica/ADAPTER.md",
-      "sha256": "02bd1d19ea3ac5fb97e5ad3b59716c5f2e913628d41ede548206ae4e4e130ef7",
+      "sha256": "f0e6919d5cfe12eaac05b5bb21f6caf032a5d3e89bcc48e3fd55f5610ba1ba74",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -334,7 +334,7 @@
       "edition": "Avventura pulp con dadi esplosivi / originale",
       "mode": "ORIGINALE",
       "path": "adapters/avventura-pulp-esplosiva/ADAPTER.md",
-      "sha256": "afc4a7d4801c88c92d3b840bc4bb76a52f4988d5349ad0fc636772f759c4a0c5",
+      "sha256": "75f01ca2c4777d2439900ececb4e82bfd5a129af688c2322dbc62c142210480f",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -344,7 +344,7 @@
       "edition": "Passione e tradimenti / originale",
       "mode": "ORIGINALE",
       "path": "adapters/passione-e-tradimenti/ADAPTER.md",
-      "sha256": "feae5280668e0ce5becafb85750f00e1d1f99e35ad59bbc3b2aadc2af266bfa9",
+      "sha256": "9df14485dbe45bce1cef45745fafe475af7ff51b6b0379fb8da3dafe07b0930b",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"

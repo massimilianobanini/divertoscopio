@@ -37,7 +37,7 @@
     "modules/INTEGRITA.md": "a18e4de35f7dfd46d9051b84aacbc0f54659aa2341f39c5b280550ce24ea3d89",
     "modules/integrita/engine.py": "8e105549fe8364eed76a0a6cd014ee4b254cf7195233e70c5f3f08a4f07dc8d6",
     "modules/integrita/vault.py": "958c61dbea528decce7e962c766f293c9caef5d9801fe48dc959df4a8e4a16ac",
-    "library/RULES-INDEX.json": "1f473a2e343163d644a1a373e83864700f44751812daf26a8b2f2bb0d5f6757d",
+    "library/RULES-INDEX.json": "a73a28cf96071f19929b586e99f3041a662b1f3a6d99c9810f7fe8585bca2b77",
     "library/RULES-LOOKUP.md": "ba0f432bc7f1f333c4a6fcd09c149087ceab98608c2a13b5aecf667c4071504b",
     "library/rules_lookup.py": "130a8c81d94727e67b867edb357a14cab4e51898a352035d51ee5f7bbbbc47af",
     "design-lab/MATH-LAB/SPEC.md": "7289c93f0b64a225707333286102597d1a730ed3f805576ec489bce1e75fccd8",

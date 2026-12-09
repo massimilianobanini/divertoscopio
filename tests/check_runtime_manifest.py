@@ -4,7 +4,7 @@ import hashlib,json,re,sys
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST=ROOT/'library/RUNTIME-MANIFEST.json'
 CHAIN=['RUNTIME-HOTFIX-V0.3.2-BASE.md','RUNTIME-HOTFIX-V0.3.3.md','RUNTIME-HOTFIX-V0.3.4.md','RUNTIME-HOTFIX-V0.3.5.md','RUNTIME-HOTFIX-V0.3.6.md','RUNTIME-V0.4-CANDIDATE.md','V0.4-CANDIDATE.md']
-PATHS=['BOOTSTRAP.md','START-HERE.md','RUNTIME-HOTFIX-V0.3.2.md','core/CORE.md','player/PLAYER.md','master/MASTER.md','SYSTEM-SUPPORT.md','SYSTEM-QUICKSTARTS.md','protocols/PROTOCOLS.md',*CHAIN,'protocols/CHASE.md','modules/INTEGRITA.md','modules/integrita/engine.py','modules/integrita/vault.py','library/RULES-INDEX.json','library/RULES-LOOKUP.md','library/rules_lookup.py','design-lab/MATH-LAB/SPEC.md','design-lab/TOOLS/math_lab.py','design-lab/TOOLS/project_io.py','design-lab/TOOLS/creative_tools.py']
+PATHS=['BOOTSTRAP.md','START-HERE.md','RUNTIME-HOTFIX-V0.3.2.md','core/CORE.md','player/PLAYER.md','master/MASTER.md','SYSTEM-SUPPORT.md','SYSTEM-QUICKSTARTS.md','protocols/PROTOCOLS.md',*CHAIN,'protocols/CHASE.md','modules/INTEGRITA.md','modules/integrita/engine.py','modules/integrita/vault.py','modules/integrita/random_draw.py','library/RULES-INDEX.json','library/RULES-LOOKUP.md','library/rules_lookup.py','design-lab/MATH-LAB/SPEC.md','design-lab/TOOLS/math_lab.py','design-lab/TOOLS/project_io.py','design-lab/TOOLS/creative_tools.py']
 def build():
     router=(ROOT/'RUNTIME-HOTFIX-V0.3.2.md').read_text();positions=[router.index(f'{i+1}. `{p}`') for i,p in enumerate(CHAIN)]
     if positions!=sorted(positions):raise ValueError('Ordine router incompatibile')

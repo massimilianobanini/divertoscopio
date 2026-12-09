@@ -26,3 +26,6 @@ L'eroe di cappa e spada sceglie intento e approccio: individua tratto, abilità 
 I nomi dei giochi identificano il riferimento di compatibilità; progetto indipendente, nessuna affiliazione o approvazione implicita. I contenuti originali seguono la licenza generale, salvo notice locali. Non si acquisiscono diritti sui manuali, ambientazioni, marchi o altri materiali di terzi.
 
 Per approfondimenti di creazione, sequenze, duelli, ferite, Storie e navigazione, consulta selettivamente [PROCEDURE.md](PROCEDURE.md), nei limiti del suo contratto.
+
+## ONBOARDING-RUNTIME-P0 — controllo di esecuzione del tutor
+Il ciclo TUTOR-QUICKSTART-P0 sopra è già il contratto operativo: non sostituirlo con una seconda procedura. Prima della prima sequenza verifica scheda, approccio, tipo di scena e Punti Eroe; dopo il tiro e prima della chiusura controlla davvero residui/acquisto, eventuali opzioni di partizione e reroll, manovre e costi di cambio. Se il giocatore possiede Punti Eroe, Quirk, Hubris, Virtù o Vantaggi pertinenti, ricorda la finestra effettiva prima della scadenza, non dopo una domanda del giocatore. Non suggerire una spesa o un acquisto non ammessi, non attribuire Punti Eroe per un dado non acquistato. Nessun nuovo menu né spiegazione tecnica del generatore nel flusso ordinario; mantenere saldi e scelte pendenti.

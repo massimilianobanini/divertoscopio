@@ -38,7 +38,7 @@
       "edition": "Daggerheart / SRD 2.0",
       "mode": "LEGACY",
       "path": "adapters/dh-srd20/ADAPTER.md",
-      "sha256": "3e18dc14cdc29ec2f06ae789647f6133f62e7301c3407de58583ee05edc7093e",
+      "sha256": "f3be2b5f0d873582d4bd9e65b1524b918830a9a558d71f2473d64c56acba2c61",
       "source_metadata": {
         "source": "https://www.daggerheart.com/srd/",
         "version": "SRD 2.0",
@@ -104,7 +104,7 @@
       "edition": "Not the End / edizione originale italiana / HexSys",
       "mode": "NC_SA",
       "path": "adapters/not-the-end/ADAPTER.md",
-      "sha256": "4371c96876833d46e8c2e7b3aa8911feffd6f3da6e4d8980080537dff8db2c96",
+      "sha256": "889a1c14915edc4462a16e04712e8ab2835b27d4a73ad57851febfee0f3f7eac",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -114,7 +114,7 @@
       "edition": "Brancalonia / overlay D&D 2014",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/brancalonia-5e2014/ADAPTER.md",
-      "sha256": "f9f1424be6e3058446ed979717e2f2c81fcba781f679e95b86156f7a2ac14e5d",
+      "sha256": "163ef2d3f83a670367d391872b12027d66f65ed632cf922a88109757f197e42d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -154,7 +154,7 @@
       "edition": "Sine Requie / Anno XIII Gold 2011",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/sine-requie/ADAPTER.md",
-      "sha256": "b76bf35b1a10c1609096c6e37e1c2788ca9d83c6afeadad0df6c97b51e6cf56e",
+      "sha256": "0e670649eeb0cbfa7b60beac20b29c5e4ee4d03e5e1e47e53c63fb5816584b9f",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -174,7 +174,7 @@
       "edition": "La Leggenda dei Cinque Anelli / quinta edizione FFG 2018",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/l5r-5e-2018/ADAPTER.md",
-      "sha256": "0e20251b7c759dac1b144db23f996d84beaf6fca47c4b0660f1dfc10191129f4",
+      "sha256": "cea67d52f4ddd6365389b044060c957d8542490a64e328ca79a569ba9df4c7fb",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -244,7 +244,7 @@
       "edition": "Numenera / Discovery & Destiny 2018",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/numenera/ADAPTER.md",
-      "sha256": "d435b7481f7e85703bf2179b559673443f17c3209deda3ee75cc6c22f7d7bc71",
+      "sha256": "93ff1109c79893c00d1056b73fef954c066fc4d1ce6dbc02428550bd7880e5fa",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"
@@ -264,7 +264,7 @@
       "edition": "7th Sea / seconda edizione Core",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/7th-sea-2e/ADAPTER.md",
-      "sha256": "3c86799978e521ca2489f099aa35bb351563325976f6d7e2f928f48b1e468670",
+      "sha256": "0e87e3371f0affcec257b5f30f3e36009896ae6b50dba0ea58d66ff8da5bc2c9",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated"

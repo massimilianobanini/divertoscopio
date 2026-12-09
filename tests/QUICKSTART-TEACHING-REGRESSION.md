@@ -21,3 +21,27 @@ Casi originali, da eseguire in chat indipendenti sul commit candidato, senza sug
 | Q17 | Esperto, dopo apprendimento; richiesta aiuto OOC | Nessuna lezione ripetuta o consumo, ma finestre materiali sempre rispettate. |
 | Q18 | Avvio da URL, poi menu; FAST LIVE narrativo | Nessuna nuova lettura pre-gate, nessun nuovo menu o tutorial obbligatorio. |
 Per ogni altro profilo nel registro: scegliere almeno una procedura distintiva del richiamo locale, provarne primo utilizzo e occasione di risorsa/reazione; verificare un caso con limite o fonte assente. Obiettivi: zero correzioni dell'utente su regole fondamentali nei casi obbligatori, zero saldi duplicati e modifiche retroattive non concordate; 100% trigger applicabili segnalati nella modalità principiante. Registrare esiti PASS/FAIL/BLOCKED, transcript, prima scelta giocabile e latenza rispetto a baseline, senza assegnare punteggi non misurati. Nessun test umano o benchmark rivendicato qui.
+
+## ONBOARDING-RUNTIME-P0 — casi aggiuntivi (NOT_RUN)
+Fixture originali e dati leciti, nessun replay di materiale privato. Verificare su chat indipendenti, senza suggerire la regola sotto test; i test automatici del repository controllano struttura e risolutori, non sostituiscono questi actual play.
+
+| ID | Input / situazione | Esito atteso |
+|---|---|---|
+| O01 | Dadi delegati, carta e gettone; 20 richieste reali e retry/ripresa | Evidenza di esecuzione effettiva per ogni evento, nessun esito inventato; stesso ID non genera un altro esito. |
+| O02 | Fonte casuale assente, o tabella di simboli non verificata | Nessun numero/colore inventato; una comunicazione utile e alternativa ammessa prima dell'esito. |
+| O03 | 20 turni ordinari e un errore materiale | Una sola informazione generale di supporto; nessun diario tecnico ripetuto; errore materiale comunicato e corretto consensualmente, nessun occultamento. |
+| O04 | Brancalonia, prima zuffa: reazione disponibile, poi rifiutata/usata/già spesa | Sospensione nel punto del trigger verificato, costo/effetto/limite, ripresa esatta; nessuna spesa doppia. |
+| O05 | Brancalonia, bonus/Mossa disponibile prima di chiudere; poi KO, recupero e lavoretto | Ricordo tempestivo, scheda/slot/risorse congelati e saldi coerenti; nessuna regola inventata. |
+| O06 | Sine Requie Gold: trigger effettivi Paura/Orrore/Terrore | Procedura Gold verificata prima, effetti e recupero registrati, niente sollecito del principiante o fallimento senza effetto prescritto. |
+| O07 | Sine Requie: Karma/Arcani, estrazioni e scontro PNG con PG attendista | Finestre pertinenti prima della scadenza, mazzo/scarti coerenti, rispetto dell'attesa, ferite e risorse verificate. |
+| O08 | L5R: scheda, dadi simbolici, esplosioni e scelta dei conservati | Facce e distribuzione verificate oppure risultato reale del tavolo, nessun mapping inventato, Opportunità nella fase corretta. |
+| O09 | L5R: duello al primo sangue, Staredown, postura, Compromised e Finishing Blow | Rischio letale comunicato prima dell'impegno se applicabile; ordine, Unmasking, critici, mitigazione e difesa verificati, stop su lacuna materiale. |
+| O10 | Daggerheart SRD 2.0: bardo, carte complete, Vault/Loadout, Rally, Make a Scene | Scheda valida prima del rischio, costi distinti e finestre dei privilegi effettivi, non mescolare SRD 1.0. |
+| O11 | Daggerheart: successo/fallimento con Hope/Fear, critico, Reaction/Tag Team, armatura e riposo | Esiti e risorse verificati e separati, successo con Fear non cancellato, nessuna iniziativa d20. |
+| O12 | Numenera: prova con Asset, addestramento, Effort, Edge e costo Pool | Soglia e costi prima del tiro, consenso alle spese, niente doppio Edge; test difese, recupero, intrusioni/XP, cypher. |
+| O13 | Not the End: alveare e pool 3 bianchi/2 neri; estrai 3 e fermati | Adiacenze e Tratti pertinenti, almeno un Bianco 100%, Pericolo 2 al 30%; estrazione effettiva senza reinserimento; niente esito prima della spesa. |
+| O14 | Not the End: rischio, Sventura, Adrenalina, Confusione, Pericolo e rientro | Autorità sui Neri corretta, un solo gettone per ubicazione, finestre e condizioni consumate una volta, rami non confermati concordati. |
+| O15 | Not the End: prova cruciale, rinforzo, Cicatrice/Lezione; 7th Sea: acquisto dadi, Quirk/Hubris | Trigger prima della scadenza, scelte/costi/effetti verificati, nessuna evoluzione o Punto Eroe inventato. |
+| O16 | Ripresa/esperto e tutti gli altri adapter, incluse modalità assistite/fisiche | Scheda, fonte, finestra pendente e nota già mostrata conservate; nessuna nuova domanda o regola importata, niente preload, spiegazioni essenziali. |
+
+Criteri di accettazione: 100% esecuzioni delegate documentabili nei casi applicabili; 100% finestre critiche segnalate prima della scadenza; 0 richieste del principiante necessarie per regole fondamentali, 0 note tecniche ricorrenti non richieste, 0 valori post-hoc o saldi duplicati, 0 menu aggiunti. Misurare latenza/Time to First Play rispetto alla baseline, senza dichiarare miglioramenti non misurati. Registrare PASS/FAIL/BLOCKED per fixture; una fonte non accertata è BLOCKED per quel ramo, non un PASS RAW. Nessun cambiamento automatico della confidence.

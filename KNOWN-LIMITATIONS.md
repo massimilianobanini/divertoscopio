@@ -2,7 +2,11 @@
 
 Il Divertoscopio è **gratuito, con Core open source, moduli a licenza specifica e ancora in fase di test pubblico**. Questa pagina spiega cosa aspettarti; **non è necessario leggerla tutta prima di iniziare**.
 
-## Stato della release — V0.5, aggiornamento testuale del 7 dicembre 2026
+## Stato attuale — Public Stress Test V0.6, 20 dicembre 2026
+
+La V0.6 è pubblica in forma sperimentale. Le nuove funzionalità hanno superato i controlli tecnici del repository, ma restano da verificare in partite indipendenti. Consulta i [limiti aggiuntivi della V0.6](#v06--limiti-aggiuntivi) e il registro [SYSTEM-SUPPORT](SYSTEM-SUPPORT.md). Nessuna nuova garanzia di latenza, memoria automatica o correttezza RAW.
+
+## Stato storico della release — V0.5, aggiornamento testuale del 7 dicembre 2026
 
 - Il consolidamento precedente ha avuto controlli Python e browser offline; per questo aggiornamento i controlli locali non equivalgono a una nuova esecuzione CI o a partite indipendenti.
 - Il gioco è testuale: nessuna mappa interattiva o sincronizzazione grafica. Su richiesta esplicita sono possibili immagini statiche, se supportate dalla piattaforma; non sono una verifica geometrica o meccanica.
@@ -11,7 +15,7 @@ Il Divertoscopio è **gratuito, con Core open source, moduli a licenza specifica
 - Ultra-Garanzia 1.1: condizioni pubbliche attive; richieste valutate manualmente. Il modulo e il backend non sono stati nuovamente collaudati per la 1.1. Nessuna nuova verifica economica dei contatori.
 - La documentazione storica sotto questa sezione descrive prove precedenti; non usarla come dato aggiornato di affidabilità.
 
-## Limiti della V0.5
+## Limiti della V0.5 (storico, ancora pertinenti ove applicabili)
 
 Le nuove istruzioni riguardano il Core cross-system, il tutorial durante il gioco, gli infobox testuali, il Cultural Layer, il Design Lab e la continuità di campagna. Sono contratti operativi, non un motore deterministico: ChatGPT può non seguirli, dimenticare stato o applicare regole errate. La sola presenza del testo e i controlli locali non dimostrano l’efficacia in una partita.
 
@@ -309,5 +313,5 @@ Il consolidamento aggiunge ingresso autorizzato di attori, correzioni esplicite 
 ## Insegnamento proattivo — validazione aperta
 Il contratto TUTOR-QUICKSTART-P0 e i richiami degli adapter sono istruzioni sperimentali, non un motore eseguibile o prova di fedeltà RAW. Un precedente playtest 7th Sea ha rilevato omissioni di approcci, tipo di sequenza, risorse e capacità; le correzioni documentali non dimostrano che il modello le applichi sempre. I casi in [tests/QUICKSTART-TEACHING-REGRESSION.md](tests/QUICKSTART-TEACHING-REGRESSION.md) devono essere provati in chat indipendenti; misurare anche latenza e numero di correzioni necessarie. Nessuna estensione di supporto, diritti o percentuali.
 
-## V0.6 candidata — limiti aggiuntivi
-La candidata introduce dati strutturati selettivi per poche procedure Blades 2017/SRD, preflight di finestre senza mutare stato, checkpoint locali del Journal con contesto fornito, proiezioni di dichiarazioni e nuove istruzioni di gioco. Gli strumenti non sono integrazione automatica nella chat, autenticazione, verifica della verità di un fatto, database a grafo o motore RAW. L'archivio locale conserva versioni e patch verificate, ma non elimina i limiti del Journal vivo (4.096 eventi, 8 MB, 512 voci per categoria); la rotazione live oltre quei limiti non è ancora implementata. Un file verificato localmente non prova persistenza su Drive o disponibilità in una chat diversa. I dati non migrati nel Journal sono descritti dal contesto fornito e non verificati semanticamente. La rilettura di una dichiarazione non dimostra che sia vera. Le percentuali convenzionali nel registro non misurano accuratezza, divertimento o gioco autonomo. La riduzione degli errori, TtFP, latenza e gradimento in nuove chat restano da misurare; nessun benchmark indipendente o playtest umano rivendicato per la candidata. Nessun cambiamento a garanzia, licenze o perimetro dei GDR.
+## V0.6 — limiti aggiuntivi
+La V0.6 introduce dati strutturati selettivi per poche procedure Blades 2017/SRD, preflight di finestre senza mutare stato, checkpoint locali del Journal con contesto fornito, proiezioni di dichiarazioni e nuove istruzioni di gioco. Gli strumenti non sono integrazione automatica nella chat, autenticazione, verifica della verità di un fatto, database a grafo o motore RAW. L'archivio locale conserva versioni e patch verificate, ma non elimina i limiti del Journal vivo (4.096 eventi, 8 MB, 512 voci per categoria); la rotazione live oltre quei limiti non è ancora implementata. Un file verificato localmente non prova persistenza su Drive o disponibilità in una chat diversa. I dati non migrati nel Journal sono descritti dal contesto fornito e non verificati semanticamente. La rilettura di una dichiarazione non dimostra che sia vera. Le percentuali convenzionali nel registro non misurano accuratezza, divertimento o gioco autonomo. La riduzione degli errori, TtFP, latenza e gradimento in nuove chat restano da misurare; nessun benchmark indipendente o playtest umano rivendicato per la V0.6. Nessun cambiamento a garanzia, licenze o perimetro dei GDR.

@@ -11,3 +11,5 @@ Edizione: base 2017 / SRD. Link di riferimento, non prova di consultazione in te
 ## Perimetro
 Supporto sperimentale basato su materiale di riferimento aperto entro il perimetro dichiarato; non copertura integrale o validazione indipendente.
 Non usare fonti vietate o non autorizzate; i contenuti editoriali, i cataloghi e i materiali commerciali non coperti non sono inclusi.
+
+Per le meccaniche di preparazione retrospettiva e dadi, consulta anche https://bladesinthedark.com/planning-engagement e https://bladesinthedark.com/core-system. La scheda selettiva `MECHANICS.json` riusa sintesi originali delle procedure SRD; resta vincolata a `LICENSE-NOTICE.md` e non contiene il manuale completo.

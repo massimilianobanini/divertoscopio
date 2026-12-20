@@ -54,10 +54,14 @@
       "edition": "Blades in the Dark / base 2017 / SRD",
       "mode": "SRD",
       "path": "adapters/blades-in-the-dark/ADAPTER.md",
-      "sha256": "6c952b2e5d3c2cb34682f9237bfe2c822f01cbb3571cd79c9f029756c92d1086",
+      "sha256": "0d910acd7d4e0852fe7d08de0aa9ecd9d309ccd80360945b93be2b3fa286b3d1",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "mechanics": {
+        "path": "adapters/blades-in-the-dark/MECHANICS.json",
+        "sha256": "99192d404b5f1a9a929d82b705fa159f194d2815d0b7e128e0191260c17b90c2"
+      }
     },
     {
       "id": "mork-borg",

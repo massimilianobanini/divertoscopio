@@ -16,7 +16,7 @@ Questo file è il registro canonico delle percentuali e dei percorsi effettivi. 
 
 ## Registro di routing dei profili V0.5
 
-Questa tabella è canonica. Il percorso identificato non equivale automaticamente a compatibilità RAW. Gli stati NC_SA indicano moduli sperimentali con licenza locale e destinazione non commerciale; SCELTA_ALTERNATIVA non autorizza passaggio silenzioso ad altro gioco. I profili nuovi sono sperimentali e non ancora validati in actual play indipendente. I tre sistemi storici mantengono le percentuali. La colonna del registro quickstart indica una modalità candidata; il 65% convenzionale per altri profili è subordinato al gate tecnico, ai diritti e al minimo giocabile. Non esporre come affidabilità misurata.
+Questa tabella è canonica. Il percorso identificato non equivale automaticamente a compatibilità RAW. Gli stati NC_SA indicano moduli sperimentali con licenza locale e destinazione non commerciale; SCELTA_ALTERNATIVA non autorizza passaggio silenzioso ad altro gioco. I profili nuovi sono sperimentali e non ancora validati in actual play indipendente. Il valore convenzionale è definito nella tabella dei livelli più sotto e si applica soltanto al perimetro pubblicato. La modalità resta vincolante; nessuna affidabilità misurata o estensione dei diritti.
 
 | ID candidato | Sistema ed edizione | Alias non ambigui (separati da `;`) | Modalità | File |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Quando l'utente sceglie un sistema:
 Formato canonico:
 
 > **Supporto Divertoscopio — [SISTEMA]**  
-> Livello di supporto: **[X%]**  
+> Livello convenzionale del percorso: **[X%]**
 > [Una frase concreta sul gioco o assistenza disponibile e sui limiti verificati del profilo.]  
 > *Stima convenzionale: non misura la probabilità di divertirti o la correttezza di tutte le regole.*
 
@@ -81,63 +81,50 @@ Non ripetere il box a ogni turno. Mostralo di nuovo soltanto se:
 - l'utente chiede esplicitamente lo stato del supporto;
 - una nuova sessione riparte con una scelta di sistema rilevante.
 
-## Soglia candidata per i nuovi sistemi (non pubblicata)
-La seguente regola entra in vigore solo dopo approvazione della release e verifica per profilo: 65% come stima convenzionale iniziale per i percorsi realmente giocabili, distinta da accuratezza e playtest. Il gate richiede route, licenza/perimetro, prerequisiti, stato minimo, risoluzione e fallback verificati. Se manca uno di questi, non assegnare la percentuale. Per modalità assistita mostra **Assistenza al tavolo** o **Facilitazione**, senza percentuale di gioco autonomo. Per condizionali non ancora pronti mostra **Giocabilità da verificare: serve [dato materiale]**, non N.V. né promessa di gioco autonomo. Il registro storico 85/65/65 rimane immutato. Nessuna estensione dei diritti o dell'accuratezza per effetto di una soglia.
+## Livelli convenzionali per i percorsi pubblici
 
-| Profilo | Confidence candidata | Condizione |
-|---|---|---|
-| 5e-srd51 | 85% storico | play |
-| 5e-srd521 | 65% storico | play |
-| dh-srd20 | 65% storico | play |
-| brancalonia-5e2014 | 65% dopo gate | conditional |
-| symbaroum-original | 65% dopo gate | conditional |
-| mausritter | 65% dopo gate | play |
-| dungeonslayers-35 | 65% dopo gate | play |
-| dungeonslayers-4 | 65% dopo gate | play |
-| four-against-darkness | 65% dopo gate | conditional |
-| draw-steel | Assistenza, non percentuale autonoma | assist |
-| call-of-cthulhu-7e | 65% dopo gate | conditional |
-| sine-requie | 65% dopo gate | conditional |
-| mork-borg | 65% dopo gate | play |
-| yellow-king-rpg | 65% dopo gate | play |
-| dread-tower | Assistenza, non percentuale autonoma | assist |
-| ten-candles | Assistenza, non percentuale autonoma | assist |
-| alice-is-missing-2020 | Assistenza, non percentuale autonoma | assist |
-| cyberpunk-red | Assistenza, non percentuale autonoma | assist |
-| numenera | 65% dopo gate | conditional |
-| teens-in-space-2019 | 65% dopo gate | conditional |
-| 7th-sea-2e | 65% dopo gate | conditional |
-| lex-arcana | 65% dopo gate | conditional |
-| l5r-5e-2018 | 65% dopo gate | conditional |
-| blades-in-the-dark | 65% dopo gate | play |
-| not-the-end | 65% dopo gate | play |
-| fiasco-classic | Assistenza, non percentuale autonoma | assist |
-| kids-on-bikes-1e | 65% dopo gate | conditional |
-| kids-on-brooms-2020 | 65% dopo gate | conditional |
-| swade | Assistenza, non percentuale autonoma | assist |
-| pasion-de-las-pasiones-quickstart | Assistenza, non percentuale autonoma | assist |
-| tattica-eroica | 65% dopo gate | play |
-| avventura-pulp-esplosiva | 65% dopo gate | play |
-| passione-e-tradimenti | 65% dopo gate | play |
+D&D 2014 mantiene 85%; gli altri percorsi pubblici hanno 65% come indicatore convenzionale, non misura empirica. Il numero riguarda esclusivamente la modalità indicata: per supporto assistito, fisico, facilitazione o sola scelta alternativa non è una stima di giocabilità autonoma o fedeltà RAW. Per l'overlay Family & Mixed Age vale il sistema base; nessuna percentuale autonoma. Nessun valore per sistemi non pubblicati, edizioni non ammesse o dossier privati. Il gate tecnico e dei diritti, le fonti e i prerequisiti restano inderogabili; se manca un dato materiale, indica il limite senza inventare esiti. La valutazione non attesta un test umano o un nuovo diritto.
 
-## Sistemi senza percentuale pubblica
+| ID route | Confidence convenzionale | Perimetro |
+|---|---:|---|
+| dnd_2014 | 85% | Perimetro SRD |
+| dnd_2024 | 65% | Perimetro SRD |
+| daggerheart_srd20 | 65% | Perimetro storico sperimentale |
+| blades-in-the-dark | 65% | Perimetro SRD |
+| mork-borg | 65% | Compatibilità circoscritta |
+| mausritter | 65% | Perimetro SRD |
+| dungeonslayers-35 | 65% | Perimetro non commerciale |
+| dungeonslayers-4 | 65% | Perimetro non commerciale |
+| not-the-end | 65% | Perimetro non commerciale |
+| brancalonia-5e2014 | 65% | Supporto circoscritto/assistito |
+| four-against-darkness | 65% | Supporto circoscritto/assistito |
+| dread-tower | 65% | Assistenza con artefatto fisico |
+| ten-candles | 65% | Assistenza con artefatto fisico |
+| sine-requie | 65% | Supporto circoscritto/assistito |
+| lex-arcana | 65% | Supporto circoscritto/assistito |
+| l5r-5e-2018 | 65% | Supporto circoscritto/assistito |
+| fiasco-classic | 65% | Supporto circoscritto/assistito |
+| kids-on-bikes-1e | 65% | Supporto circoscritto/assistito |
+| kids-on-brooms-2020 | 65% | Supporto circoscritto/assistito |
+| teens-in-space-2019 | 65% | Supporto circoscritto/assistito |
+| alice-is-missing-2020 | 65% | Facilitazione |
+| symbaroum-original | 65% | Supporto circoscritto/assistito |
+| numenera | 65% | Supporto circoscritto/assistito |
+| yellow-king-rpg | 65% | Perimetro SRD |
+| 7th-sea-2e | 65% | Supporto circoscritto/assistito |
+| call-of-cthulhu-7e | 65% | Supporto circoscritto/assistito |
+| cyberpunk-red | 65% | Ausilio al tavolo |
+| draw-steel | 65% | Solo percorso di scelta alternativa, non supporto del regolamento richiesto |
+| swade | 65% | Solo percorso di scelta alternativa, non supporto del regolamento richiesto |
+| pasion-de-las-pasiones-quickstart | 65% | Solo percorso di scelta alternativa, non supporto del regolamento richiesto |
+| tattica-eroica | 65% | Regolamento originale |
+| avventura-pulp-esplosiva | 65% | Regolamento originale |
+| passione-e-tradimenti | 65% | Regolamento originale |
 
-Se l’utente sceglie un profilo senza confidence nella prima tabella, **non inventare una percentuale**, anche se compare nel registro operativo.
+## Sistemi senza route pubblica
+Per sistema/edizione fuori registro mostra **supporto non verificato** e non inventare percentuali; applica Unknown System Discovery entro i limiti legittimi. Per una route di sola scelta alternativa, scrivi chiaramente «65% per il percorso di scelta, non supporto del regolamento richiesto»; non caricare un gioco alternativo senza consenso. Per un percorso condizionale o assistito, esplicita il prerequisito o l'assistenza disponibile nella stessa nota breve.
 
-Usa una descrizione concreta della modalità: **Assistenza al tavolo/facilitazione**, oppure **Giocabilità da verificare** e il dato mancante; per sistema sconosciuto, **supporto non verificato**. Non inventare percentuali.
-
-Se esiste una route usa il suo perimetro; altrimenti usa Unknown System Discovery.
-
-`COMPATIBILE` ≠ `TESTATO` ≠ `VALIDATO`.
-
-## Aggiornamento della confidence
-
-Il valore pubblico è una stima convenzionale, distinta da copertura RAW, risultati di stress test, qualità narrativa e playtest umani. Il 65% è la soglia per nuovi adapter ammessi dopo verifica tecnica e dei diritti, non un valore attribuito automaticamente a dossier privati o sistemi non valutati. D&D 2014 conserva 85% per la maggiore evidenza operativa e umana. Per variazioni successive servono evidenze documentate e decisione esplicita; non sommare conteggi eterogenei o aumentare il valore per semplice popolarità. I livelli U/O/S descrivono disponibilità delle fonti, non percentuali diverse; il passaggio non cambia automaticamente confidence.
-
-Ogni modifica a questa tabella deve essere trattata come modifica esplicita dello stato pubblico di supporto del Divertoscopio.
-
-
-Per l’elenco leggibile dei profili e limiti: [Catalogo GDR](CATALOGO-GDR.md). Le route effettive restano esclusivamente quelle di questo registro.
+`COMPATIBILE` ≠ `TESTATO` ≠ `VALIDATO`. Le percentuali non variano automaticamente con U/O/S; cambi futuri richiedono evidenza e decisione esplicita. Per l'elenco leggibile dei profili e limiti: [Catalogo GDR](CATALOGO-GDR.md).
 
 ## Modalità e vincoli dopo il gate
 - SRD / COMPATIBILITA: applica il materiale concesso e le procedure accertate, non inventare RAW.

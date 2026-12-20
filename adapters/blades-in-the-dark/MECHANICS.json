@@ -1,0 +1,131 @@
+{
+  "format": "DIV-MECHANICS-1",
+  "profile": "blades-in-the-dark",
+  "edition": "Blades in the Dark / base 2017 / SRD",
+  "records": [
+    {
+      "id": "FB-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "score_obstacle",
+        "flashback_requested"
+      ],
+      "owner": "player_proposes_GM_adjudicates",
+      "window": "before_choice",
+      "source": "https://bladesinthedark.com/planning-engagement",
+      "requires": [
+        "FB-02",
+        "FB-03"
+      ],
+      "rule": "Durante il colpo puoi proporre una preparazione precedente che incida sulla situazione attuale. Non cancellare fatti stabiliti.",
+      "teach": "Un flashback ti permette di raccontare qualcosa che hai preparato prima, anche se non lo avevi deciso all'inizio. Il Master valuta fattibilità e costo; non cambia ciò che è già successo."
+    },
+    {
+      "id": "FB-02",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "flashback_requested"
+      ],
+      "owner": "GM",
+      "window": "before_consent",
+      "source": "https://bladesinthedark.com/planning-engagement",
+      "requires": [],
+      "rule": "Costo deciso dal Master: 0 stress per azioni ordinarie facilmente accessibili, 1 per azioni complesse o opportunità improbabili, almeno 2 per preparazioni elaborate. Le attività di downtime costano 1 coin o 1 rep anziché stress. Può non servire alcun tiro, oppure servire un tiro di azione o fortuna.",
+      "teach": ""
+    },
+    {
+      "id": "FB-03",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "flashback_requested"
+      ],
+      "owner": "GM",
+      "window": "before_commit",
+      "source": "https://bladesinthedark.com/planning-engagement",
+      "requires": [],
+      "rule": "Non usare il flashback per negare un fatto già accaduto.",
+      "teach": ""
+    },
+    {
+      "id": "AR-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "action_roll_pending"
+      ],
+      "owner": "player_action_GM_position_effect",
+      "window": "before_roll",
+      "source": "https://bladesinthedark.com/action-roll",
+      "requires": [],
+      "rule": "Se un ostacolo rende l'azione rischiosa o difficile, definire obiettivo e azione scelta dal giocatore, posizione ed effetto fissati dal Master, bonus applicabili, poi tirare.",
+      "teach": "La posizione indica quanto rischi; l'effetto indica quanto puoi ottenere. Scegli tu l'azione."
+    },
+    {
+      "id": "AR-02",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "action_roll_pending"
+      ],
+      "owner": "player",
+      "window": "before_roll",
+      "source": "https://bladesinthedark.com/action-roll",
+      "requires": [],
+      "rule": "Un compagno che presta assistenza può conferire un dado spendendo 1 stress, se applicabile. Per l’altro bonus ordinario, spingerti (2 stress) e accettare un Patto del Diavolo sono alternative, non cumulabili per lo stesso dado; il patto concordato ha effetto indipendentemente dal risultato. Eventuali bonus da abilità richiedono verifica.",
+      "teach": ""
+    },
+    {
+      "id": "DICE-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "action_roll_pending",
+        "resistance_pending"
+      ],
+      "owner": "agreed_roller",
+      "window": "on_roll",
+      "source": "https://bladesinthedark.com/core-system",
+      "requires": [],
+      "rule": "Per la procedura applicabile: con pool positivo prendi il dado più alto; due o più 6 sono un critico. Se il pool è zero o inferiore, tira 2d6 e prendi il minore, senza critico.",
+      "teach": ""
+    },
+    {
+      "id": "RES-01",
+      "kind": "SRD_SUMMARY",
+      "events": [
+        "resistance_pending"
+      ],
+      "owner": "player_chooses_GM_adjudicates",
+      "window": "before_consequence_finalized",
+      "source": "https://bladesinthedark.com/resistance-armor",
+      "requires": [],
+      "rule": "Il giocatore può resistere alla conseguenza una volta; il Master determina riduzione o annullamento e attributo. Costo 6 meno il risultato del tiro di resistenza, oppure recupero di 1 stress in caso di critico.",
+      "teach": "Puoi resistere a questa conseguenza: il Master stabilisce se la riduci o la eviti; il tiro determina lo stress, non il successo della resistenza."
+    },
+    {
+      "id": "UX-01",
+      "kind": "PRODUCT_GUIDANCE",
+      "events": [
+        "score_obstacle",
+        "flashback_requested"
+      ],
+      "owner": "assistant",
+      "window": "before_choice",
+      "source": "core/CORE.md",
+      "requires": [],
+      "rule": "Alla prima opportunità utile per un principiante, spiega il flashback prima della scelta, in un breve blocco fuori gioco, con esempi plausibili e alternativa libera. Non impegnare costi o fissare fatti senza decisione.",
+      "teach": ""
+    },
+    {
+      "id": "INT-01",
+      "kind": "PRODUCT_GUIDANCE",
+      "events": [
+        "action_roll_pending",
+        "resistance_pending"
+      ],
+      "owner": "assistant",
+      "window": "before_roll",
+      "source": "core/CORE.md",
+      "requires": [],
+      "rule": "Congelare pool e fonte; non dichiarare generato un tiro non eseguito; associare ID e riutilizzare esito al retry. Separare simulazioni e risultati riferiti dal giocatore da estrazioni locali.",
+      "teach": ""
+    }
+  ]
+}

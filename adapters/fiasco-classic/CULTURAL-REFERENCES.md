@@ -10,3 +10,6 @@ Una sagra ha due organizzatori che si contendono lo stesso incasso; un autista p
 
 ## Applicazione
 Usa le suggestioni come strumenti di tono e costruzione di scene, non come canone o regole. Crea nomi, luoghi, relazioni e dialoghi originali; evita imitazioni letterali, citazioni estese e riproduzioni di scene. Non sovrascrivere il contesto scelto dal tavolo.
+
+## Riferimenti facoltativi per la regia
+Fargo, Burn After Reading e Snatch: contrasti fra intenzioni e capacità, informazioni diseguali e catene di conseguenze tragicomiche. Non predeterminare fallimenti o umiliazioni: gli eventi emergono dalle decisioni e dalla procedura attiva. Seme originale: un incaricato promette a due clienti il medesimo spazio per un evento; una terza persona possiede la ricevuta che può chiarire l'accordo. Non imitare trame, dialoghi o personaggi.

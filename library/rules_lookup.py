@@ -18,7 +18,7 @@ def lookup(profile,heading=None,*,root=ROOT,scope_confirmed=False,noncommercial_
     root=Path(root).resolve();rows=_index(root)
     if type(profile) is not str or profile not in rows:raise ValueError('Profilo non riconosciuto; nessun fallback automatico')
     r=rows[profile];path=(root/r['path']).resolve()
-    if not path.is_relative_to(root/'adapters'):raise ValueError('Percorso fuori repository')
+    if not path.is_relative_to(root/'adapters') or path!=root/r['path'] or not path.is_file() or path.stat().st_size>100_000:raise ValueError('Percorso adapter non valido')
     raw=path.read_bytes()
     if hashlib.sha256(raw).hexdigest()!=r['sha256']:raise ValueError('Hash incoerente; non usare un adapter di altra versione')
     result={'profile':profile,'edition':r['edition'],'mode':r['mode'],'path':r['path'],'sha256':r['sha256'],'source_metadata':r.get('source_metadata'),'scope':'Solo adapter locale; non certificazione RAW o licenza.'}
@@ -53,7 +53,7 @@ def lookup_mechanics(profile,event,*,expected_edition,root=ROOT,scope_confirmed=
     expected=Path(meta['path']).with_name('MECHANICS.json')
     if not isinstance(item,dict) or set(item)!={'path','sha256'} or item['path']!=expected.as_posix():raise ValueError('Percorso meccaniche non valido')
     p=(root/expected).resolve()
-    if p.parent!=(root/Path(meta['path']).parent).resolve() or not p.is_relative_to(root/'adapters') or p.stat().st_size>100_000:raise ValueError('Archivio incompatibile')
+    if p!=root/expected or p.parent!=(root/Path(meta['path']).parent).resolve() or not p.is_relative_to(root/'adapters') or not p.is_file() or p.stat().st_size>100_000:raise ValueError('Archivio incompatibile')
     raw=p.read_bytes()
     if hashlib.sha256(raw).hexdigest()!=item['sha256']:raise ValueError('Hash meccaniche incoerente')
     d=json.loads(raw)
@@ -114,3 +114,66 @@ def review_blades_window(event,context,*,expected_edition,scope_confirmed=False,
         if context.get('player_consented') is not True or context.get('dice_source_confirmed') is not True:reasons.append('Attendere scelta e fonte del tiro')
         status='STOP' if reasons else 'REVIEW_WITH_ADAPTER'
     return {'status':status,'reasons':reasons,'records':info['records'],'applied':False,'roll_generated':False}
+
+
+def lookup_calculator(profile, *, expected_edition, scope_confirmed=False, root=ROOT):
+    """Validate the optional capsule metadata, never execute a file or generate a roll."""
+    root=Path(root).resolve();meta=lookup(profile,root=root)
+    if scope_confirmed is not True or expected_edition!=meta['edition']:
+        raise ValueError('Perimetro o edizione non confermati')
+    item=_index(root)[profile].get('calculator')
+    if item is None:return {**meta,'status':'NOT_AVAILABLE'}
+    folder=Path(meta['path']).parent/'math'
+    expected=(folder/'calculator.py').as_posix();notice=(folder/'LICENSE-NOTICE.md').as_posix()
+    if not isinstance(item,dict) or set(item)!={'path','sha256','notice','notice_sha256'} or item['path']!=expected or item['notice']!=notice:
+        raise ValueError('Calcolatore non valido')
+    path=(root/expected).resolve();n=(root/notice).resolve();base=(root/folder).resolve()
+    if path!=root/expected or n!=root/notice or path.parent!=base or n.parent!=base or not path.is_relative_to(root/'adapters') or not path.is_file() or not n.is_file() or path.stat().st_size>100_000:
+        raise ValueError('Percorso non valido')
+    if hashlib.sha256(path.read_bytes()).hexdigest()!=item['sha256']:raise ValueError('Hash calcolatore incoerente')
+    if n.stat().st_size>100_000 or hashlib.sha256(n.read_bytes()).hexdigest()!=item['notice_sha256']:raise ValueError('Hash notice incoerente')
+    return {**meta,'status':'FOUND','calculator':item,'applied':False,'roll_generated':False}
+
+
+def lookup_bibliography(profile, *, trigger, expected_edition, scope_confirmed=False, root=ROOT):
+    """Resolve only the selected profile bibliography on one of two explicit triggers.
+
+    This is optional offline metadata, not a network request or licence decision.
+    No bibliography content is loaded or returned to the caller.
+    """
+    if trigger not in ('deep_dive', 'claim'):
+        raise ValueError('Consultazione REFERENCES non richiesta')
+    root=Path(root).resolve()
+    meta=lookup(profile,root=root)
+    if scope_confirmed is not True or expected_edition!=meta['edition']:
+        raise ValueError('Perimetro o edizione non confermati')
+    item=_index(root)[profile].get('bibliography')
+    if item is None:return {**meta,'status':'NOT_AVAILABLE'}
+    expected=Path(meta['path']).with_name('REFERENCES.md').as_posix()
+    if not isinstance(item,dict) or set(item)!={'path','sha256','scope'} or item['path']!=expected or item['scope']!='identification_and_requested_reading_only':
+        raise ValueError('Riferimenti non validi')
+    path=(root/expected).resolve()
+    if not path.is_relative_to(root/'adapters') or path!=root/expected or not path.is_file() or path.stat().st_size>100_000:
+        raise ValueError('Percorso riferimenti non valido')
+    if hashlib.sha256(path.read_bytes()).hexdigest()!=item['sha256']:
+        raise ValueError('Hash riferimenti incoerente')
+    return {**meta,'status':'FOUND','bibliography':dict(item),'external_access':False,'content_returned':False}
+
+
+def lookup_generic_calculator(tool, *, scope_confirmed=False, root=ROOT):
+    """Explicit, generic calculator only; no route, ruleset switch or execution."""
+    if tool!='gumshoe-one-2-one' or scope_confirmed is not True:
+        raise ValueError('Ausilio generico o perimetro non confermati')
+    root=Path(root).resolve()
+    _index(root)
+    data=json.loads((root/'library/RULES-INDEX.json').read_text(encoding='utf-8'))
+    item=data.get('generic_calculators',{}).get(tool)
+    base=Path('library/calculators/gumshoe-one-2-one')
+    expected=(base/'calculator.py').as_posix(); notice=(base/'LICENSE-NOTICE.md').as_posix()
+    if not isinstance(item,dict) or set(item)!={'path','sha256','notice','notice_sha256','scope'} or item['path']!=expected or item['notice']!=notice or item['scope']!='generic_only':
+        raise ValueError('Metadati ausilio non validi')
+    for key,h in [('path','sha256'),('notice','notice_sha256')]:
+        p=root/item[key]
+        if p.resolve()!=p or not p.is_file() or p.stat().st_size>100_000 or hashlib.sha256(p.read_bytes()).hexdigest()!=item[h]:
+            raise ValueError('Integrità ausilio non verificata')
+    return {'status':'FOUND','tool':tool,'calculator':dict(item),'applied':False,'roll_generated':False,'route_selected':False}

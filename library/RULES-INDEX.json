@@ -16,7 +16,17 @@
         "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
       },
       "notice": "THIRD-PARTY-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/5e-srd51/REFERENCES.md",
+        "sha256": "2a8430bd93083c06ab0edfe11a5a940e56806084aaefe382619f2bc0c9740ef5",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/5e-srd51/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "ba899f411e243329ce7a014e4ea72c4fff586f1af3df39175bd620f5ae365756"
+      }
     },
     {
       "id": "dnd_2024",
@@ -31,7 +41,17 @@
         "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode"
       },
       "notice": "THIRD-PARTY-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/5e-srd521/REFERENCES.md",
+        "sha256": "468ef2559214f0265d761337996fe4c807ce769cda32289cf6daf904a82b4c6f",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/5e-srd521/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "0c5d1317cb6e5aca05cadb203193c92ff9e6fcbcd761d9fc332ba69d07d8902a"
+      }
     },
     {
       "id": "daggerheart_srd20",
@@ -47,7 +67,17 @@
         "errata": "https://www.daggerheart.com/downloads/"
       },
       "notice": "THIRD-PARTY-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/dh-srd20/REFERENCES.md",
+        "sha256": "df54365bc37250512417cb9e7d793b739a2272a2091bf54de92f555c551c206e",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/dh-srd20/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "e47915a02b467200cc26c72212633a5a1d2f1a39928daaa53a4e597745f59d27"
+      }
     },
     {
       "id": "blades-in-the-dark",
@@ -61,17 +91,37 @@
       "mechanics": {
         "path": "adapters/blades-in-the-dark/MECHANICS.json",
         "sha256": "99192d404b5f1a9a929d82b705fa159f194d2815d0b7e128e0191260c17b90c2"
+      },
+      "bibliography": {
+        "path": "adapters/blades-in-the-dark/REFERENCES.md",
+        "sha256": "a45687462240e18e8b297843bb7687e5aa7dc0b4af3e3278e210ee1df664c2dc",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/blades-in-the-dark/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "abc5ec0f003a32b6f98705098ac889d5462b8cd32ccc38c0594825e49143170f"
       }
     },
     {
       "id": "mork-borg",
       "edition": "MÖRK BORG / core inglese 2019, senza classe",
-      "mode": "COMPATIBILITA",
+      "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/mork-borg/ADAPTER.md",
-      "sha256": "eddd8cd835764ae6615dba2ceda988d4bd9713391093c4b956ca9a1b42cab5e4",
+      "sha256": "4a19a4afa9a9316364c0a7c30400d18ee00428d7281903e139c80a842e70b8e3",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/mork-borg/REFERENCES.md",
+        "sha256": "e90238a71d166ad908a7da696768b556f3290ba42d3fbaedea6d3ac1a3808d25",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/mork-borg/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "8336f88515f27b65484e7c78242a1fb3b06abe31071db3757421a4a6e2283628"
+      }
     },
     {
       "id": "mausritter",
@@ -81,7 +131,17 @@
       "sha256": "7e95617684ed4f4a8d24fdfbf434e5eb18f22167de0f86f7a4df633754d9cc31",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/mausritter/REFERENCES.md",
+        "sha256": "5e2dc191e95ad046731ecd08ab0f87a31551d2f2613eb43d164c23d41c421538",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/mausritter/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "107afc69385b540b5de511644cda26f6dfb026ca0314a3adad16370d1c1de051"
+      }
     },
     {
       "id": "dungeonslayers-35",
@@ -91,7 +151,17 @@
       "sha256": "94a5ebe6480b28e50720823e77768feefe9b25845ea9af98474ed0d0c0e17c0d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/dungeonslayers-35/REFERENCES.md",
+        "sha256": "04417a81217df56cbf404d12ac9772f64db65a0b8743db20802c3f759977ba32",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/dungeonslayers-35/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "2a802b72cb936e1e9978bb6eeed06d5ca13118ccc24f8da21c4a8884621bbc32"
+      }
     },
     {
       "id": "dungeonslayers-4",
@@ -101,7 +171,17 @@
       "sha256": "71eb05ef8d2fcf1c9084806385878372aa4f478638414c042347fc50dd0f8c8d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/dungeonslayers-4/REFERENCES.md",
+        "sha256": "20b134c058f6a7b3f1c0d81c8151d9989378bf394a1705e2062b89433f085241",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/dungeonslayers-4/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "35ac58ced8255f8a8cedeeef76b2e2e852d7e29be8d19e0d6ec414403da17481"
+      }
     },
     {
       "id": "not-the-end",
@@ -111,17 +191,37 @@
       "sha256": "889a1c14915edc4462a16e04712e8ab2835b27d4a73ad57851febfee0f3f7eac",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/not-the-end/REFERENCES.md",
+        "sha256": "db957eb3260ab81db5b45bbccf10d2cedeef8fe2f02797191fe72a1914a434c5",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/not-the-end/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "31de492fe2dee128f709593ae556236fe4633ca7e1c7c6ea12f36536da7a2541"
+      }
     },
     {
       "id": "brancalonia-5e2014",
       "edition": "Brancalonia / overlay D&D 2014",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/brancalonia-5e2014/ADAPTER.md",
-      "sha256": "163ef2d3f83a670367d391872b12027d66f65ed632cf922a88109757f197e42d",
+      "sha256": "771651a59a5e8bb77dcc1d9c7f26fac6ea620b8e54e66d18297b902df484d79d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/brancalonia-5e2014/REFERENCES.md",
+        "sha256": "fed49603f83dd051c2db9cf4a0e4fbf24cca6f9764622f38e8edfd9872cb05da",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/brancalonia-5e2014/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "de58fa0f173333c0d67aa9f155ca14c30d0447fc9e63330a42ea356863eb3a34"
+      }
     },
     {
       "id": "four-against-darkness",
@@ -131,7 +231,17 @@
       "sha256": "d59cf21d67f59893d5fc1f11e31a23868341ee5d2db0c33bd1c9ffe57a5a5a2b",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/four-against-darkness/REFERENCES.md",
+        "sha256": "eb9cae4a224bc811558a3de800e1ececbf43f9dd0c9be67ca9bdcad44c05f5a7",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/four-against-darkness/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "29e74101fd5d7c5f0fb5c7791aa570bcf638baae003eb038a3d3fa2388f8f40d"
+      }
     },
     {
       "id": "dread-tower",
@@ -141,7 +251,17 @@
       "sha256": "73785f96c683196bcdf5b7b94e90c3a76cc0f6ad7ce93fc0bb16d7fee2ecc0c9",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/dread-tower/REFERENCES.md",
+        "sha256": "82d590b02872d7d7bde5ec72b015a48f89c7e2ef845be2db51cbf6a98d3efc5c",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/dread-tower/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "3e57be06a7e50afb16205e6da48295cc2e692be0b15b30d3c6fb321bdadacd25"
+      }
     },
     {
       "id": "ten-candles",
@@ -151,7 +271,17 @@
       "sha256": "91fbae2ad387dde1b4898ed2390432d2e65a6aa65ea02ae8dca6fc5823ff1128",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/ten-candles/REFERENCES.md",
+        "sha256": "52e493c13d577ecb17ecebd17600d88d1b7420ea71bf240dd78f5afadb857492",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/ten-candles/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "cd1f72b4501d77ffd5520786678e1c3bf742ffa618a200d6a39b885fff6f98d5"
+      }
     },
     {
       "id": "sine-requie",
@@ -161,7 +291,17 @@
       "sha256": "0e670649eeb0cbfa7b60beac20b29c5e4ee4d03e5e1e47e53c63fb5816584b9f",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/sine-requie/REFERENCES.md",
+        "sha256": "02b69657dd145e23db1997e16a5a14c12f611e6999be525877fb43afaf80f085",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/sine-requie/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "90f12600727ebe81984e6e09115d8d1c86a7f37604ae064ebd917ece2577d4cc"
+      }
     },
     {
       "id": "lex-arcana",
@@ -171,7 +311,17 @@
       "sha256": "ef00fc8dbf79db66592be7b3154e61e637ca077e7b34312ec785f2fdc0744327",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/lex-arcana/REFERENCES.md",
+        "sha256": "70160177c8067617becaf0f05b75715f3a92661006f71635f652c4dc90de17b3",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/lex-arcana/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "fa86819dd933d1f20b4d9addd60ddea030e5a6f1cf34147b68ed493377c5b441"
+      }
     },
     {
       "id": "l5r-5e-2018",
@@ -181,7 +331,17 @@
       "sha256": "cea67d52f4ddd6365389b044060c957d8542490a64e328ca79a569ba9df4c7fb",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/l5r-5e-2018/REFERENCES.md",
+        "sha256": "bd9eb0e514cde0ed00aaab92f91312232e3e220459845a3a9395f8b124ef91b9",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/l5r-5e-2018/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "18bbef1e4d86f696b973311b2c470a63790ef110cdef7f6dd124de54f4fa2c2f"
+      }
     },
     {
       "id": "fiasco-classic",
@@ -191,7 +351,17 @@
       "sha256": "a184ab2044d240ea3135516be422a6deb285a39021d7284c7a60a62986a0fae8",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/fiasco-classic/REFERENCES.md",
+        "sha256": "9c15e09503eeb2b4a30efc3c8de311037332debdbe6fa5c80213988b5e0f9d88",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/fiasco-classic/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "4fdfbdf9c8665ca48dab1a1e59be9e8d480501aefd9d16f850936f03fbcc5368"
+      }
     },
     {
       "id": "kids-on-bikes-1e",
@@ -201,7 +371,17 @@
       "sha256": "c9cbdbf0f0f796cf117d619385e4c86bb4065c8f4f62fa98700a0fd6f7dbbded",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/kids-on-bikes-1e/REFERENCES.md",
+        "sha256": "af27a25693b72a3c1ae076761c6217e325d54cb461ba0c8579d9c266f11a4739",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/kids-on-bikes-1e/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "a4d04f9c62b01d2480cbf1b690cd73910ce5c6302eb24c8134e41873f2aa5f30"
+      }
     },
     {
       "id": "kids-on-brooms-2020",
@@ -211,7 +391,17 @@
       "sha256": "41f8b244a00489a19a14201b91d4e60069b3fd649402e4caacb0f537ec88255c",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/kids-on-brooms-2020/REFERENCES.md",
+        "sha256": "d1590b335ea825b11c9d855317b302d88d854d0b72a383b41f07069718725882",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/kids-on-brooms-2020/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "838d7da33747f5d1315d3e5262d7ff74f67393af4a16191504023eb44d428f9c"
+      }
     },
     {
       "id": "teens-in-space-2019",
@@ -221,7 +411,17 @@
       "sha256": "d6677cac347f2d258149f23083e0fcf4e37cccc201472b78d2bd3cb39ae4fb58",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/teens-in-space-2019/REFERENCES.md",
+        "sha256": "3c8065912ef795861992534a9ffdbc0f3c36c92ed8402ef78a9ed0f3e49dd8b4",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/teens-in-space-2019/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "7c13f7933bccb91ac433329688a266c5806bb35acdfc0ea77ee91b7c9a406c81"
+      }
     },
     {
       "id": "alice-is-missing-2020",
@@ -231,7 +431,17 @@
       "sha256": "aea6e6b2149e2c64a2d606972099f5f427a0b2e8a22a2ccf80caf87a33699057",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/alice-is-missing-2020/REFERENCES.md",
+        "sha256": "d679769e06f97e51a5c9bf36562eda8eadcc53e22f30b5b6339b3a884f3ef318",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/alice-is-missing-2020/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "afb371a9b9e28daab07727b62d35d22440d3e72463a9391718575f8f08199954"
+      }
     },
     {
       "id": "symbaroum-original",
@@ -241,7 +451,17 @@
       "sha256": "ac4c5e3b9f7676f4ecfa208042a165d5410c25093b8ea273fed4846c8e5731e3",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/symbaroum-original/REFERENCES.md",
+        "sha256": "f18d8a5dd7556f9eaa5df066fbed267bccf45704c8452c63cede8519b23e7599",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/symbaroum-original/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "d59e2a869de97e818227139fe7ab42ca0a17446dc8b581fc1efa5481e40b67a4"
+      }
     },
     {
       "id": "numenera",
@@ -251,7 +471,17 @@
       "sha256": "93ff1109c79893c00d1056b73fef954c066fc4d1ce6dbc02428550bd7880e5fa",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/numenera/REFERENCES.md",
+        "sha256": "24a1be739b1d5050cb64f995b26662448fe3d2f20d2fb24e3ef1f3e5dbc43e69",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/numenera/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "506c4da16c6385f12cca4d656c37119e150f93dedd34de41cfb1c19911da9b44"
+      }
     },
     {
       "id": "yellow-king-rpg",
@@ -261,7 +491,17 @@
       "sha256": "e6f037a628cc496ecac082c1928a8f44a195202b4b876b7eb539783170fc2838",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/yellow-king-rpg/REFERENCES.md",
+        "sha256": "19e40763e01b791bd7ffdff1b027b746fc8a4c0b828e5912330c6367b95f70f6",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/yellow-king-rpg/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "dd51be7fd56c867b8031a587f643c5217f09808b3934df82a5e32a307a5470c3"
+      }
     },
     {
       "id": "7th-sea-2e",
@@ -271,7 +511,17 @@
       "sha256": "0e87e3371f0affcec257b5f30f3e36009896ae6b50dba0ea58d66ff8da5bc2c9",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/7th-sea-2e/REFERENCES.md",
+        "sha256": "8c46d3c19f8f2dc9d51196e5e0e84295a6d48579f10709f913a491c2af31f0e7",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/7th-sea-2e/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "1e2a77629e972fc8d8a1c3f814eb602a4a2e98b72d6e5ad1bb2ca30fef29f521"
+      }
     },
     {
       "id": "call-of-cthulhu-7e",
@@ -281,7 +531,17 @@
       "sha256": "9336504c3b232031ce30b67d2e5dfb528d6f6e334270d4fbb17abaf7fafc25f2",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/call-of-cthulhu-7e/REFERENCES.md",
+        "sha256": "0dfec280b4f926b4154e59d597dba0ea0e735756ee40bef9aaa30d507f2e83f1",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/call-of-cthulhu-7e/QUICKSTART.md",
+        "mode": "conditional",
+        "sha256": "ce96879308a3f3d05636d76cf7c3c8e1a7eecc72cc7994368db8eef739ebd388"
+      }
     },
     {
       "id": "cyberpunk-red",
@@ -291,7 +551,17 @@
       "sha256": "66385943fea17c0d3b98bab70c85b92e719e8c52a636adc91de4918cc16ca767",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/cyberpunk-red/REFERENCES.md",
+        "sha256": "8e89552cce233205503404cda5a47c638a9959086724a35bc05277f0093021fb",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/cyberpunk-red/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "3635564b29c53e1c05aaf23a399a17a8683ada78ed971d34b2771a80c161f03d"
+      }
     },
     {
       "id": "draw-steel",
@@ -301,7 +571,17 @@
       "sha256": "8cb71c21d90ea04b43bf91820a9652fda242ab9751f3c6f44fa6f33d0dcc5606",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/draw-steel/REFERENCES.md",
+        "sha256": "547e36835923d71a84d280d83b0247826c89e0f73cda88d3a4374beb5651aff6",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/draw-steel/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "e7157550ba8bf00fbb5e99ad643e61a12ff62fb3cd5a79695ba21c59dac90066"
+      }
     },
     {
       "id": "swade",
@@ -311,7 +591,17 @@
       "sha256": "0d884863c4c7656d13ec06bcc93175c6f2c94377f453f43bab29d8aba8f1b261",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/swade/REFERENCES.md",
+        "sha256": "3d40e25d2353d1703a5451a57cfbb1d118ed047e7cdd79072a7d5516fb9e6e73",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/swade/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "984a1e194c5966879f954151c7f98f6aabf024c4939434aa203e80e5468c0184"
+      }
     },
     {
       "id": "pasion-de-las-pasiones-quickstart",
@@ -321,7 +611,17 @@
       "sha256": "dfb6660c793a23825e56d00d1a1f447c45bd7122fc1227675daf01a7e022bea6",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/pasion-de-las-pasiones-quickstart/REFERENCES.md",
+        "sha256": "837927559e0f520ffa324d534014e153d6e1bb0fa88e0a131e988a431c20e498",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/pasion-de-las-pasiones-quickstart/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "38a48e20ad98990f1bfcada276c6192544a544926255b16835e4a1c5534c4efc"
+      }
     },
     {
       "id": "tattica-eroica",
@@ -331,7 +631,17 @@
       "sha256": "f0e6919d5cfe12eaac05b5bb21f6caf032a5d3e89bcc48e3fd55f5610ba1ba74",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/tattica-eroica/REFERENCES.md",
+        "sha256": "002d5b77e2b0378040e43508f7933a9b4bedf4df2e8796d1a7cd9fcb118e55ef",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/tattica-eroica/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "a1b7c4daaaf2d0dcddda2bc4112399d2a11d34560f7bdfedd8f3ada6536e6ef8"
+      }
     },
     {
       "id": "avventura-pulp-esplosiva",
@@ -341,7 +651,17 @@
       "sha256": "75f01ca2c4777d2439900ececb4e82bfd5a129af688c2322dbc62c142210480f",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/avventura-pulp-esplosiva/REFERENCES.md",
+        "sha256": "1c98069aeac18b5f21b42869d829b35498121637c2b3841ec1c3e1088d8a5911",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/avventura-pulp-esplosiva/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "11fde7e13462e8d03558ed50a1b4de404e85ee6abc940b2e6b6c1d5a366a4a47"
+      }
     },
     {
       "id": "passione-e-tradimenti",
@@ -351,7 +671,961 @@
       "sha256": "9df14485dbe45bce1cef45745fafe475af7ff51b6b0379fb8da3dafe07b0930b",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
-      "review": "existing repository metadata; external source not independently revalidated"
+      "review": "existing repository metadata; external source not independently revalidated",
+      "bibliography": {
+        "path": "adapters/passione-e-tradimenti/REFERENCES.md",
+        "sha256": "978986246e4160ed091763a5d5a218cb0b79732472798f6d1983f6baab37ac20",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/passione-e-tradimenti/QUICKSTART.md",
+        "mode": "play",
+        "sha256": "b58ced3b01843eec74c50d56924478b7c3a0349b8736abb3fd31572476177477"
+      }
+    },
+    {
+      "id": "everyone-is-john-2002",
+      "edition": "Everyone Is John / originale 2002",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/everyone-is-john-2002/ADAPTER.md",
+      "sha256": "5130f37dda8b7d509029a11981a84295b34ff3b3be4378f90da2c82dc2998a2c",
+      "source_metadata": {
+        "source": "https://overlycommonname.github.io/john.html",
+        "version": "2002",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "notice": "adapters/everyone-is-john-2002/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "calculator": {
+        "path": "adapters/everyone-is-john-2002/math/calculator.py",
+        "sha256": "ffe94b5c84ff441f7f218071709407748b96d6bbf6f7dff6fc0f40a895e0655d",
+        "notice": "adapters/everyone-is-john-2002/math/LICENSE-NOTICE.md",
+        "notice_sha256": "e441d6278f99f921bd11425788dedc12dc17f219f730ba93ba513253c7655ba3"
+      },
+      "bibliography": {
+        "path": "adapters/everyone-is-john-2002/REFERENCES.md",
+        "sha256": "7d1a512a091844bdde316a9dd55644de07a0efca6152c1f19e02de4d7200f3a6",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/everyone-is-john-2002/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "7645af751d6727aeaef6d1c52dcaac21d7864a31e8850262c018f617a1666bc4"
+      }
+    },
+    {
+      "id": "ars-magica-5e-standard",
+      "edition": "Ars Magica / 5e standard",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/ars-magica-5e-standard/ADAPTER.md",
+      "sha256": "71c39015bb78b80ce943712ac2011a85b3e5bbfc21cf60be731378bea6202a9b",
+      "source_metadata": null,
+      "notice": "adapters/ars-magica-5e-standard/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "calculator": {
+        "path": "adapters/ars-magica-5e-standard/math/calculator.py",
+        "sha256": "5a648093a3b91e966aa1d0c6f6e1bb6a823b2bd7919d67b7f57de9a08ec0012f",
+        "notice": "adapters/ars-magica-5e-standard/math/LICENSE-NOTICE.md",
+        "notice_sha256": "e9bdf3081ea3dede1cd2824f13cb3d0ce65e920109dd515008ae145d87a70164"
+      },
+      "bibliography": {
+        "path": "adapters/ars-magica-5e-standard/REFERENCES.md",
+        "sha256": "6673b937b3731d954c69464a9558e7f510cf94f539a6b8a722dd54e9aaa9e4e0",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/ars-magica-5e-standard/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "bab95ce584d0c89c247d97b5b2c1b9f892dbb29659985df466d59e87c8013aa6"
+      }
+    },
+    {
+      "id": "breathless-2e",
+      "edition": "Breathless / 2e core",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/breathless-2e/ADAPTER.md",
+      "sha256": "184f6baf639dc36491fc03a91b875f7ad8ad4b460b5f87c0f44fd3b9cb5a8e03",
+      "source_metadata": null,
+      "notice": "adapters/breathless-2e/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "calculator": {
+        "path": "adapters/breathless-2e/math/calculator.py",
+        "sha256": "301611c48224d449da5f16b0382cb939fce660247ac320e9c744ee03f60e5088",
+        "notice": "adapters/breathless-2e/math/LICENSE-NOTICE.md",
+        "notice_sha256": "cb0f915404df0a85b5ca08fa34c0b6b22958b0999f69b4c979b9fe6ee8828aca"
+      },
+      "bibliography": {
+        "path": "adapters/breathless-2e/REFERENCES.md",
+        "sha256": "ce08d02e90cf6b9d67afaee99e072f1fb7264faa081000f17ea57e3aa4eea5a2",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/breathless-2e/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "e7b9f99cf9ffe7155182084fc3eb8b345122d50509863815823b58b96d4f1dc7"
+      }
+    },
+    {
+      "id": "wildsea-basic-2023",
+      "edition": "The Wildsea / Free Basic Rules 2023",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/wildsea-basic-2023/ADAPTER.md",
+      "sha256": "aa4636bb6b804db503bde7c48aba3d236ed5d93a57be81bb41bc662fa210dade",
+      "source_metadata": null,
+      "notice": "adapters/wildsea-basic-2023/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "calculator": {
+        "path": "adapters/wildsea-basic-2023/math/calculator.py",
+        "sha256": "7fd76e7408409cc125f961f8154a93291da15a6059c6ad6df9fb11896264f449",
+        "notice": "adapters/wildsea-basic-2023/math/LICENSE-NOTICE.md",
+        "notice_sha256": "564ec14c24b28d3b1d0a031d53248a332bc4a2da14c6c3f677006985b525edbc"
+      },
+      "bibliography": {
+        "path": "adapters/wildsea-basic-2023/REFERENCES.md",
+        "sha256": "b33e9bf2b1484893a7651db6a5afe20ad24661c8fc28eabbe2de90fe2c9c56b4",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/wildsea-basic-2023/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "7de24016c2bb1007cf99a6d568d8800cfebebd9c7e992174288a7ef7de9759fe"
+      }
+    },
+    {
+      "id": "city-of-mist-original",
+      "edition": "City of Mist / core originale 2017–2018",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/city-of-mist-original/ADAPTER.md",
+      "sha256": "2b92e6c9810f66cc1fd685397bd83fafa70bd10da416609d848347b4d63ca26f",
+      "source_metadata": null,
+      "notice": "adapters/city-of-mist-original/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/city-of-mist-original/REFERENCES.md",
+        "sha256": "e43e6b24c2a5296ed0d59182344b6e305a6b172e104a4b91212fca3793def2c4",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/city-of-mist-original/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "ac9ff935f84e8e9973b033ef3d336f9e247a575bd8a8fa8ab0892540fdbcebd2"
+      }
+    },
+    {
+      "id": "pokerole-2e",
+      "edition": "Pokérole / Corebook 2.0 WIP",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/pokerole-2e/ADAPTER.md",
+      "sha256": "388997569130af136d189c812b5931cbffe8ae0dd12c2b0cf7cf28e04f1d5d07",
+      "source_metadata": null,
+      "notice": "adapters/pokerole-2e/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/pokerole-2e/REFERENCES.md",
+        "sha256": "d590c3def7b48292c3049330bec801480f1bcd34df9d2a44f71479a280cf48a6",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/pokerole-2e/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "f95762e84a03f1e7436038ad3c86e776af50710f9a6c2eabde07c5b2166a99c2"
+      }
+    },
+    {
+      "id": "mythic-gme-2e",
+      "edition": "Mythic Game Master Emulator / seconda edizione",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/mythic-gme-2e/ADAPTER.md",
+      "sha256": "ef58a0d8e19f89cb554c46765d517dac8e8e76d97eaa6bea8cbf2f81943f5af6",
+      "source_metadata": null,
+      "notice": "adapters/mythic-gme-2e/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/mythic-gme-2e/REFERENCES.md",
+        "sha256": "d96977614377dc186527b8bc3140dca626c224460f8f96c760e68c6aa884ddde",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/mythic-gme-2e/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "85961c71ddce38e69fb356e1188f956d00af7c02e8f8545f3b424549fd0671a0"
+      }
+    },
+    {
+      "id": "ryuutama-en",
+      "edition": "Ryuutama / Natural Fantasy Roleplay EN",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/ryuutama-en/ADAPTER.md",
+      "sha256": "7e978bdb2c4d4eb0feff780c8803de66ba741024e6636d60dcac5ecbae23cbbc",
+      "source_metadata": null,
+      "notice": "adapters/ryuutama-en/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/ryuutama-en/REFERENCES.md",
+        "sha256": "a49f10831bac8e20b8e6403e40bca2227bb4dbba6396ff5d18d1260308e9c36c",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/ryuutama-en/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "7c9dfb9c1f1e279d8c71f6424a71777e203bd5b44c93c2abb0914d0bea6d41fe"
+      }
+    },
+    {
+      "id": "cryptid-creeks-2024",
+      "edition": "Cryptid Creeks / 2024",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/cryptid-creeks-2024/ADAPTER.md",
+      "sha256": "66f55c90efb58c7427b1e3e876d89193c000253b1118436d7944c64057e945dd",
+      "source_metadata": null,
+      "notice": "adapters/cryptid-creeks-2024/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/cryptid-creeks-2024/REFERENCES.md",
+        "sha256": "e0b8b731fb95f0cbcdddcef6a6205bac3d28a8ab609a87f1f635b3f951bb3a91",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/cryptid-creeks-2024/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "f8b9820170feba4105910f4a0fc6fd728d6819ce4e34d8dcd3c00b973d87a883"
+      }
+    },
+    {
+      "id": "critical-sanctuary-en",
+      "edition": "Critical Sanctuary / Season 1 EN",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/critical-sanctuary-en/ADAPTER.md",
+      "sha256": "6c815e38e496325a047aa75ef90b74100ebb2a9a4b1b37b4c0b3dd218ce180d6",
+      "source_metadata": null,
+      "notice": "adapters/critical-sanctuary-en/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/critical-sanctuary-en/REFERENCES.md",
+        "sha256": "62dece41466c6164814fbf6fea1bce47ca1b13e1fe446b2c124905cf10b3ae17",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/critical-sanctuary-en/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "20a2aa2e8b93d6170a98c9d00f4260a168752008e8afcca9c1cc024a81604288"
+      }
+    },
+    {
+      "id": "fate-of-cthulhu",
+      "edition": "Fate of Cthulhu / core originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/fate-of-cthulhu/ADAPTER.md",
+      "sha256": "1fdb9e0a9b3117191f2002f1e2eea227b9828b2f87141485463d928c98a0b123",
+      "source_metadata": null,
+      "notice": "adapters/fate-of-cthulhu/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "calculator": {
+        "path": "adapters/fate-of-cthulhu/math/calculator.py",
+        "sha256": "18cdae5cba9bdf29f642cde96c10c69a43970f77549a81be96d91ac4b9c93745",
+        "notice": "adapters/fate-of-cthulhu/math/LICENSE-NOTICE.md",
+        "notice_sha256": "0ae2c497c52e1dbbd46a7df9edd2048c14c80db92bff2527d6bdb13bb9c153a2"
+      },
+      "bibliography": {
+        "path": "adapters/fate-of-cthulhu/REFERENCES.md",
+        "sha256": "90173baf8ecd28c424a75b06eb7ca0467e7350533f3ba10fdae3cd7e92441b7d",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/fate-of-cthulhu/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "816a9109c95edd69e2c75dde5a5b8a2ce3d4c59ad6892f9f8d971385324dbd4a"
+      }
+    },
+    {
+      "id": "pathfinder-2e-remaster",
+      "edition": "Pathfinder / 2e Remaster",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/pathfinder-2e-remaster/ADAPTER.md",
+      "sha256": "1a80eb1f79a4fed6f56a7ac239131f7c6c71687c19e0185e24cb174a2662d56c",
+      "source_metadata": null,
+      "notice": "adapters/pathfinder-2e-remaster/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "calculator": {
+        "path": "adapters/pathfinder-2e-remaster/math/calculator.py",
+        "sha256": "6ace8a7b8d23ecea250a8144f71d7cffcc3e08f83980a0d6a93c9bfc0e8c5298",
+        "notice": "adapters/pathfinder-2e-remaster/math/LICENSE-NOTICE.md",
+        "notice_sha256": "3e5885f1046c2a8986039ec0c254aef03bc9b14617eb99d5e64d900e88a15520"
+      },
+      "bibliography": {
+        "path": "adapters/pathfinder-2e-remaster/REFERENCES.md",
+        "sha256": "48aea2b76719edbbaa839d51bd0cb08b6efeed509e035a939a110c8580fdc8bf",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/pathfinder-2e-remaster/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "5ac6b0aad26815a3483f64876e2f3e39796dec9f4958ec9b19e6bd42ed360910"
+      }
+    },
+    {
+      "id": "cthulhu-confidential",
+      "edition": "Cthulhu Confidential / GUMSHOE One-2-One originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/cthulhu-confidential/ADAPTER.md",
+      "sha256": "32aba64aa093934a606ea749295a405d5baa2273f4c57c091066ba78d607f9eb",
+      "source_metadata": null,
+      "notice": "adapters/cthulhu-confidential/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/cthulhu-confidential/REFERENCES.md",
+        "sha256": "03452d65f4b6c725d74c580c933bb910183e67f75885abde2ede60012e8af8f2",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/cthulhu-confidential/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "aaefab175492a958b9b53dc286a189eb46b1262023e3fbad71fa96d925aff8ed"
+      }
+    },
+    {
+      "id": "broken-compass-2020",
+      "edition": "Broken Compass / Quickstart legacy 2020",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/broken-compass-2020/ADAPTER.md",
+      "sha256": "fc9635a9ce7804c15250914ded073c0850a59eabd5812229541834ce1c572660",
+      "source_metadata": null,
+      "notice": "adapters/broken-compass-2020/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/broken-compass-2020/REFERENCES.md",
+        "sha256": "bbb4547811dc9558e0b4f7029c00f5eea56e1fb20280a35e59ea4a40ade59d2d",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/broken-compass-2020/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "6f7ee17da3cdebdf53b2e23131f718e803d64f0a6070cd917901892f117b106d"
+      }
+    },
+    {
+      "id": "bluebeards-bride",
+      "edition": "La Sposa di Barbablù / edizione base del gioco originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/bluebeards-bride/ADAPTER.md",
+      "sha256": "d340804dcad9bcb043b5f5bd675434b218e3446cbef321a68a39f7067d34d3ba",
+      "source_metadata": null,
+      "notice": "adapters/bluebeards-bride/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/bluebeards-bride/REFERENCES.md",
+        "sha256": "9fc48c78bd4d4ce8f096587a73ee7bf782e04566e911d9aea3287013b987087d",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/bluebeards-bride/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "d53e8ab97713461e2b8bf17197c9ad58aa67685d79629b378e9f2aff52cbdf13"
+      }
+    },
+    {
+      "id": "spire-core",
+      "edition": "Spire / The City Must Fall core",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/spire-core/ADAPTER.md",
+      "sha256": "d12c4c08b3f75aca3e6e993471f6c5e336983c897a37562ca335c3e75a0b2f7a",
+      "source_metadata": null,
+      "notice": "adapters/spire-core/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/spire-core/REFERENCES.md",
+        "sha256": "3415e19b62b50b234cb0c462205f77cb320f91b49cf628cd7b7cfb87340b5529",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/spire-core/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "2523e7f0e3a5ba53cf12b4428319f2ecd36811e9db47367af319492d3eac8a90"
+      }
+    },
+    {
+      "id": "one-ring-2e",
+      "edition": "L’Unico Anello / seconda edizione",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/one-ring-2e/ADAPTER.md",
+      "sha256": "34373c1132607638dace2b13b1be7210eab84efc962578021810c1d29bb936c1",
+      "source_metadata": null,
+      "notice": "adapters/one-ring-2e/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/one-ring-2e/REFERENCES.md",
+        "sha256": "a9a3bdd2c7264717a0a3e4d8208d2482be8bee0d4a00a96ba68501ae61bb217e",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/one-ring-2e/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "8550738bbc681cd5bc00d1880efbf5cd39cf2324094ce3c96d51011b05cb85c2"
+      }
+    },
+    {
+      "id": "dolmenwood",
+      "edition": "Dolmenwood / core, edizione da confermare al tavolo",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/dolmenwood/ADAPTER.md",
+      "sha256": "793e0cb9d89fb3b88ffeef5b2939a2f2b240e74174387a74f5f5474b8412669b",
+      "source_metadata": null,
+      "notice": "adapters/dolmenwood/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/dolmenwood/REFERENCES.md",
+        "sha256": "8dbf35779e1d8034b5a511a880c81eb401cc3898388c7c6ab60a26392e6a0ad6",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/dolmenwood/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "50e456d55d2cfd14271384a1dc934deb4d56eebb283af5a924bfb1abdd73dfd6"
+      }
+    },
+    {
+      "id": "end-of-the-world-ffg",
+      "edition": "The End of the World / linea FFG/Edge",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/end-of-the-world-ffg/ADAPTER.md",
+      "sha256": "8b29572d88942e6bf93255de66099f1d65f1fd740c03d81a35d882ac0a1c6e22",
+      "source_metadata": null,
+      "notice": "adapters/end-of-the-world-ffg/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/end-of-the-world-ffg/REFERENCES.md",
+        "sha256": "6a3b8ec4aa1a827d1f11eeb4b462aae0f70afa322fb98a6a0854023552e622fc",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/end-of-the-world-ffg/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "4646a52623d87b1189a89b4ccd41b4c833a95328c2151fc4465e940488cba0dd"
+      }
+    },
+    {
+      "id": "vaesen-2020",
+      "edition": "Vaesen / core 2020",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/vaesen-2020/ADAPTER.md",
+      "sha256": "7aff7bc9dc90865f5f3c18582c11257d0f3ed846585654d8002cdea83dfbd0d5",
+      "source_metadata": null,
+      "notice": "adapters/vaesen-2020/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/vaesen-2020/REFERENCES.md",
+        "sha256": "aa104ce98dc0ef085ec679d3d5c546f9e83235a8909ae5b40e3eb5c373926fb1",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/vaesen-2020/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "db205e75cd1c6e8d80424acc5bc0b7a26069d469c4871067bbb934030dfb6918"
+      }
+    },
+    {
+      "id": "wilderfeast-qs14",
+      "edition": "Wilderfeast / Quickstart 1.4",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/wilderfeast-qs14/ADAPTER.md",
+      "sha256": "576f2367b8ff0b0fd791e2afe1f8eb421701f030059501caabe531029e36ddb0",
+      "source_metadata": null,
+      "notice": "adapters/wilderfeast-qs14/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/wilderfeast-qs14/REFERENCES.md",
+        "sha256": "9fc5d6b60c3e070ed98bfc91bda2b647c3f823be85028c39d388d75839c31366",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/wilderfeast-qs14/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "33c9266e82bea456bdb3baa813dedf31522116d6030490a83e101469a47c0c64"
+      }
+    },
+    {
+      "id": "heart-core",
+      "edition": "Heart: The City Beneath / core originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/heart-core/ADAPTER.md",
+      "sha256": "18af4297ae7158f20669feb808a5c5701c23660081d218e9f4f4fbd29ce442cf",
+      "source_metadata": null,
+      "notice": "adapters/heart-core/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/heart-core/REFERENCES.md",
+        "sha256": "8015c838499185a505623ccb6fef7f191180a766c08d9674b831d60d206ece11",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/heart-core/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "20e6f2837629c8b02af4043a85c552c0851ee9d80b0fa8efe263a1fee8f28ea8"
+      }
+    },
+    {
+      "id": "nobi-nobi-thriller-en",
+      "edition": "Nobi Nobi Thriller / regolamento in inglese",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/nobi-nobi-thriller-en/ADAPTER.md",
+      "sha256": "3d5408449a033f50fb7620782a5f0836f2b27bf234b5e4c28eefe0b79a42208a",
+      "source_metadata": null,
+      "notice": "adapters/nobi-nobi-thriller-en/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/nobi-nobi-thriller-en/REFERENCES.md",
+        "sha256": "39b9fd12b692234e1a0f9ab14622ee985403efdb765ca8bafc42f1ae7de11e88",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/nobi-nobi-thriller-en/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "c90ad14c9d7aa8d248d211621f50be992f966b4930b788d682d81da833afa690"
+      }
+    },
+    {
+      "id": "cowboy-bebop-quickstart",
+      "edition": "Cowboy Bebop / Quickstart originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/cowboy-bebop-quickstart/ADAPTER.md",
+      "sha256": "a797c781fc81f903fe24e181ecc2a0c242f47d7cfa7f4d698563a4f5588b9e39",
+      "source_metadata": null,
+      "notice": "adapters/cowboy-bebop-quickstart/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/cowboy-bebop-quickstart/REFERENCES.md",
+        "sha256": "7660b12f0eb3d195931a5520ebddac90b86874b3803a318f2cf21bd2a5dc063c",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/cowboy-bebop-quickstart/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "8d8635b701dca1a7b17c41f0876629490113647a4e9828b8ab30998f7076b562"
+      }
+    },
+    {
+      "id": "brindlewood-bay-short",
+      "edition": "Brindlewood Bay / regolamento breve in inglese",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/brindlewood-bay-short/ADAPTER.md",
+      "sha256": "3bfef448c093bd082f4febb7b3d19c1d5eeac0fadcc8c6cdc799564b5d800050",
+      "source_metadata": null,
+      "notice": "adapters/brindlewood-bay-short/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/brindlewood-bay-short/REFERENCES.md",
+        "sha256": "e29b275423f41ae19d88764abe8569f0fbc763a26e9d5b380eaf91641122aa17",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/brindlewood-bay-short/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "d6d8d9f07f8616884d9910600d05e721c7bcc630de6c98a591b2657978669459"
+      }
+    },
+    {
+      "id": "lovecraftesque-1e",
+      "edition": "Lovecraftesque / prima edizione",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/lovecraftesque-1e/ADAPTER.md",
+      "sha256": "2b74b364835fc8e76441a65915a26d9c48c34383b3199eb8bc8b1c7fe352cfdf",
+      "source_metadata": null,
+      "notice": "adapters/lovecraftesque-1e/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/lovecraftesque-1e/REFERENCES.md",
+        "sha256": "ac10b409515ea8ab90fff5afae6127aaa75cecc953fdc7334aad6fe52e319cf2",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/lovecraftesque-1e/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "62f419faee41252b1e03748cc88fbad627d8a84e2023d1448d174e2c03df7a72"
+      }
+    },
+    {
+      "id": "wanderhome",
+      "edition": "Wanderhome / core originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/wanderhome/ADAPTER.md",
+      "sha256": "532c6b486feab1ea820160a9a1fa16c8aefc1b9c638e3deec18fe2bb0f116abb",
+      "source_metadata": null,
+      "notice": "adapters/wanderhome/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/wanderhome/REFERENCES.md",
+        "sha256": "610ff9a27c92d39f0a7fbe07c2a50b04623546952fdba00eb96c2f4944ff17eb",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/wanderhome/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "906cb1033c767f62c02e187209eaad76f1a00eb55324bd1fb0945913147ef915"
+      }
+    },
+    {
+      "id": "household-2e",
+      "edition": "Household / seconda edizione Fortune System",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/household-2e/ADAPTER.md",
+      "sha256": "3d23f1b5124e7ccb9c4f9da665cd5479405e8c15aaa4f18aacbd5ee17dcc947e",
+      "source_metadata": null,
+      "notice": "adapters/household-2e/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/household-2e/REFERENCES.md",
+        "sha256": "85e2bf1e3ba6e0ec1bf8081706ed97bfc209cd9712e654b0181d19823f74e9cb",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/household-2e/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "08fd70125d6191cd2e188359de9e2344dc85dd85c247d0f557b80361719c7b87"
+      }
+    },
+    {
+      "id": "wfrp4",
+      "edition": "Warhammer Fantasy Roleplay / quarta edizione",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/wfrp4/ADAPTER.md",
+      "sha256": "0f6a580e32873bdb8865ea33494bc9c1c6cd97a152e5f7ba311b35d06bab1500",
+      "source_metadata": null,
+      "notice": "adapters/wfrp4/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/wfrp4/REFERENCES.md",
+        "sha256": "d8b9c8be690841fe0e8f5a8171352ea2a72038b807337abbde887e592f7e26e4",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/wfrp4/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "e645a973f486f755c3e589d01203cddf53fe88319bc2fe7c95c44066a4b91506"
+      }
+    },
+    {
+      "id": "dark-heresy2e",
+      "edition": "Dark Heresy / seconda edizione FFG 2014",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/dark-heresy2e/ADAPTER.md",
+      "sha256": "9c5a1c14bfd693eb6a2f1b37013d526cc088390c2792a6bb9e8b1e7a19018290",
+      "source_metadata": null,
+      "notice": "adapters/dark-heresy2e/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/dark-heresy2e/REFERENCES.md",
+        "sha256": "e21b2de80d1f47eb9c48b7b9a2aa40dea3d7e12da95d402fdc2b33c373b28acd",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/dark-heresy2e/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "2c516f1b568e86b8ff7b96ec4b365da8b277c6a8c583595d09ca0baec86adfd0"
+      }
+    },
+    {
+      "id": "wrath-glory-2020",
+      "edition": "Wrath & Glory / revisione Cubicle 7 2020",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/wrath-glory-2020/ADAPTER.md",
+      "sha256": "e3f4f8d9363175f7d3c26816e5c81d83f52cfdb5e510d6e47bd88fcc54a816b9",
+      "source_metadata": null,
+      "notice": "adapters/wrath-glory-2020/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/wrath-glory-2020/REFERENCES.md",
+        "sha256": "60e13bade8a1ba7db0e701fd2916e4ee5efd123e74af0e9db72d9257efd9dd5e",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/wrath-glory-2020/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "28cf87f2ec5851d6e1f88046b876cb976eb35a6302affb0fa6f709e56bc78c24"
+      }
+    },
+    {
+      "id": "imperium-maledictum-2023",
+      "edition": "Imperium Maledictum / core 2023",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/imperium-maledictum-2023/ADAPTER.md",
+      "sha256": "3509f52431a08eb430b524f521e474d9c607d389cf2ae030c2bb78979e34e3a4",
+      "source_metadata": null,
+      "notice": "adapters/imperium-maledictum-2023/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/imperium-maledictum-2023/REFERENCES.md",
+        "sha256": "ded269f3ff8662418ee1e32d2db65c1f4fdf764b8560cecb38601d3a0e8db225",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/imperium-maledictum-2023/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "6af37e9ec837d3b7772cf5bdf89a5d65ca9b3392308842bbd6e5f7f44eb1bffc"
+      }
+    },
+    {
+      "id": "shadowdark",
+      "edition": "Shadowdark / core originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/shadowdark/ADAPTER.md",
+      "sha256": "b51caf6787cb13b254b42bd7d03898debd2f7be2bc635e0d051509e139b03e87",
+      "source_metadata": null,
+      "notice": "adapters/shadowdark/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/shadowdark/REFERENCES.md",
+        "sha256": "5686818c7501f570db2a2c3260d6544cb92735f6244d183fb6aaa46e8d7d4096",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/shadowdark/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "adf54f5cb6a1ee249397c35dce87fa6667d3cc9b162cc2328942bfd31109fa02"
+      }
+    },
+    {
+      "id": "root-rpg",
+      "edition": "Root: The Roleplaying Game / core originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/root-rpg/ADAPTER.md",
+      "sha256": "c2b2d09a3a6da02c805dfb7727327355f3521a9d94ee30df9eb9adec07ed61c8",
+      "source_metadata": null,
+      "notice": "adapters/root-rpg/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/root-rpg/REFERENCES.md",
+        "sha256": "34d283bb52ab6cfeff5b255de4d5e507ea9124970400aa38c155fafab4b32638",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/root-rpg/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "c31e53a7131635e48dd0e134f07f334042a0a77aed95fdda5a9299fd4cebabd9"
+      }
+    },
+    {
+      "id": "non-cedere-al-sonno-2006",
+      "edition": "Non cedere al sonno / Don't Rest Your Head core EN 2006",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/non-cedere-al-sonno-2006/ADAPTER.md",
+      "sha256": "f9cc616c35272831464043aba77b3e250936227c20bedc1c61487d99e9f42ded",
+      "source_metadata": null,
+      "notice": "adapters/non-cedere-al-sonno-2006/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/non-cedere-al-sonno-2006/REFERENCES.md",
+        "sha256": "dffde866216b14fa193246cd3f4428fc15e229650d42df3648b17e02578a569a",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/non-cedere-al-sonno-2006/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "0c3ed66ed1490b86c468fe60de43e0d74bce728398ad6148fe482182796c982a"
+      }
+    },
+    {
+      "id": "star-wars-ffg",
+      "edition": "Star Wars FFG / linee EotE/AoR/FaD, selezione esplicita",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/star-wars-ffg/ADAPTER.md",
+      "sha256": "9258ce5b2244c6b848018234a134ab915265239ca8fd7078da8ad3df4f0f7d7a",
+      "source_metadata": null,
+      "notice": "adapters/star-wars-ffg/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/star-wars-ffg/REFERENCES.md",
+        "sha256": "282fe4f3efc0bbdea060672dad5997f3229582cb17f33bc948cba8ff9379dbe1",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/star-wars-ffg/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "3309c6f93b2c8057ec84a35c2a4a40f8e345746b42dec069627258752fc89363"
+      }
+    },
+    {
+      "id": "ronin",
+      "edition": "Rōnin / Bare Bones / core 2024 su conferma",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/ronin/ADAPTER.md",
+      "sha256": "98800aee33cad3d28c366df46dc8ff0c08d9bceedbf066d8fd93b148ca68a3ce",
+      "source_metadata": null,
+      "notice": "adapters/ronin/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/ronin/REFERENCES.md",
+        "sha256": "a75391381c4fa3c79a5243e4c071c3526755e225df3d88456836a7e3cce722ae",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/ronin/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "a88c36fb7f0ea5e7220681ebc54e7fe57e851fca7152ff31eb74faf9bbaed2dd"
+      }
+    },
+    {
+      "id": "vampiri-v5",
+      "edition": "Vampiri: The Masquerade / quinta edizione V5",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/vampiri-v5/ADAPTER.md",
+      "sha256": "960388eb81c7c936a7b152190f6d2607d92e4082d378e31c9a3265b0510816df",
+      "source_metadata": null,
+      "notice": "adapters/vampiri-v5/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/vampiri-v5/REFERENCES.md",
+        "sha256": "6276e24468abd3ddc4ff97c08da4bea21b86dfc17df355167fbb7d7bb0e38c8d",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/vampiri-v5/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "d4ebdcb0cd6ede87adb5f3ef79d949e793b46ed990bd1cf34bfbdfae4cb293d1"
+      }
+    },
+    {
+      "id": "hunter-h5",
+      "edition": "Hunter: The Reckoning / quinta edizione 2022",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/hunter-h5/ADAPTER.md",
+      "sha256": "6f000e2258f40624d204e89636a18a01f626edb168ed4c1aa11688d26d07ff11",
+      "source_metadata": null,
+      "notice": "adapters/hunter-h5/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/hunter-h5/REFERENCES.md",
+        "sha256": "c451332a4d5501d828987c7b22e20e10d40c905ffe5f3b4e7a7fc02379a8e5bf",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/hunter-h5/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "290f59283945f19c15033535398a5b5e61bf9ed161062db45cf14e06233cd534"
+      }
+    },
+    {
+      "id": "werewolf-w5",
+      "edition": "Werewolf: The Apocalypse / quinta edizione W5",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/werewolf-w5/ADAPTER.md",
+      "sha256": "a3f3425092c076466a2b8dec62cb9f95f8850af681782a7e56f9f98519574ce3",
+      "source_metadata": null,
+      "notice": "adapters/werewolf-w5/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/werewolf-w5/REFERENCES.md",
+        "sha256": "8408e2b26dbcfbe19670299d1ccfffccc34c86e08bff1843e27f6e08f56de5f8",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/werewolf-w5/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "e4fb3e2c0325d8dc31208a636002cd9203fb7d55f9d2728f393610a85ccb4572"
+      }
+    },
+    {
+      "id": "green-oaks-2022",
+      "edition": "Green Oaks / base Briscola / Super Tombola solo su scelta",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/green-oaks-2022/ADAPTER.md",
+      "sha256": "4729546309fdabcdb43eec90a1b6f63c22fc7c0e4694b72910397e7435ccfda5",
+      "source_metadata": null,
+      "notice": "adapters/green-oaks-2022/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/green-oaks-2022/REFERENCES.md",
+        "sha256": "26362de6cd53ed40ad135cac641c4fe2cac5ad268ea457b267ba71d548b2651d",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/green-oaks-2022/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "5913ca2e0f2ad6424ded7807c09d63ef82871002dc01604dfc73c5c55592444f"
+      }
+    },
+    {
+      "id": "fabula-ultima",
+      "edition": "Fabula Ultima / core IT 1.4 / EN 1.1, scelta esplicita",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/fabula-ultima/ADAPTER.md",
+      "sha256": "8112771a69d40f0582d9e4934ac601cd05485601ce840d5deadcce46735e0a81",
+      "source_metadata": null,
+      "notice": "adapters/fabula-ultima/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/fabula-ultima/REFERENCES.md",
+        "sha256": "81b2ce8316ac498fec56c8e321152812d491208da47eb6c97c0cc1c882dd150f",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/fabula-ultima/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "ddf01f0cc1307769a507bb599a058caf8e47f45739d489a9d3566852e431caf3"
+      }
+    },
+    {
+      "id": "dragonbane",
+      "edition": "Dragonbane / core originale",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/dragonbane/ADAPTER.md",
+      "sha256": "bca4eaff46c850d9322ce97a36e7e4ac59d582e01f83cf9258604babac6ab60b",
+      "source_metadata": null,
+      "notice": "adapters/dragonbane/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/dragonbane/REFERENCES.md",
+        "sha256": "3db8e1d7d1a7929b895882665b1c28ea65c6169f8a9157911963bed7ce6b3054",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/dragonbane/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "55649031dbf136b1fcf5b21e7317e81fe7f1b319ce768aa62395359bf4baf28b"
+      }
+    },
+    {
+      "id": "troika",
+      "edition": "Troika! / core, versione da confermare",
+      "mode": "INDIPENDENTE_ASSISTITO",
+      "path": "adapters/troika/ADAPTER.md",
+      "sha256": "0aca513307d27643c699e1ec4771f966ffd38aa22a1d8d95fb54ededb2f9f854",
+      "source_metadata": null,
+      "notice": "adapters/troika/NOTICE.md",
+      "review": "scoped assistance; no autonomous RAW claim",
+      "bibliography": {
+        "path": "adapters/troika/REFERENCES.md",
+        "sha256": "d3db45d279f844a398a7e3ac68cc35de3d7d877d47428e7228b6eb36b5f3f7ce",
+        "scope": "identification_and_requested_reading_only"
+      },
+      "quickstart": {
+        "path": "adapters/troika/QUICKSTART.md",
+        "mode": "assist",
+        "sha256": "d1d8edcf6bb0e75428e1a8158e6fb055b4c4b8dcad9b4fc589e000cad9aa3e0f"
+      }
     }
-  ]
+  ],
+  "generic_calculators": {
+    "gumshoe-one-2-one": {
+      "path": "library/calculators/gumshoe-one-2-one/calculator.py",
+      "sha256": "8bb4155f527b6a621ad080c76e67b0af2f521518d3dbc457c67da9340b5cc751",
+      "notice": "library/calculators/gumshoe-one-2-one/LICENSE-NOTICE.md",
+      "notice_sha256": "9918c54ef1be33c65d34cd1ec66a03d552b5a0895f8e1d62f6e5617bc6b46a45",
+      "scope": "generic_only"
+    }
+  },
+  "setting_guides": {
+    "eberron": {
+      "path": "library/settings/EBERRON.md",
+      "sha256": "fb36964f8aa4403a7cd8c6e8a293415f43dae2aaf2c94013db15fc943f58bbb6"
+    },
+    "journey-to-ragnarok": {
+      "path": "library/settings/JOURNEY-TO-RAGNAROK.md",
+      "sha256": "647db72d471200e7aa4af9f3368a61f8a091aff82ecb677ff4820b7564d96a93"
+    },
+    "brancalonia": {
+      "path": "adapters/brancalonia-5e2014/GASTROCOMICHE-CRAFT.md",
+      "sha256": "ceef936aaf51916a446d970501da28972280fd1ac5011f8b75e6a2d0e8081fc5"
+    }
+  }
 }

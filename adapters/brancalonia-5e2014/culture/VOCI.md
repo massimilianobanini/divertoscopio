@@ -348,3 +348,6 @@ Ispirazioni: Carlo Vanzina, satira dei consumi, prestigio e aspirazioni in vacan
 | C63-34 | La dedica al diplomato | Brano originale, destinatario consenziente, nessuna reazione imposta. |
 | C63-35 | La gara dei balli | Diversi stili e preferenze; regole o ruling prima di competere. |
 | C63-36 | Il maestro di cerimonie | L’interlocutore può ottenere la notizia essenziale senza ascoltare tutta la presentazione. |
+
+## Detti originali legati alla situazione
+Tre esempi di invenzione del Divertoscopio, non proverbi popolari attestati: «Chi promette la cena conti prima le sedie» (oste che teme un sovraccarico); «Il debito ha memoria anche quando il debitore dorme» (creditore che sollecita una scadenza); «Non si pesa la pioggia con il grembiule» (artigiano che propone una precauzione). Usa una sola espressione quando chiarisce davvero l'interesse o il rischio conoscibile; alterna parlato diretto, silenzio e linguaggio figurato. Non inventare autenticità dialettale e non costringere il PG a capire o approvare la metafora.

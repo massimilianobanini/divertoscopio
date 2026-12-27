@@ -10,7 +10,7 @@
 | Zero crediti proprietari | Sì: nessun credito/limite di azioni Divertoscopio; limiti ChatGPT separati | No: quota/crediti per definizione | Non garantito | Generalmente sì | Non garantito | Dipende dal servizio |
 | Gratis, senza abbonamenti del prodotto | Sì: nessun acquisto Divertoscopio | Gratuità spesso limitata | Non garantito | Spesso gratuito; AI separata | Non garantito | Piano gratuito variabile |
 | Fedeltà ai regolamenti scelti | Adapter per sistemi/edizioni originali, con verifica ancora parziale | Non garantita | Dipende dal sistema | Non garantita | Non garantita | Non garantita |
-| D&D 2014, D&D 2024, Daggerheart e altri regolamenti | 33 percorsi registrati, incluse modalità assistite, fisiche, facilitazione e alternative; livelli e limiti distinti nel registro SYSTEM-SUPPORT | Non garantito | Non garantito | Non garantito | Non garantito | Non predefinito |
+| D&D 2014, D&D 2024, Daggerheart e altri regolamenti | 77 percorsi registrati, inclusi ausili assistiti, incluse modalità assistite, fisiche, facilitazione e alternative; livelli e limiti distinti nel registro SYSTEM-SUPPORT | Non garantito | Non garantito | Non garantito | Non garantito | Non predefinito |
 | Divertimento oltre il regolamento | Core Fun-First agnostico, senza sostituire le regole | Non garantito | Non garantito | Non garantito | Non garantito | Non predefinito |
 | Giocatori + Master umani | Percorsi separati, supporto Master in fase di test | Non garantito | Non garantito | Non garantito | Non garantito | Possibile da impostare |
 | Progettato nativamente per l'Italia | Sì: linguaggio, target e percorso pensati in italiano | Non garantito | Non garantito | Non garantito | Non garantito | Multilingua generica |

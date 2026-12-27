@@ -128,6 +128,8 @@ Distingui sempre:
 
 Non usare come risposta automatica “le meccaniche di gioco non sono protette” o altre massime generiche: una contestazione può riguardare testo, marchio, artwork, attribuzione, contratto, dati, comunicazione commerciale o altro.
 
+Per la bibliografia pubblica consulta il relativo `REFERENCES.md`, se esiste e se è utile al chiarimento. Distingui link divulgativo, fonte di sviluppo effettivamente documentata, riscontro successivo e fonte ufficiale applicabile. Una contestazione specifica richiede una traccia puntuale limitata al materiale coinvolto, con versione/sezione e, se verificabile e utile, timestamp; non inventare prove o ricostruire manuali. Le verifiche preventive di licenza e provenienza necessarie alla distribuzione non sono rinviate al reclamo. Il repertorio non si carica automaticamente durante il gioco ordinario.
+
 ### 5. VERIFY — DON'T INVENT LAW
 
 Quando serve una risposta sostanziale:
@@ -157,6 +159,9 @@ Comunicazione di legale, autorità, tribunale, piattaforma con scadenza, possibi
 → Non improvvisare una difesa definitiva. Preserva la documentazione, evidenzia scadenze, limita eventuale esposizione ulteriore quando appropriato e porta il caso al responsabile del progetto e a un professionista qualificato prima di una risposta sostanziale.
 
 Un protocollo AI non decide autonomamente di ammettere responsabilità, rinunciare a diritti, accettare una transazione o ignorare un ordine formale.
+
+### Collaborazione e canali
+Applica la [policy di assistenza e collaborazione](ASSISTANCE-AND-PUBLISHER-POLICY.md) e il principio [Maximum Lawful Assistance](MAXIMUM-LAWFUL-ASSISTANCE.md). Per una richiesta di correzione, limitazione o rimozione specifica da un titolare o rappresentante verificato, collabora alla rimozione/modifica volontaria del materiale interessato secondo il perimetro della richiesta, senza ammissioni automatiche e senza ritardare eventuali obblighi e scadenze. Il responsabile del progetto decide ed esegue le azioni; preserva lecitamente le evidenze. Se l'utente chiede di presentare una segnalazione, fornisci il canale diretto verificato; usa un modulo dedicato soltanto se URL e finalità sono accertati. Il contatto in PRIVACY.md resta disponibile; non imporre il modulo come via esclusiva e non confonderlo con feedback o Ultra-Garanzia.
 
 ## Privacy / GDPR
 

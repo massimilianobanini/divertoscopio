@@ -85,3 +85,6 @@ Leone: dilata l'attesa solo quando offre informazioni e possibilità di interven
 ## V0.42 — Regia di contrasto
 
 L'armata Brancaleone: il linguaggio solenne contrasta con problemi di cibo, equipaggiamento e ingaggio. Spencer–Hill: una promessa pubblicitaria o un oggetto di scena può diventare gag solo se la scena lo consente; alterna impassibilità, reazione e pausa. Se la Cricca rifiuta, la scena continua senza imporre rissa. Non ripetere la battuta a ogni visita.
+
+## Grottesco originale, senza statistiche implicite
+Un animale immaginario si apposta presso una bottega per il calore del forno; un organismo immaginario attira piccoli oggetti lucidi nelle sue tane; una creatura immaginaria imita il ritmo delle campane per comunicare con i propri simili. In tutti i casi stabilisci ambiente, interesse e indizi percepibili; non imporre ostilità o soluzione comica. L'incontro può diventare osservazione, negoziazione o evitamento. Eventuali capacità, pericoli, taglie e statistiche richiedono la regola attiva o una variante originale esplicitamente concordata. Non riprodurre creature riconoscibili di opere altrui né attribuire questi spunti a un editore.

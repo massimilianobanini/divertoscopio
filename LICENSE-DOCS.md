@@ -49,3 +49,12 @@ I materiali provenienti dal **Daggerheart System Reference Document 2.0** e gli 
 La licenza CC BY 4.0 del Divertoscopio riguarda i contenuti originali del progetto, nei limiti dei diritti effettivamente disponibili, e non sostituisce le condizioni applicabili ai materiali di terzi.
 
 Per fonti e condizioni di utilizzo consulta [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
+
+## Calcolatori locali
+I calcolatori facoltativi nelle sottocartelle `adapters/*/math/` o `library/calculators/` sono separati dal Core; le attribuzioni e le licenze locali del materiale adattato prevalgono sulla licenza generale. Consultare le singole `LICENSE-NOTICE.md`. Nessun asset o manuale è incluso.
+
+I nomi dei giochi e dei titolari, le denominazioni commerciali, i marchi e gli altri elementi riservati di terzi citati per identificazione non sono concessi sotto CC BY o MIT. La licenza MIT generale non rilicenzia materiale adattato soggetto a CC BY-SA, ORC o altre condizioni locali. Non dedurre diritti sui prodotti commerciali dalla disponibilità dei calcolatori.
+
+## Perimetri specifici ShareAlike e ORC
+- [Ars Magica](adapters/ars-magica-5e-standard/math/LICENSE-NOTICE.md): CC BY-SA 4.0 per il materiale adattato e i contributi soggetti a ShareAlike.
+- [Breathless 2e](adapters/breathless-2e/math/LICENSE-NOTICE.md) e [Pathfinder 2e Remaster](adapters/pathfinder-2e-remaster/math/LICENSE-NOTICE.md): ORC per le rispettive porzioni pertinenti secondo la definizione di Work; le licenze generali non limitano i diritti ORC. La separazione fisica non determina da sola l’ambito giuridico.

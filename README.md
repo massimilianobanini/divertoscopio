@@ -22,6 +22,8 @@ Il Divertoscopio è un laboratorio pubblico e iterativo per ridurre la distanza 
 
 **Nessun credito da acquistare e nessun costo per turno imposto dal Divertoscopio.** Non vendiamo token, pacchetti di mosse o abbonamenti al progetto: puoi giocare o chiedere aiuto come Master senza un contatore di crediti Divertoscopio. **Si applicano comunque i piani e i limiti di ChatGPT** (modelli, strumenti e lunghezza delle conversazioni): non promettiamo sessioni infinite né prive di interruzioni. Per campagne lunghe usa i [checkpoint e le istruzioni di ripresa](COME-OTTENERE-IL-MASSIMO.md), la cui affidabilità resta in test; dettagli nei [limiti attuali](KNOWN-LIMITATIONS.md).
 
+Il nostro principio è il [massimo aiuto lecito](MAXIMUM-LAWFUL-ASSISTANCE.md), con [collaborazione con autori ed editori](ASSISTANCE-AND-PUBLISHER-POLICY.md) e perimetri distinti per sistema ed edizione. Queste pagine sono consultabili su richiesta, senza passaggi obbligatori in più per iniziare.
+
 ### Se vuoi giocare
 
 Puoi iniziare anche se non hai un Master o un gruppo disponibile. Puoi scrivere, per esempio:
@@ -89,7 +91,7 @@ La matrice pubblica corrente è in **[SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md)**, u
 
 **Confidence convenzionale di supporto: non è una probabilità di divertimento, una misura della copertura integrale o una garanzia di correttezza di ogni ruling.**
 
-Quando scegli un sistema, il Divertoscopio mostra una sola nota breve con livello convenzionale e modalità (85% D&D 2014, 65% altri percorsi registrati; per l'overlay Family & Mixed Age vale il sistema base); per sistemi o edizioni fuori registro non inventa un numero. Il livello di una route assistita/alternativa non certifica gioco autonomo o RAW.
+Quando scegli un sistema, il Divertoscopio mostra una sola nota breve con livello convenzionale e modalità (85% D&D 2014, 65% altri percorsi storici valutati; nuovi profili di assistenza NON VALUTATO; per l'overlay Family & Mixed Age vale il sistema base); per sistemi o edizioni fuori registro non inventa un numero. Il livello di una route assistita/alternativa non certifica gioco autonomo o RAW.
 
 Per giocare, puoi scrivere per esempio:
 
@@ -259,7 +261,7 @@ Il Divertoscopio è stato ideato e sviluppato da **Massimiliano Banini** a parti
 
 ## Licenze
 
-- Software e script originali pubblicati: MIT, vedi [`LICENSE`](LICENSE).
+- Software e script originali pubblicati: MIT, salvo condizioni locali dei componenti adattati; vedi [`LICENSE`](LICENSE) e [`LICENSE-DOCS.md`](LICENSE-DOCS.md).
 - Documentazione, procedure e prompt originali pubblici: CC BY 4.0, vedi [`LICENSE-DOCS.md`](LICENSE-DOCS.md).
 - Materiali di terzi: vedi [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md). Le parti derivate dal Daggerheart SRD 2.0 restano soggette alla DPCGL 2.0.
 - Nome, brand e segni distintivi non sono concessi come marchi dalle licenze sopra.

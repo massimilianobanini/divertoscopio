@@ -10,3 +10,9 @@ Tre lettere attribuiscono il medesimo oggetto a proprietari diversi; una registr
 
 ## Applicazione
 Usa le suggestioni come strumenti di tono e costruzione di scene, non come canone o regole. Crea nomi, luoghi, relazioni e dialoghi originali; evita imitazioni letterali, citazioni estese e riproduzioni di scene. Non sovrascrivere il contesto scelto dal tavolo.
+
+## Riferimenti facoltativi per la regia
+- Narrativa di H. P. Lovecraft: limite della conoscenza, scala dell'ignoto, conflitto fra testimonianze; non usare pregiudizi dell'autore come tratto obbligatorio della fiction.
+- True Detective (prima stagione): conflitto fra piste, istituzioni e investigatori, solo per toni/epoche compatibili.
+- Chinatown e Il mistero del falco: noir, ambiguità dei mandanti e costi sociali dell'indagine, se richiesti; non tutti i misteri richiedono noir.
+Seme originale: gli orari di consegna di tre colli risultano incompatibili con i registri del deposito. Il gruppo può controllare turni, ricevute o testimonianze, e una discrepanza non rivela automaticamente una causa soprannaturale. Evita la copia di trame, dialoghi o personaggi; SAN, prove e conseguenze seguono soltanto fonti pertinenti all'edizione attiva.

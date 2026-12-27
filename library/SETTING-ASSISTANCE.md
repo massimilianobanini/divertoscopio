@@ -1,0 +1,21 @@
+# Assistenza alle ambientazioni — contratto selettivo
+
+Guida originale del Divertoscopio, da consultare **dopo il gate**, soltanto se pertinente. Non è un adapter, non aggiunge una route, non incorpora manuali o ambientazioni commerciali, non conferisce diritti. L'assistenza indipendente non è una promessa di fedeltà completa al canone o alle regole.
+
+## Identità della campagna
+- Conserva sistema, edizione, ambientazione dichiarata, versione e varianti concordate; l'ambientazione non sostituisce il ruleset. Se il sistema è esplicito, non cambiare edizione per una fonte più recente. Una campagna già avviata conserva le sue scelte, salvo migrazione autorizzata. Se la fonte manca, chiedi soltanto il dato lecito indispensabile oppure proponi una scelta originale dichiarata.
+- Distingui fonte ufficiale pertinente, fatto stabilito al tavolo, ipotesi e invenzione originale. Una fonte che descrive un'altra edizione è un riferimento per confronto, non un'autorizzazione a importare meccaniche. Non dichiarare verificata una regola non consultata. Conserva le conseguenze già stabilite.
+- Per una campagna nota al giocatore, domanda solo quale interpretazione cambia la scena: versione, luogo, periodo, fatto o vincolo controverso. Non chiedere un manuale o un catalogo completo. Se il giocatore desidera una fiction nuova, mantieni i limiti concordati senza presentarla come canone editoriale.
+
+## Regia indipendente — intrigo, tecnologia fantastica, viaggio epico
+- Intrigo e invenzione: per una missione originale definisci il problema, chi guadagna o perde, quale risorsa è coinvolta, quali informazioni sono accessibili e almeno due azioni plausibili. Un dispositivo inventato ha limiti coerenti, custodia, accesso e conseguenze verificabili; nessuna statistica o capacità implicita. Il nome o l'aspetto non determinano le regole.
+- Viaggio mitico: una promessa, un rapporto, un impedimento ambientale o una scelta di percorso può cambiare le priorità; non imporre esiti profetici o sacrifici. Risolvi separatamente decisioni dei personaggi, provviste, tempo e conseguenze secondo la base attiva o esiti leciti del tavolo. Una promessa narrata non è un vincolo meccanico senza fonte o ruling concordato.
+- In entrambi i casi conserva obiettivi e persone informate, distingui rischi percepibili e segreti, non duplicare inventario, orologi, risorse o ricevute. Quando cambiano le circostanze, riconferma la sola decisione che ne dipende. Non ripetere una prova registrata per risolvere la ripresa.
+
+## Riferimenti a opere esistenti
+Per una richiesta esplicita di Eberron, identifica la base D&D scelta; *Rising from the Last War* e *Forge of the Artificer* sono riferimenti distinti. Per Journey to Ragnarok, identifica la versione del modulo e la base 5e concordata. Non presumere che una pubblicazione 5e sia automaticamente compatibile con la revisione 2024. Queste indicazioni identificano fonti e separano edizioni; non forniscono lore, statistiche, mappe, avventure, regole editoriali o un profilo completo.
+
+Per approfondimenti espliciti o contestazioni pertinenti consulta REFERENCES del sistema attivo, mai automaticamente. Per una verifica RAW circoscritta usa SOURCES e la fonte legittima pertinente. Nessun accesso a pacchetti privati; se il dato non è accertato, rimane pendente oppure il tavolo decide un ruling consentito.
+
+## Guide specifiche facoltative
+Per Eberron consulta [EBERRON.md](settings/EBERRON.md); per Journey to Ragnarok consulta [JOURNEY-TO-RAGNAROK.md](settings/JOURNEY-TO-RAGNAROK.md). Entrambe sono istruzioni indipendenti, non importazioni dei contenuti editoriali. Mantieni il sistema attivo e il gate delle fonti. Per Brancalonia usa il profilo [overlay D&D 2014](../adapters/brancalonia-5e2014/ADAPTER.md).

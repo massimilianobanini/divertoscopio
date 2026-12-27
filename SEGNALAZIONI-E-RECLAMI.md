@@ -9,3 +9,5 @@ Prendiamo seriamente ogni segnalazione e, quando necessario, correggiamo, modifi
 Il tuo contributo ci aiuta a costruire un’esperienza di gioco migliore, nel rispetto di tutti.
 
 Questa pagina è consultabile su richiesta e non viene mostrata automaticamente durante il gioco. Restano ferme le attribuzioni obbligatorie previste dalle licenze dei materiali utilizzati.
+
+Per richieste di chiarimento, modifica, limitazione o rimozione di materiali consulta anche la [policy di collaborazione con autori ed editori](ASSISTANCE-AND-PUBLISHER-POLICY.md). Per comunicazioni formali è disponibile il contatto diretto nell'[informativa privacy](PRIVACY.md). Le segnalazioni sui diritti sono distinte dalle richieste di Ultra-Garanzia; non è obbligatorio passare per un modulo.

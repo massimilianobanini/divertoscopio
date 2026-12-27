@@ -28,3 +28,6 @@ Nel checkpoint già esistente annota solo quanto serve: regione/luogo, analogia 
 4. Test di agency: non narrare azioni, tiri o esiti non scelti; almeno una via credibile non violenta quando la situazione lo permette. Non imporre una lista chiusa di opzioni.
 5. Test di fonti: separa canon, analogia italiana, tradizione attestata, invenzione della campagna e voce non verificata. Se la fonte manca non fingere lookup; lascia il dettaglio indeterminato.
 6. Test di costo: nessun cambiamento alle regole D&D ordinarie per ottenere una gag. Niente secondo stato, niente ripetizione del bootstrap. Una frase di colore può bastare in un turno di combattimento; non rallentare la prossima scelta.
+
+## Comicità situazionale e ritorno alla scelta
+Prima di inserire una gag verifica tono concordato, urgenza, posta e voce del PNG. In una scena di pericolo già risoluzione pendente, non interrompere il momento decisionale per aggiungere una battuta. Un detto originale può anticipare l'interesse di chi parla, ma non rende vera una diceria. Se un cambio di forma, cibo, oggetto o precauzione ha effetti materiali, rispetta le capacità verificate e la fonte dell'adapter. Evita che la stessa gag ritorni senza una nuova funzione o una conseguenza già stabilita. La comicità non obbliga a perdere dignità, successo o controllo del personaggio.

@@ -43,7 +43,7 @@ Le descrizioni indicano il carattere del gioco, non la sua qualità assoluta. Le
 | [Draw Steel](adapters/draw-steel/QUICKSTART.md) | Combattimenti eroici in cui le posizioni e le capacità dei compagni contano molto. | Aiuto al tavolo |
 | [Call of Cthulhu (7ª edizione)](adapters/call-of-cthulhu-7e/QUICKSTART.md) | Indaga su misteri inquietanti: conoscere la verità può avere un prezzo per la tua salute e lucidità. | Dipende dalle regole disponibili |
 | [Sine Requie](adapters/sine-requie/QUICKSTART.md) | Sopravvivi in una storia alternativa dominata dai morti e da società oppressive. | Dipende dalle regole disponibili |
-| [MÖRK BORG](adapters/mork-borg/QUICKSTART.md) | Cerca di sopravvivere in un mondo cupo prossimo alla rovina, senza contare su un eroe invincibile. | Gioco in prova |
+| [MÖRK BORG](adapters/mork-borg/QUICKSTART.md) | Dark fantasy apocalittico: assistenza al gioco scelto dal tavolo, non un regolamento autonomo. | Assistenza indipendente |
 | [The Yellow King](adapters/yellow-king-rpg/QUICKSTART.md) | Indaga su misteri in cui la realtà stessa può diventare inquietante e incerta. | Gioco in prova |
 | [Dread](adapters/dread-tower/QUICKSTART.md) | La tensione cresce mentre i partecipanti estraggono blocchetti da una torre reale. | Aiuto al tavolo |
 | [Ten Candles](adapters/ten-candles/QUICKSTART.md) | Racconta insieme una tragedia horror: il finale tragico è parte della premessa. | Aiuto al tavolo |
@@ -64,7 +64,54 @@ Le descrizioni indicano il carattere del gioco, non la sua qualità assoluta. Le
 | [Tattica eroica](adapters/tattica-eroica/QUICKSTART.md) | Gioco originale del Divertoscopio per decisioni tattiche e collaborazione eroica. | Gioco in prova |
 | [Avventura pulp con dadi esplosivi](adapters/avventura-pulp-esplosiva/QUICKSTART.md) | Gioco originale per azione avventurosa e colpi di scena in generi diversi. | Gioco in prova |
 | [Passione e tradimenti](adapters/passione-e-tradimenti/QUICKSTART.md) | Gioco originale per storie di relazioni, ambizioni e segreti. | Gioco in prova |
+| [Everyone Is John](adapters/everyone-is-john-2002/QUICKSTART.md) | Commedia competitiva e controllo condiviso | Aiuto al tavolo |
+| [Ars Magica](adapters/ars-magica-5e-standard/QUICKSTART.md) | Magia, alleanze e progetti di lungo periodo | Aiuto al tavolo |
+| [Breathless](adapters/breathless-2e/QUICKSTART.md) | Sopravvivenza sotto pressione | Aiuto al tavolo |
+| [The Wildsea](adapters/wildsea-basic-2023/QUICKSTART.md) | Esplorazione, equipaggio e navigazione fantastica | Aiuto al tavolo |
+| [City of Mist](adapters/city-of-mist-original/QUICKSTART.md) | Noir soprannaturale e identità | Aiuto al tavolo |
+| [Pokérole](adapters/pokerole-2e/QUICKSTART.md) | Avventura, legami e familiarità con il mondo di gioco | Aiuto al tavolo |
+| [Mythic Game Master Emulator](adapters/mythic-gme-2e/QUICKSTART.md) | Oracoli e continuità del gioco in solo | Aiuto al tavolo |
+| [Ryuutama](adapters/ryuutama-en/QUICKSTART.md) | Viaggio, natura e meraviglia | Aiuto al tavolo |
+| [Cryptid Creeks](adapters/cryptid-creeks-2024/QUICKSTART.md) | Mistero, comunità e horror accogliente | Aiuto al tavolo |
+| [Critical Sanctuary](adapters/critical-sanctuary-en/QUICKSTART.md) | Avventura fantasy episodica al tavolo | Aiuto al tavolo |
+| [Fate of Cthulhu](adapters/fate-of-cthulhu/QUICKSTART.md) | Horror, tempo e conseguenze | Aiuto al tavolo |
+| [Pathfinder](adapters/pathfinder-2e-remaster/QUICKSTART.md) | Fantasy tattico e scelte di squadra | Aiuto al tavolo |
+| [Cthulhu Confidential](adapters/cthulhu-confidential/QUICKSTART.md) | Indagine horror per investigatore e Master | Aiuto al tavolo |
+| [Broken Compass](adapters/broken-compass-2020/QUICKSTART.md) | Azione pulp, tesori e spedizioni | Aiuto al tavolo |
+| [La Sposa di Barbablù](adapters/bluebeards-bride/QUICKSTART.md) | Horror psicologico e autorità narrativa condivisa | Aiuto al tavolo |
+| [Spire](adapters/spire-core/QUICKSTART.md) | Intrigo politico e conflitto sociale | Aiuto al tavolo |
+| [L’Unico Anello](adapters/one-ring-2e/QUICKSTART.md) | Viaggi, amicizia e avventura mitica | Aiuto al tavolo |
+| [Dolmenwood](adapters/dolmenwood/QUICKSTART.md) | Esplorazione fiabesca e frontiera | Aiuto al tavolo |
+| [The End of the World](adapters/end-of-the-world-ffg/QUICKSTART.md) | Sopravvivenza e crisi contemporanee | Aiuto al tavolo |
+| [Vaesen](adapters/vaesen-2020/QUICKSTART.md) | Folklore e indagine | Aiuto al tavolo |
+| [Wilderfeast](adapters/wilderfeast-qs14/QUICKSTART.md) | Caccia, cucina e ambiente | Aiuto al tavolo |
+| [Heart: The City Beneath](adapters/heart-core/QUICKSTART.md) | Horror ed esplorazione sotterranea | Aiuto al tavolo |
+| [Nobi Nobi Thriller](adapters/nobi-nobi-thriller-en/QUICKSTART.md) | Orrore leggero e narrazione a rotazione | Aiuto al tavolo |
+| [Cowboy Bebop](adapters/cowboy-bebop-quickstart/QUICKSTART.md) | Avventura spaziale, musica e taglie | Aiuto al tavolo |
+| [Brindlewood Bay](adapters/brindlewood-bay-short/QUICKSTART.md) | Mistero corale e vita di comunità | Aiuto al tavolo |
+| [Lovecraftesque](adapters/lovecraftesque-1e/QUICKSTART.md) | Orrore lento e narrazione condivisa | Aiuto al tavolo |
+| [Wanderhome](adapters/wanderhome/QUICKSTART.md) | Viaggio, relazioni e racconto contemplativo | Aiuto al tavolo |
+| [Household](adapters/household-2e/QUICKSTART.md) | Piccola scala, intrighi e fiaba | Aiuto al tavolo |
+| [Warhammer Fantasy Roleplay](adapters/wfrp4/QUICKSTART.md) | Fantasy cupo, indagine e sopravvivenza | Aiuto al tavolo |
+| [Dark Heresy](adapters/dark-heresy2e/QUICKSTART.md) | Indagine inquisitoriale e pericolo | Aiuto al tavolo |
+| [Wrath & Glory](adapters/wrath-glory-2020/QUICKSTART.md) | Azione di squadra e pressione | Aiuto al tavolo |
+| [Imperium Maledictum](adapters/imperium-maledictum-2023/QUICKSTART.md) | Indagini, incarichi e relazioni di potere | Aiuto al tavolo |
+| [Shadowdark](adapters/shadowdark/QUICKSTART.md) | Esplorazione old-school e risorse | Aiuto al tavolo |
+| [Root: The Roleplaying Game](adapters/root-rpg/QUICKSTART.md) | Avventura, fazioni e conflitto | Aiuto al tavolo |
+| [Non cedere al sonno](adapters/non-cedere-al-sonno-2006/QUICKSTART.md) | Horror onirico e pressione | Aiuto al tavolo |
+| [Star Wars FFG](adapters/star-wars-ffg/QUICKSTART.md) | Avventura spaziale e squadra | Aiuto al tavolo |
+| [Rōnin](adapters/ronin/QUICKSTART.md) | Samurai, pericolo e peregrinazione | Aiuto al tavolo |
+| [Vampiri: The Masquerade](adapters/vampiri-v5/QUICKSTART.md) | Intrighi, identità e horror personale | Aiuto al tavolo |
+| [Hunter: The Reckoning](adapters/hunter-h5/QUICKSTART.md) | Indagine e minaccia soprannaturale | Aiuto al tavolo |
+| [Werewolf: The Apocalypse](adapters/werewolf-w5/QUICKSTART.md) | Relazioni, conflitto ed ecologia | Aiuto al tavolo |
+| [Green Oaks](adapters/green-oaks-2022/QUICKSTART.md) | Commedia demenziale e imprevisti | Aiuto al tavolo |
+| [Fabula Ultima](adapters/fabula-ultima/QUICKSTART.md) | Fantasy corale in stile JRPG | Aiuto al tavolo |
+| [Dragonbane](adapters/dragonbane/QUICKSTART.md) | Fantasy, esplorazione e gruppo | Aiuto al tavolo |
+| [Troika!](adapters/troika/QUICKSTART.md) | Viaggi surreali e incontri bizzarri | Aiuto al tavolo |
 
 La Leggenda dei Cinque Anelli, Dungeonslayers e Lex Arcana vanno distinti per edizione; i due Dungeonslayers non sono intercambiabili. Family & Mixed Age è un aiuto per gruppi di età diverse, non un altro gioco: si aggiunge solo se serve e dopo aver scelto il gioco. Un tema simile non significa regole simili: non confondere ambientazione e tipo di esperienza. Non usare classifiche di età, complessità o pericolo inventate.
 
 Se il gioco non è qui, scrivi nome ed edizione. Il Divertoscopio può valutare come aiutarti, senza fingere di conoscere regole mancanti o inventare una percentuale. Per creare un gioco nuovo, resta disponibile la voce Master «Voglio creare il mio GDR». Consulta [Catalogo GDR](CATALOGO-GDR.md) e [registro di supporto](SYSTEM-SUPPORT.md) per i limiti e le fonti.
+
+## Se vuoi che scelga il Divertoscopio
+Puoi dire «scegli tu il sistema» o «sistema casuale» e descrivere l'avventura che desideri, anche in una frase. La scelta sarà orientata alle tue preferenze, tra i percorsi effettivamente disponibili e compatibili con la modalità di gioco. Se invece vuoi solo confrontare i giochi, ti proponiamo al massimo 2–3 alternative pertinenti. Un sistema indicato esplicitamente non viene sostituito. Vedi il [contratto quickstart](SYSTEM-QUICKSTARTS.md) e i [livelli di supporto](SYSTEM-SUPPORT.md).

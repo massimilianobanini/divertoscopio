@@ -70,3 +70,14 @@ Il repository pubblico non ripubblica testo di manuali commerciali, avventure, s
 
 Divertoscopio è un progetto indipendente e non è un prodotto ufficiale, approvato o sponsorizzato da Wizards of the Coast.
 
+## Nuovi profili indipendenti
+Le attribuzioni e le condizioni specifiche sono collegate in [ADAPTER-NOTICES.md](ADAPTER-NOTICES.md). Il riferimento nominativo non è una concessione. Everyone Is John 2002: sintesi attribuita a Michael Sullivan, CC BY 4.0; [notice locale](adapters/everyone-is-john-2002/NOTICE.md).
+
+## Calcolatori circoscritti
+- [ars-magica-5e-standard](adapters/ars-magica-5e-standard/math/LICENSE-NOTICE.md): notice locale del materiale adattato.
+- [breathless-2e](adapters/breathless-2e/math/LICENSE-NOTICE.md): notice locale del materiale adattato.
+- [everyone-is-john-2002](adapters/everyone-is-john-2002/math/LICENSE-NOTICE.md): notice locale del materiale adattato.
+- [wildsea-basic-2023](adapters/wildsea-basic-2023/math/LICENSE-NOTICE.md): notice locale del materiale adattato.
+- [fate-of-cthulhu](adapters/fate-of-cthulhu/math/LICENSE-NOTICE.md): notice locale del materiale adattato.
+- [pathfinder-2e-remaster](adapters/pathfinder-2e-remaster/math/LICENSE-NOTICE.md): notice locale del materiale adattato.
+- [GUMSHOE One-2-One, calcolatore generico](library/calculators/gumshoe-one-2-one/LICENSE-NOTICE.md): notice locale del materiale adattato; separato dai titoli commerciali.

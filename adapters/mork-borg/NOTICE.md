@@ -1,8 +1,7 @@
-# Licenza e attribuzioni — candidato
-Riferimento ufficiale: https://morkborg.com/content/ (MÖRK BORG Third Party License). Le procedure di questo adapter sono originali e riutilizzano meccaniche e regole; non includono immagini, logo ufficiale, PDF, avventure, testo narrativo del manuale o materiali dei supplementi. Nessun endorsement. Le condizioni dei materiali di terzi prevalgono sulla licenza generale del Divertoscopio. Prima di pubblicare riportare le dichiarazioni richieste anche sulla pagina promozionale/storefront e in THIRD-PARTY-NOTICES.md. Verifica finale di attribuzioni e licenze necessaria, non parere legale.
+# Attribuzione e perimetro di assistenza — MÖRK BORG
 
-Divertoscopio is an independent production by Massimiliano Banini and is not affiliated with Ockult Örtmästare Games or Stockholm Kartell. It is published under the MÖRK BORG Third Party License.
+MÖRK BORG è il nome del gioco dei rispettivi titolari, Ockult Örtmästare Games e Stockholm Kartell. Il Divertoscopio è un progetto indipendente, non affiliato, approvato o sponsorizzato da loro. Il nome identifica il gioco del tavolo, non un nuovo prodotto ufficiale o una dichiarazione di licenza generale.
 
-MÖRK BORG is copyright Ockult Örtmästare Games and Stockholm Kartell.
+Il precedente profilo riportava una dichiarazione di pubblicazione sotto la MÖRK BORG Third Party License. In questa revisione il supporto è circoscritto all'assistenza indipendente: il profilo non distribuisce procedure specifiche basate su quella licenza e non dichiara che i termini storici o correnti autorizzino il formato del Divertoscopio. Non si presume retroattività né conservazione automatica dei diritti. La cronologia pubblica originaria è consultabile nel [commit del 2 dicembre 2026](https://github.com/massimilianobanini/divertoscopio/commit/4f9ae75564abd16d68fac6b1aee4a51d5730f89a); la cronologia non dimostra l'applicabilità della licenza. Non attribuire a questa nota un effetto retroattivo.
 
-MÖRK BORG is ©2019 Ockult Örtmästare Games and Stockholm Kartell.
+Fonti editoriali: [licenza](https://morkborg.com/license/) e [pagina contenuti](https://morkborg.com/content/). Per eventuali chiarimenti, correzioni o richieste di rimozione: [policy di collaborazione](../../ASSISTANCE-AND-PUBLISHER-POLICY.md), [segnalazioni](../../SEGNALAZIONI-E-RECLAMI.md). Nessun materiale editoriale o logo è incorporato in questa nota. Non è un'attestazione di conformità.

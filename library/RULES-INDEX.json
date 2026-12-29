@@ -19,7 +19,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/5e-srd51/REFERENCES.md",
-        "sha256": "2a8430bd93083c06ab0edfe11a5a940e56806084aaefe382619f2bc0c9740ef5",
+        "sha256": "3892831e80906044346518a76d9c06859dec642417dd420134a5b41a254c8540",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -44,7 +44,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/5e-srd521/REFERENCES.md",
-        "sha256": "468ef2559214f0265d761337996fe4c807ce769cda32289cf6daf904a82b4c6f",
+        "sha256": "e3ba88292b0504152e6f2bdff65522a85cf6f2b65ca7d3baf145d9a9f03395ea",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -70,7 +70,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/dh-srd20/REFERENCES.md",
-        "sha256": "df54365bc37250512417cb9e7d793b739a2272a2091bf54de92f555c551c206e",
+        "sha256": "2d1e54581505d85e7b445efa66e7f6af2b1a11788728946ae310636f3699eae9",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -94,7 +94,7 @@
       },
       "bibliography": {
         "path": "adapters/blades-in-the-dark/REFERENCES.md",
-        "sha256": "a45687462240e18e8b297843bb7687e5aa7dc0b4af3e3278e210ee1df664c2dc",
+        "sha256": "fb00c216b77e10abb22843a8b0fb95af050dc2ef29c96b8da2e8c75be60fb406",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -114,7 +114,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/mork-borg/REFERENCES.md",
-        "sha256": "e90238a71d166ad908a7da696768b556f3290ba42d3fbaedea6d3ac1a3808d25",
+        "sha256": "c9948adeb0df833d31624f71fa3fcff81cdddace5e3bf8f370725c6ff5ef99e8",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -134,7 +134,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/mausritter/REFERENCES.md",
-        "sha256": "5e2dc191e95ad046731ecd08ab0f87a31551d2f2613eb43d164c23d41c421538",
+        "sha256": "9c4c58c35933cdd5841acbf5c14e4bfa1e390dcbcaa9b13f08fe143819739c98",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -154,7 +154,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/dungeonslayers-35/REFERENCES.md",
-        "sha256": "04417a81217df56cbf404d12ac9772f64db65a0b8743db20802c3f759977ba32",
+        "sha256": "b2ebc3e249cb8002c0241bad3f83d10773b5f41fa8d1e3379216558ebc92cf0c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -174,7 +174,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/dungeonslayers-4/REFERENCES.md",
-        "sha256": "20b134c058f6a7b3f1c0d81c8151d9989378bf394a1705e2062b89433f085241",
+        "sha256": "b2ebc3e249cb8002c0241bad3f83d10773b5f41fa8d1e3379216558ebc92cf0c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -194,7 +194,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/not-the-end/REFERENCES.md",
-        "sha256": "db957eb3260ab81db5b45bbccf10d2cedeef8fe2f02797191fe72a1914a434c5",
+        "sha256": "5beed55463e4a76ad4ca61a6041511efa0dd8304ba9d47eb14e88bcd1e49e5c1",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -214,7 +214,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/brancalonia-5e2014/REFERENCES.md",
-        "sha256": "fed49603f83dd051c2db9cf4a0e4fbf24cca6f9764622f38e8edfd9872cb05da",
+        "sha256": "3cbe7d564535eb792cc8b21ebd4de30893aec1f157640b240fe8d1c14611768b",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -234,7 +234,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/four-against-darkness/REFERENCES.md",
-        "sha256": "eb9cae4a224bc811558a3de800e1ececbf43f9dd0c9be67ca9bdcad44c05f5a7",
+        "sha256": "647d31216f9976e22a65ef4a219671339afd606c46f0413b1d2b6bc9c2945b5b",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -254,7 +254,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/dread-tower/REFERENCES.md",
-        "sha256": "82d590b02872d7d7bde5ec72b015a48f89c7e2ef845be2db51cbf6a98d3efc5c",
+        "sha256": "9957c174cb158399e7a230a0446a5b889fd87e30b03bdbc1bb80ae982a04202d",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -274,7 +274,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/ten-candles/REFERENCES.md",
-        "sha256": "52e493c13d577ecb17ecebd17600d88d1b7420ea71bf240dd78f5afadb857492",
+        "sha256": "18e450ed457ab93902d2d5b6d81259353dbead308181c9051f7d2b4f7739c1e3",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -294,7 +294,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/sine-requie/REFERENCES.md",
-        "sha256": "02b69657dd145e23db1997e16a5a14c12f611e6999be525877fb43afaf80f085",
+        "sha256": "7f37b79d37062928e5e73bab813a6ebc87e5194ee8ef0e0e725f8079c89995bc",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -314,7 +314,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/lex-arcana/REFERENCES.md",
-        "sha256": "70160177c8067617becaf0f05b75715f3a92661006f71635f652c4dc90de17b3",
+        "sha256": "81820b929559313294d0961bd0d181f75d9f09fc731481d2e9b736db7d8735b8",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -334,7 +334,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/l5r-5e-2018/REFERENCES.md",
-        "sha256": "bd9eb0e514cde0ed00aaab92f91312232e3e220459845a3a9395f8b124ef91b9",
+        "sha256": "78d59fc80afe2b2088dec819c863a61f239d8800785e37b4e6579cc9a88a4a8d",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -354,7 +354,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/fiasco-classic/REFERENCES.md",
-        "sha256": "9c15e09503eeb2b4a30efc3c8de311037332debdbe6fa5c80213988b5e0f9d88",
+        "sha256": "ca412ecd0ebb6139d8339cd22aad773bb80a63df75ba4cc4723e018721fceb93",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -374,7 +374,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/kids-on-bikes-1e/REFERENCES.md",
-        "sha256": "af27a25693b72a3c1ae076761c6217e325d54cb461ba0c8579d9c266f11a4739",
+        "sha256": "fa1e616cd82ecc27317e9c98bdef188918b789046d02d27fcb54dbe87b4878c8",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -394,7 +394,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/kids-on-brooms-2020/REFERENCES.md",
-        "sha256": "d1590b335ea825b11c9d855317b302d88d854d0b72a383b41f07069718725882",
+        "sha256": "fa1e616cd82ecc27317e9c98bdef188918b789046d02d27fcb54dbe87b4878c8",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -414,7 +414,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/teens-in-space-2019/REFERENCES.md",
-        "sha256": "3c8065912ef795861992534a9ffdbc0f3c36c92ed8402ef78a9ed0f3e49dd8b4",
+        "sha256": "b2cdba5b0e0263d6db0174d91f7ae122245089c7738a12631961038f818a858c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -434,7 +434,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/alice-is-missing-2020/REFERENCES.md",
-        "sha256": "d679769e06f97e51a5c9bf36562eda8eadcc53e22f30b5b6339b3a884f3ef318",
+        "sha256": "3fa378b79efbaed6c4ce9f2d072647f4c0c88430a1704af3fe277854ee8757b0",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -454,7 +454,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/symbaroum-original/REFERENCES.md",
-        "sha256": "f18d8a5dd7556f9eaa5df066fbed267bccf45704c8452c63cede8519b23e7599",
+        "sha256": "a04fce01fdc2f2e0d930eea4545234f72738530d0627359482e81769dd26ed67",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -474,7 +474,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/numenera/REFERENCES.md",
-        "sha256": "24a1be739b1d5050cb64f995b26662448fe3d2f20d2fb24e3ef1f3e5dbc43e69",
+        "sha256": "b8b9451512156d8e22b2c8fae140fccf70ba7112bbc9bde95cde9f381143e334",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -494,7 +494,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/yellow-king-rpg/REFERENCES.md",
-        "sha256": "19e40763e01b791bd7ffdff1b027b746fc8a4c0b828e5912330c6367b95f70f6",
+        "sha256": "891f91ae6b72e93bce48c7c17c25899750db3e725dcfed9c78f350974eeac8a5",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -514,7 +514,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/7th-sea-2e/REFERENCES.md",
-        "sha256": "8c46d3c19f8f2dc9d51196e5e0e84295a6d48579f10709f913a491c2af31f0e7",
+        "sha256": "20716dc403d9a69e600b12e419a6e723936f8bcc5e5d49baf6c48db498b7f380",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -534,7 +534,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/call-of-cthulhu-7e/REFERENCES.md",
-        "sha256": "0dfec280b4f926b4154e59d597dba0ea0e735756ee40bef9aaa30d507f2e83f1",
+        "sha256": "126dc51b8c54d8e7177e9136b579ee12c7913f7588d02b7358c6b65e6373116c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -554,7 +554,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/cyberpunk-red/REFERENCES.md",
-        "sha256": "8e89552cce233205503404cda5a47c638a9959086724a35bc05277f0093021fb",
+        "sha256": "67df55710aced7319f8a69d849c32a9397e7a685bcbc627f6371d5adcd2122f0",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -574,7 +574,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/draw-steel/REFERENCES.md",
-        "sha256": "547e36835923d71a84d280d83b0247826c89e0f73cda88d3a4374beb5651aff6",
+        "sha256": "8e249e0598d44b9eae2eac4520f71cd911dc25e6b249627f95c574895301b2f4",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -594,7 +594,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/swade/REFERENCES.md",
-        "sha256": "3d40e25d2353d1703a5451a57cfbb1d118ed047e7cdd79072a7d5516fb9e6e73",
+        "sha256": "ce5cccfd148d93e618741bb2a33ce9dc9384cc0dd1fad76dd31fd96d9fecb7a9",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -614,7 +614,7 @@
       "review": "existing repository metadata; external source not independently revalidated",
       "bibliography": {
         "path": "adapters/pasion-de-las-pasiones-quickstart/REFERENCES.md",
-        "sha256": "837927559e0f520ffa324d534014e153d6e1bb0fa88e0a131e988a431c20e498",
+        "sha256": "f9787cd10c9355ca5a17a33aa64c98b248e29f0f0a14d58775a0bf78dfb1dc2b",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -688,7 +688,7 @@
       "edition": "Everyone Is John / originale 2002",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/everyone-is-john-2002/ADAPTER.md",
-      "sha256": "5130f37dda8b7d509029a11981a84295b34ff3b3be4378f90da2c82dc2998a2c",
+      "sha256": "7bea7b6f37560c3034ed2830558326eb3b0d2d27d616a3c6e73c69ae2baddd88",
       "source_metadata": {
         "source": "https://overlycommonname.github.io/john.html",
         "version": "2002",
@@ -705,7 +705,7 @@
       },
       "bibliography": {
         "path": "adapters/everyone-is-john-2002/REFERENCES.md",
-        "sha256": "7d1a512a091844bdde316a9dd55644de07a0efca6152c1f19e02de4d7200f3a6",
+        "sha256": "ab28fa189bc0802058524b6b0af20e152eca8c89662573fd0c799edf5a7e1899",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -719,7 +719,7 @@
       "edition": "Ars Magica / 5e standard",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/ars-magica-5e-standard/ADAPTER.md",
-      "sha256": "71c39015bb78b80ce943712ac2011a85b3e5bbfc21cf60be731378bea6202a9b",
+      "sha256": "635ac8ebe39082d48e7993f680caa28b1bc13006e249926449b468a7498b8253",
       "source_metadata": null,
       "notice": "adapters/ars-magica-5e-standard/NOTICE.md",
       "review": "scoped assistance; no autonomous RAW claim",
@@ -731,7 +731,7 @@
       },
       "bibliography": {
         "path": "adapters/ars-magica-5e-standard/REFERENCES.md",
-        "sha256": "6673b937b3731d954c69464a9558e7f510cf94f539a6b8a722dd54e9aaa9e4e0",
+        "sha256": "7b98f098d1490957d995dbcc2ba347389e650b7e884f298fed7763d548d2e0b2",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -757,7 +757,7 @@
       },
       "bibliography": {
         "path": "adapters/breathless-2e/REFERENCES.md",
-        "sha256": "ce08d02e90cf6b9d67afaee99e072f1fb7264faa081000f17ea57e3aa4eea5a2",
+        "sha256": "5e295a81ef98cd113c3823f5b4a06d48d9490bcb8307791b289f00cec48a52ad",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -783,7 +783,7 @@
       },
       "bibliography": {
         "path": "adapters/wildsea-basic-2023/REFERENCES.md",
-        "sha256": "b33e9bf2b1484893a7651db6a5afe20ad24661c8fc28eabbe2de90fe2c9c56b4",
+        "sha256": "a2e236760cbb51228d3a83608f3ea57051ba007b37fdb1a9abf10081962fa08d",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -803,7 +803,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/city-of-mist-original/REFERENCES.md",
-        "sha256": "e43e6b24c2a5296ed0d59182344b6e305a6b172e104a4b91212fca3793def2c4",
+        "sha256": "462ef317268c796831965560d890d6c579c08068cd95d5628eab556d9e3277fd",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -823,7 +823,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/pokerole-2e/REFERENCES.md",
-        "sha256": "d590c3def7b48292c3049330bec801480f1bcd34df9d2a44f71479a280cf48a6",
+        "sha256": "8e00eec34d3bee310147281cbb8117a7558633be6bf60d1d53dd4c181a3d3300",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -843,7 +843,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/mythic-gme-2e/REFERENCES.md",
-        "sha256": "d96977614377dc186527b8bc3140dca626c224460f8f96c760e68c6aa884ddde",
+        "sha256": "dcfe7b6407e493aac5e50bca71b8029ee348f8539a3a50eee149965ae2cf3e68",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -863,7 +863,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/ryuutama-en/REFERENCES.md",
-        "sha256": "a49f10831bac8e20b8e6403e40bca2227bb4dbba6396ff5d18d1260308e9c36c",
+        "sha256": "0dd66f1b48bedb44674ecf957bf19afb397b9a3578cfaf00d66c5e5662201429",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -877,13 +877,13 @@
       "edition": "Cryptid Creeks / 2024",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/cryptid-creeks-2024/ADAPTER.md",
-      "sha256": "66f55c90efb58c7427b1e3e876d89193c000253b1118436d7944c64057e945dd",
+      "sha256": "65cd369181464528e0834906ae8d3be60cfd53ab7ee68e363fb62301644844f6",
       "source_metadata": null,
       "notice": "adapters/cryptid-creeks-2024/NOTICE.md",
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/cryptid-creeks-2024/REFERENCES.md",
-        "sha256": "e0b8b731fb95f0cbcdddcef6a6205bac3d28a8ab609a87f1f635b3f951bb3a91",
+        "sha256": "1929792db4c0c809f761d743accb9ccf9ece0bf9f8e7af031595c906d5862154",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -903,7 +903,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/critical-sanctuary-en/REFERENCES.md",
-        "sha256": "62dece41466c6164814fbf6fea1bce47ca1b13e1fe446b2c124905cf10b3ae17",
+        "sha256": "8d6c131a4ccb939737cd40d72468ba64da930f98c46587ebf6b127b6b37d21d6",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -929,7 +929,7 @@
       },
       "bibliography": {
         "path": "adapters/fate-of-cthulhu/REFERENCES.md",
-        "sha256": "90173baf8ecd28c424a75b06eb7ca0467e7350533f3ba10fdae3cd7e92441b7d",
+        "sha256": "57abe715cd28c4b4d97a8a5d2e854c3448aef997f92254e65c2958bbb7a3a97c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -955,7 +955,7 @@
       },
       "bibliography": {
         "path": "adapters/pathfinder-2e-remaster/REFERENCES.md",
-        "sha256": "48aea2b76719edbbaa839d51bd0cb08b6efeed509e035a939a110c8580fdc8bf",
+        "sha256": "72516f37a9b08dbe91f6559e17aff724434e6367b18b2c57ef2da95e7edd1b00",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -975,7 +975,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/cthulhu-confidential/REFERENCES.md",
-        "sha256": "03452d65f4b6c725d74c580c933bb910183e67f75885abde2ede60012e8af8f2",
+        "sha256": "8e7d2efe7ff7bb69df72489827000bd7acc549cbdaf623964c0b532b9253ec2f",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -995,7 +995,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/broken-compass-2020/REFERENCES.md",
-        "sha256": "bbb4547811dc9558e0b4f7029c00f5eea56e1fb20280a35e59ea4a40ade59d2d",
+        "sha256": "3dca2e5b8b5a1ce5a5b4924078170078e28e9fe011e490525ac287e6164e1f41",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1015,7 +1015,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/bluebeards-bride/REFERENCES.md",
-        "sha256": "9fc48c78bd4d4ce8f096587a73ee7bf782e04566e911d9aea3287013b987087d",
+        "sha256": "05d1dfe6374104e0ddd1abd2dd584aa603b3f3abaf7c56741259ab6dd3de8064",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1035,7 +1035,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/spire-core/REFERENCES.md",
-        "sha256": "3415e19b62b50b234cb0c462205f77cb320f91b49cf628cd7b7cfb87340b5529",
+        "sha256": "49d3d5040f1e4ed7734c2e8a6b8ec76c1789d532174f206fbb3ce94130245064",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1055,7 +1055,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/one-ring-2e/REFERENCES.md",
-        "sha256": "a9a3bdd2c7264717a0a3e4d8208d2482be8bee0d4a00a96ba68501ae61bb217e",
+        "sha256": "d40e4ced0bb499acb5b373b9cfcffc1d333cdb6e5263f6a65b5949cbca8ea3cd",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1075,7 +1075,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/dolmenwood/REFERENCES.md",
-        "sha256": "8dbf35779e1d8034b5a511a880c81eb401cc3898388c7c6ab60a26392e6a0ad6",
+        "sha256": "24461d7b60c31485543a0171f70edd812711d289534be1d9f9e368a37c7ad3e3",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1089,13 +1089,13 @@
       "edition": "The End of the World / linea FFG/Edge",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/end-of-the-world-ffg/ADAPTER.md",
-      "sha256": "8b29572d88942e6bf93255de66099f1d65f1fd740c03d81a35d882ac0a1c6e22",
+      "sha256": "fbeb20c1a275083376d144bf238273a5abc6a3e5aa267994905779cb5845a733",
       "source_metadata": null,
       "notice": "adapters/end-of-the-world-ffg/NOTICE.md",
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/end-of-the-world-ffg/REFERENCES.md",
-        "sha256": "6a3b8ec4aa1a827d1f11eeb4b462aae0f70afa322fb98a6a0854023552e622fc",
+        "sha256": "f7e145c9dd95017303d8e22d9f3e81f6d93a1c0584f8d56eaeb8f9f6134e90cd",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1115,7 +1115,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/vaesen-2020/REFERENCES.md",
-        "sha256": "aa104ce98dc0ef085ec679d3d5c546f9e83235a8909ae5b40e3eb5c373926fb1",
+        "sha256": "82b15dc4916bf6c07c0a028f64d485024d627ca4340761516797ea0fab01dcbf",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1135,7 +1135,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/wilderfeast-qs14/REFERENCES.md",
-        "sha256": "9fc5d6b60c3e070ed98bfc91bda2b647c3f823be85028c39d388d75839c31366",
+        "sha256": "77d310568bd43bb8f6c736b8d92960399908805b0443f3d751f56f85e2e02d0c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1155,7 +1155,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/heart-core/REFERENCES.md",
-        "sha256": "8015c838499185a505623ccb6fef7f191180a766c08d9674b831d60d206ece11",
+        "sha256": "55ab9d39613ca5ba42ede361a58a8c3d493664f5ed25c1f3be3a21310b8f1d75",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1175,7 +1175,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/nobi-nobi-thriller-en/REFERENCES.md",
-        "sha256": "39b9fd12b692234e1a0f9ab14622ee985403efdb765ca8bafc42f1ae7de11e88",
+        "sha256": "eac39fef799f5264abf69ebf43f8f205ac219ba3edbf2b277a260685c374a8d8",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1195,7 +1195,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/cowboy-bebop-quickstart/REFERENCES.md",
-        "sha256": "7660b12f0eb3d195931a5520ebddac90b86874b3803a318f2cf21bd2a5dc063c",
+        "sha256": "7af7767dc25e80f260ae7d678818085e1f6d6a9e9a70de693ae29c8344ec589c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1215,7 +1215,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/brindlewood-bay-short/REFERENCES.md",
-        "sha256": "e29b275423f41ae19d88764abe8569f0fbc763a26e9d5b380eaf91641122aa17",
+        "sha256": "45129dbad5dc26ad68b53b590ed659cf759b3147e93c8256b0db732827999327",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1235,7 +1235,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/lovecraftesque-1e/REFERENCES.md",
-        "sha256": "ac10b409515ea8ab90fff5afae6127aaa75cecc953fdc7334aad6fe52e319cf2",
+        "sha256": "f0192cfb88be1b3bcdb28ececd425d524d6cd2ac67c22db36ac89e975ad62b2d",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1255,7 +1255,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/wanderhome/REFERENCES.md",
-        "sha256": "610ff9a27c92d39f0a7fbe07c2a50b04623546952fdba00eb96c2f4944ff17eb",
+        "sha256": "6e2dc602af38d7cfba5b8efd15ee794a033b05aec7dbffb2ce34743911074d09",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1275,7 +1275,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/household-2e/REFERENCES.md",
-        "sha256": "85e2bf1e3ba6e0ec1bf8081706ed97bfc209cd9712e654b0181d19823f74e9cb",
+        "sha256": "53392736db05ac5227bc5bf95812005c66dab8c96fb820b633aee89418b2456b",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1295,7 +1295,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/wfrp4/REFERENCES.md",
-        "sha256": "d8b9c8be690841fe0e8f5a8171352ea2a72038b807337abbde887e592f7e26e4",
+        "sha256": "6b43b51b01db1087f749349d236ce68f707253c663e33236bdd87f7a6bb39f89",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1315,7 +1315,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/dark-heresy2e/REFERENCES.md",
-        "sha256": "e21b2de80d1f47eb9c48b7b9a2aa40dea3d7e12da95d402fdc2b33c373b28acd",
+        "sha256": "77f44aac4bec553504bedf17c36c95bce39dfe8af5ce91782a2b3d32ed8e9453",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1335,7 +1335,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/wrath-glory-2020/REFERENCES.md",
-        "sha256": "60e13bade8a1ba7db0e701fd2916e4ee5efd123e74af0e9db72d9257efd9dd5e",
+        "sha256": "c53addb8548c8ea93adbec95107119df29fdb978121c96aaca47323bfb5961f1",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1355,7 +1355,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/imperium-maledictum-2023/REFERENCES.md",
-        "sha256": "ded269f3ff8662418ee1e32d2db65c1f4fdf764b8560cecb38601d3a0e8db225",
+        "sha256": "878ef5fb931caa6e3e391d3dda4aed2961d038dbd09756d86a92c1dec5c2e6b1",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1375,7 +1375,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/shadowdark/REFERENCES.md",
-        "sha256": "5686818c7501f570db2a2c3260d6544cb92735f6244d183fb6aaa46e8d7d4096",
+        "sha256": "874d4b9fa14087e13f56ba50f28b78760cedb32f409ad47d231d8d7b342e122a",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1395,7 +1395,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/root-rpg/REFERENCES.md",
-        "sha256": "34d283bb52ab6cfeff5b255de4d5e507ea9124970400aa38c155fafab4b32638",
+        "sha256": "87380b76548ee89b41a60abaccab80ce81779a6f33bc97b48e848b1c32536911",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1415,7 +1415,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/non-cedere-al-sonno-2006/REFERENCES.md",
-        "sha256": "dffde866216b14fa193246cd3f4428fc15e229650d42df3648b17e02578a569a",
+        "sha256": "807853e99593d8480aa19c4669a3f5067d6ca011d15d877cb4794f74aaabfb70",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1435,7 +1435,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/star-wars-ffg/REFERENCES.md",
-        "sha256": "282fe4f3efc0bbdea060672dad5997f3229582cb17f33bc948cba8ff9379dbe1",
+        "sha256": "c37d01338ab1cc8569b20a16d3186c68c35edaee911c1fccfc32c0d36feefd24",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1455,7 +1455,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/ronin/REFERENCES.md",
-        "sha256": "a75391381c4fa3c79a5243e4c071c3526755e225df3d88456836a7e3cce722ae",
+        "sha256": "3eb42f8982a55c08aea1fe290d4a61d07f151d7d8ece72c9d16acbd140a97e74",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1475,7 +1475,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/vampiri-v5/REFERENCES.md",
-        "sha256": "6276e24468abd3ddc4ff97c08da4bea21b86dfc17df355167fbb7d7bb0e38c8d",
+        "sha256": "5b4db584f68635ddd526ab8e7c60e37c0c64aca7f902549b418a6669a271bced",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1495,7 +1495,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/hunter-h5/REFERENCES.md",
-        "sha256": "c451332a4d5501d828987c7b22e20e10d40c905ffe5f3b4e7a7fc02379a8e5bf",
+        "sha256": "1ffac044a38396ac8d83315a040dbe80b360a461e45d7d4595381a0cda7c1fa6",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1515,7 +1515,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/werewolf-w5/REFERENCES.md",
-        "sha256": "8408e2b26dbcfbe19670299d1ccfffccc34c86e08bff1843e27f6e08f56de5f8",
+        "sha256": "e6874b49cbaf2015d216d6f0eb8e80d5763769cf446744b52e02a97616f603b5",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1535,7 +1535,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/green-oaks-2022/REFERENCES.md",
-        "sha256": "26362de6cd53ed40ad135cac641c4fe2cac5ad268ea457b267ba71d548b2651d",
+        "sha256": "b802704aa35b74c45e6c452214501a2a808cfdc1c9a2619f5ef6054222c9cc0c",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1555,7 +1555,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/fabula-ultima/REFERENCES.md",
-        "sha256": "81b2ce8316ac498fec56c8e321152812d491208da47eb6c97c0cc1c882dd150f",
+        "sha256": "d8a6b2057f7a2adb7715ce5de53df1fe12d65c1762642ef0309a04e436e0361b",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1575,7 +1575,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/dragonbane/REFERENCES.md",
-        "sha256": "3db8e1d7d1a7929b895882665b1c28ea65c6169f8a9157911963bed7ce6b3054",
+        "sha256": "65745c503977bde2d19bc523b29d1ae47e1b2e6cf6f918dcd192ce56a1d9be44",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1595,7 +1595,7 @@
       "review": "scoped assistance; no autonomous RAW claim",
       "bibliography": {
         "path": "adapters/troika/REFERENCES.md",
-        "sha256": "d3db45d279f844a398a7e3ac68cc35de3d7d877d47428e7228b6eb36b5f3f7ce",
+        "sha256": "02007a8f0d6440eb070d41aff15c528eca173b23aa92f0e3a045b1063edab5d5",
         "scope": "identification_and_requested_reading_only"
       },
       "quickstart": {
@@ -1617,11 +1617,11 @@
   "setting_guides": {
     "eberron": {
       "path": "library/settings/EBERRON.md",
-      "sha256": "fb36964f8aa4403a7cd8c6e8a293415f43dae2aaf2c94013db15fc943f58bbb6"
+      "sha256": "6b51f65f2602117640a09a71ec0f5c32634c896ec338e34561a708b6b923f096"
     },
     "journey-to-ragnarok": {
       "path": "library/settings/JOURNEY-TO-RAGNAROK.md",
-      "sha256": "647db72d471200e7aa4af9f3368a61f8a091aff82ecb677ff4820b7564d96a93"
+      "sha256": "96a8938e11121ee5a094ab4cb70e7acc5d80d69a388e8996bf616ba471b8d12e"
     },
     "brancalonia": {
       "path": "adapters/brancalonia-5e2014/GASTROCOMICHE-CRAFT.md",

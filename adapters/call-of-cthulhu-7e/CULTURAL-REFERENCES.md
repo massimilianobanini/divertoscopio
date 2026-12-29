@@ -16,3 +16,14 @@ Usa le suggestioni come strumenti di tono e costruzione di scene, non come canon
 - True Detective (prima stagione): conflitto fra piste, istituzioni e investigatori, solo per toni/epoche compatibili.
 - Chinatown e Il mistero del falco: noir, ambiguità dei mandanti e costi sociali dell'indagine, se richiesti; non tutti i misteri richiedono noir.
 Seme originale: gli orari di consegna di tre colli risultano incompatibili con i registri del deposito. Il gruppo può controllare turni, ricevute o testimonianze, e una discrepanza non rivela automaticamente una causa soprannaturale. Evita la copia di trame, dialoghi o personaggi; SAN, prove e conseguenze seguono soltanto fonti pertinenti all'edizione attiva.
+
+## Analogie culturali e regia originale
+- *The Others*: varia la fiducia in una testimonianza senza riscrivere il fatto osservato.
+- *The Thing*: isolamento e cooperazione fragile, senza riciclare mostri o scene.
+- *The Name of the Rose*: piste parallele e istituzioni con propri interessi.
+- *The Lighthouse*: ambiente claustrofobico e percezioni discordanti.
+- *The Terror*: logistica e pressione lenta, non cataloghi o eventi della serie.
+- *The X-Files*: ipotesi concorrenti, prove materiali e spiegazioni non ancora certe.
+- *The Wicker Man*: rituale quotidiano, tensione sociale, senza imitare il finale.
+- *The City & the City*: indagine e regole sociali implicite.
+Regia originale: ogni indizio ha provenienza, accesso e affidabilità; ogni teoria resta separata dai fatti. Fallire una prova può avere un costo reale senza rendere impossibile ogni pista. Rispettare tono e limiti; SAN in fiction non è diagnosi clinica.

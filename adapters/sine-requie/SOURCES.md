@@ -11,3 +11,8 @@ Edizione: Anno XIII Gold 2011. Link di riferimento, non prova di consultazione i
 ## Perimetro
 Procedure originali circoscritte e assistenza per le regole non accertate; non una riproduzione o un motore RAW completo.
 Non usare fonti vietate o non autorizzate; i contenuti editoriali, i cataloghi e i materiali commerciali non coperti non sono inclusi.
+
+## Riferimenti mirati su richiesta
+Dopo il gate, solo se pertinenti alla fonte e alla versione del tavolo; non costituiscono nuove autorizzazioni, procedure RAW o prerequisiti di avvio.
+
+- [Serpentarium — download, verificare edizione](https://www.serpentarium.net/download)

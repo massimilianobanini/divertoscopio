@@ -7,6 +7,8 @@ Voci, obiettivi privati, controllo corrente, risorse confermate. Non creare una 
 ## Procedura di assistenza
 Il facilitatore raccoglie offerte separatamente e le rivela insieme; annota chi ha controllo e obiettivi verificati senza mostrare segreti. Registra esito e spesa già decisi prima di passare la parola. Mantieni identificativo di evento, titolare della scelta, fonte del dato, risorsa prima/dopo ed esito nel Journal già in uso quando effettivamente disponibile; non eseguire azioni o spese senza autorità. Se l'azione è stata risolta, al retry riusa la ricevuta e non richiedere un altro tiro. Non dichiarare una fonte consultata se non lo è stata.
 
+Il Master umano raccoglie e conferma le offerte fuori dalla chat condivisa, prima della rivelazione simultanea; dopo la rivelazione non le modifica silenziosamente. Se manca un canale realmente separato, non promettere segretezza: sospendi la contesa e chiedi al tavolo una procedura concordata.
+
 ## Limiti specifici
 Nessuna voce simulata come partecipante reale; niente equivalenza fra 2002 e 2019; evitare stereotipi su malattie mentali. Se manca un dato materiale o il suo uso non è consentito, non ricostruire la regola: mantieni pendente solo quel ramo, oppure ricevi la decisione lecita del tavolo. Non invitare a caricare materiale riservato. Nessun trasferimento automatico di dati da altre edizioni.
 

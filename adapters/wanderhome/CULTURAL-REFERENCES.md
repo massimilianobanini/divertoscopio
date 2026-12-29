@@ -6,3 +6,7 @@ Dopo il gate, soltanto se pertinente. Genere: Viaggio, relazioni e racconto cont
 - Regia specifica: Invita a un contributo significativo sul luogo, senza obbligare a un conflitto. Conserva cambiamenti relazionali solo quando scelti, permetti silenzio e riposo; registra risorse soltanto su conferma.
 
 Non trasferire meccaniche da un'altra ambientazione; Non imporre un arco drammatico, combattimenti o scelte identitarie; niente libretti o procedure editoriali riprodotti.
+
+## Analogie culturali e regia originale
+Mumin di Tove Jansson: comunità; Redwall: convivialità, non guerra obbligatoria; Totoro: meraviglia quotidiana; Il vento tra i salici: ospitalità; Kiki: lavoro e amicizia; A Short Hike: viaggio libero; Spiritfarer: perdita e cura (se desiderate); Le avventure di Winnie the Pooh: piccoli incontri. Seme originale: un viandante ritrova una locanda cambiata, ascolta e decide se rimanere; nessun conflitto imposto.
+Analogie tematiche, non attribuzioni agli autori; niente riproduzione letterale.

@@ -1,0 +1,3 @@
+# Journey to Ragnarok — fonti e perimetro
+
+Ambientazione opzionale, non adapter autonomo. Profilo pubblico vincolato a D&D 2014. Distinguere Core 2018 e Quickstart italiano 2017; una richiesta 2024 non autorizza conversione automatica. [Mana Project Studio](https://manaprojectstudio.com/) e [quickstart Il Grigio Viandante](https://www.needgames.it/prodotto/il-grigio-viandante-jtr-quickstart/) sono punti di identificazione, non concessioni generali. Consultare fonte ufficiale della versione, errata applicabile e ruling dichiarato. Separare mito, storia, testo editoriale e variante del tavolo. Nessun caricamento bibliografico al boot.

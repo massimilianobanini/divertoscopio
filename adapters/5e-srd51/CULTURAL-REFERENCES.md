@@ -44,3 +44,13 @@ Distingui battuta OOC, dialogo IC, intenzione, proposta di canone e domanda RAW.
 - Corte: la guaritrice teme che rivelare la frode di un benefattore privi il villaggio dell'acqua. Non predeterminare la soluzione morale.
 - Comico: un custode solenne ha perso il timbro d'accesso; un successo valido risolve l'ostacolo, senza nuova burocrazia inventata.
 - Meraviglia: una migrazione di creature luminose rivela un guado e modifica il percorso, senza assegnare emozioni ai PG.
+
+## Analogie culturali e regia originale
+
+- *Le avventure di Robin Hood*: fazioni e autorità con motivazioni distinte; proporre ostacoli risolvibili anche negoziando.
+- *The Princess Bride*: duelli verbali e prove di fiducia; niente imitazione di battute.
+- *La storia fantastica* è il titolo italiano dello stesso film, non una seconda fonte indipendente.
+- *Labyrinth*: percorsi con conseguenze leggibili; soluzione non determinata a priori.
+- *Dragon Quest*: progressione da problemi locali a obiettivi più ampi; non importare statistiche videoludiche.
+- *Baldur’s Gate II*: relazioni e conflitti di interesse del gruppo; non assumere compatibilità con SRD 5.1.
+- Tecnica originale: dopo una scelta rischiosa, distinguere conseguenza materiale, reazione dei PNG e nuova opportunità. Per un dungeon garantire percorsi alternativi soltanto se coerenti con la mappa, non cambiare arbitrariamente il luogo della ricompensa.

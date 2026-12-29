@@ -1,23 +1,144 @@
-# 7th Sea — riferimenti per approfondimenti
+# 7th Sea 2e — riferimenti
 
-Repertorio bibliografico iniziale, distinto da [SOURCES.md](SOURCES.md), dalle notice e dal repertorio culturale. Consultare solo per approfondimento esplicito o contestazione pertinente; mai caricare automaticamente durante l'avvio, il normale gioco, la creazione, il lookup RAW ordinario, la ripresa o il Master live ordinario. Un link non conferisce diritti, non prova una consultazione integrale, non implica affiliazione o autorizzazione del formato. Verificare edizione e condizioni della fonte prima di utilizzarla.
+Raccolta di risorse per conoscere il gioco, imparare a giocare, migliorare come Game Master e approfondire le esperienze della community. Navigavia è un'ambientazione distinta basata su 7th Sea; prima e terza edizione e gioco di carte sono riferimenti separati, non regole della seconda edizione.
 
-## Documentazione di progetto
-- [Fonti e perimetro del profilo](SOURCES.md): registro delle fonti normative già dichiarate.
-- [Riferimenti culturali](CULTURAL-REFERENCES.md): regia originale, non autorità RAW.
+Consultare solo per approfondimento esplicito o contestazione pertinente; mai caricare automaticamente durante l’avvio, il gioco ordinario, la creazione, il lookup RAW ordinario, la ripresa o Fast Master Live ordinario. Un link non conferisce diritti, non prova una consultazione integrale e non implica affiliazione o autorizzazione. Per le regole prevalgono le fonti pertinenti in [SOURCES.md](SOURCES.md) e le notice applicabili. Non trasferire procedure tra edizioni; le guide e le discussioni non sono autorità RAW.
 
-## Riferimenti esterni già censiti
-
-Link presenti nel registro pubblico SOURCES della versione di riferimento, recuperati il 27 dicembre 2026. Lo stato di ciascun link indica se la fonte è stata riscontrata o resta un candidato per verifica di pertinenza, versione, raggiungibilità e condizioni. Un eventuale link a materiale gratuito non autorizza il suo trattamento.
-
-| Riferimento | Stato |
+| Categoria | Riferimento |
 |---|---|
-| [chaosium.com/7th-sea-getting-started](https://www.chaosium.com/7th-sea-getting-started/) | Candidato già censito, verifica puntuale necessaria |
-| [chaosium.itch.io/7th-sea-quickstart-rules](https://chaosium.itch.io/7th-sea-quickstart-rules) | Candidato già censito, verifica puntuale necessaria |
-| [chaosium.com/fan-material-policy](https://www.chaosium.com/fan-material-policy/) | Fonte ufficiale riscontrata il 27/12/2026; Policy fan distinta dai programmi editoriali e da BRP ORC. |
-| [7thsea2e.com/port/comment/3931](https://www.7thsea2e.com/port/comment/3931) | Candidato già censito, verifica puntuale necessaria |
-| [Chaosium — Fan-Use and Licensing Q&A](https://www.chaosium.com/fan-use-and-licensing-q-a/) | Fonte ufficiale riscontrata il 27/12/2026; FAQ: i singoli giochi non rientrano automaticamente nell’OGL BRP. |
-
-## Completamento
-
-Repertorio incrementale, non esaustivo. Integrare fonti ufficiali e divulgative pertinenti quando verificabili; evitare quote artificiali. Per una contestazione specifica esaminare solo il componente interessato; non divulgare ricerche riservate.
+| Ufficiale / normativa | [Chaosium — Getting Started](https://www.chaosium.com/7th-sea-getting-started/) |
+| Ufficiale / normativa | [Chaosium — Quickstart Rules](https://chaosium.itch.io/7th-sea-quickstart-rules) |
+| Ufficiale / normativa | [Chaosium — Fan Material Policy](https://www.chaosium.com/fan-material-policy/) |
+| Ufficiale / normativa | [Chaosium — Fan-Use and Licensing Q&A](https://www.chaosium.com/fan-use-and-licensing-q-a/) |
+| Ufficiale | [Chaosium — 7th Sea, linea editoriale](https://www.chaosium.com/7th-sea/) |
+| Ufficiale | [Chaosium — Core Rulebook Second Edition](https://www.chaosium.com/7th-sea-core-rulebook-second-edition-hardcover/) |
+| Ufficiale | [Chaosium — Quickstarts and Resources](https://www.chaosium.com/7th-sea-quickstarts/) |
+| Ufficiale | [Chaosium — Online Play](https://www.chaosium.com/7th-sea-online-play/) |
+| Ufficiale | [Chaosium — Frequently Asked Questions](https://www.chaosium.com/frequently-asked-questions/) |
+| Ufficiale | [Chaosium — Explorer's Society](https://www.chaosium.com/7th-sea-explorers-society/) |
+| Ufficiale | [DriveThruRPG — Società degli Esploratori, linee guida](https://help.drivethrurpg.com/hc/it/articles/12723305710231-Chaosium-7th-Sea-Societ%C3%A0-degli-Esploratori) |
+| Ufficiale | [DriveThruRPG — Linee guida aggiuntive della Società degli Esploratori](https://help.drivethrurpg.com/hc/it/articles/12723305864215-Chaosium-Linee-guida-aggiuntive-della-Societ%C3%A0-degli-Esploratori) |
+| Ufficiale | [Need Games — 7th Sea 2nd Edition](https://www.needgames.it/giochi/7th-sea-2nd-edition/) |
+| Ufficiale | [Need Games — Quickstart italiano](https://www.needgames.it/prodotto/7th-sea-quickstart-pdf/) |
+| Ufficiale | [Need Games — Manuale Base](https://www.needgames.it/prodotto/7th-sea-manuale-base/) |
+| Ufficiale | [John Wick — 7th Sea 2nd Edition Quickstart FAQ](https://thejohnwick.com/7th-sea-2nd-edition-quickstart-faq/) |
+| Guida indipendente | [InnTale — 7th Sea in italiano: come si gioca, regole e manuali](https://www.inntale.com/giochi-di-ruolo/7th-sea/) |
+| Guida indipendente | [Mephit James — Ten Things to Know About 7th Sea Second Edition](https://mephitjamesblog.wordpress.com/2023/10/17/ten-things-to-know-about-7th-sea-second-edition/) |
+| Guida indipendente | [7thSea2e — Sequenze drammatiche e d'azione](https://www.7thsea2e.com/port/node/425) |
+| Guida indipendente | [7thSea2e — Gestione delle scene d'intrigo](https://www.7thsea2e.com/port/node/909) |
+| Guida indipendente | [7thSea2e — First time Quickstart Guide](https://www.7thsea2e.com/port/forum/first-time-quickstart-guide) |
+| Guida indipendente | [7thSea2e — Risks, Action and Dramatic Sequences: Building Scenes](https://7thsea2e.com/port/forum/risks-action-and-dramatic-sequences-building-scenes) |
+| Guida indipendente | [7thSea2e — Generating Consequences & Opportunities](https://www.7thsea2e.com/port/node/602) |
+| Guida indipendente | [7thSea2e — New to 7th Sea](https://7thsea2e.com/port/forum/new-7th-sea) |
+| Guida indipendente | [7thSea2e — Discussione sulle Sequenze Drammatiche e sui Round](https://www.7thsea2e.com/port/node/148) |
+| Guida indipendente | [7thSea2e — Discussione sulla spesa degli Incrementi nelle Sequenze Drammatiche](https://7thsea2e.com/port/comment/5245) |
+| Guida indipendente | [7thSea2e — Help with Mass Combat](https://www.7thsea2e.com/port/forum/help-mass-combat) |
+| Discussione sulle regole | [7thSea2e — Discussione su complicazioni, opportunità e conseguenze nelle sequenze](https://www.7thsea2e.com/port/comment/3931) |
+| Tutorial / video IT | [7TH SEA — Basic Rules: The Game System (ITA RPG)](https://www.youtube.com/watch?v=prrirXu8DTY) |
+| Tutorial / video IT | [7th Sea — Character Creation: Oliviai Ottonovic](https://www.youtube.com/watch?v=5OW90uHVHNY) |
+| Tutorial / video IT | [Come funziona 7th Sea? — Playlist](https://www.youtube.com/playlist?list=PL_59kOqhvI3-F1ij1S0OI-k3bTLvNMlcC) |
+| Tutorial / video IT | [Le Basi di 7TH SEA: Regole Essenziali, Nazioni e Game Master](https://www.youtube.com/watch?v=wLv1SVTBOZM) |
+| Tutorial / video IT | [7th SEA — Disponibile in italiano! Fra pirati, kraken e campane!](https://www.youtube.com/watch?v=RG-SQfAEpSY) |
+| Tutorial / video IT | [Play 2017 — Need Games: everything is better with pirates!](https://www.youtube.com/watch?v=3TVP4HB6wcU) |
+| Tutorial / video IT | [Actual Play — 7th Sea 2nd Edition: Character Generation](https://www.youtube.com/watch?v=4Y3EpZvSk9c) |
+| Approfondimento | [The Story Told RPG Podcast — Game Overview: 7th Sea 2nd Edition](https://sites.libsyn.com/122792/episode-5-game-overview-7th-sea-2nd-edition) |
+| Approfondimento | [FantasyMagazine — Lucca 2017: John Wick presents John Wick](https://www.fantasymagazine.it/index.php/27977/lucca-comics-and-games-2017-john-wick-presents-john-wick) |
+| Approfondimento | [Chaosium — Geek & Sundry Starter Kit con John Wick](https://www.chaosium.com/bloggeek-and-sundrys-starter-kit-introduces-7th-sea-now-on-youtube/) |
+| Approfondimento | [7thSea2e — Presentazione del team creativo](https://www.7thsea2e.com/port/node/645) |
+| Strumento / fan-site | [Foundry VTT — 7th Sea Second Edition System (Unofficial)](https://foundryvtt.com/packages/svnsea2e) |
+| Strumento / fan-site | [Alea Iacta Est — Modulo 7th Sea 2e, calcolatore di Incrementi](https://github.com/journeyman88/alea-iacta-sys-7thsea2) |
+| Strumento / fan-site | [GDR-SYS — 7th Sea Dice Roller](https://github.com/gdr-sys/7th-sea-dice-roller/blob/main/README.md) |
+| Strumento / fan-site | [7thSea2e — Character Generator Spreadsheet](https://www.7thsea2e.com/port/popular/7th-sea-character-generator) |
+| Strumento / fan-site | [7thSea2e — Dice Roller App di TecGoblin](https://www.7thsea2e.com/port/forum/7th-sea-dice-roller-app) |
+| Strumento / fan-site | [Mephit James — Online Character Sheet for 7th Sea](https://mephitjamesblog.wordpress.com/2022/03/29/online-character-sheet-for-7th-sea/) |
+| Strumento / fan-site | [7thSea2e — Simple Character Sheet](https://www.7thsea2e.com/port/forum/simple-character-sheet) |
+| Strumento / fan-site | [7thSea2e — Schede alternative e player mat](https://www.7thsea2e.com/port/node/388) |
+| Strumento / fan-site | [7thSea2e — Raccolta di strumenti per il gioco](https://www.7thsea2e.com/port/taxonomy/term/16) |
+| Strumento / fan-site | [7thSea2e — Macro Roll20 e automazione dei raggruppamenti](https://www.7thsea2e.com/port/comment/1102) |
+| Strumento / fan-site | [7thSea2e — Discussione sull'ottimizzazione degli Incrementi](https://www.7thsea2e.com/port/comment/974) |
+| Actual play / playlist | [Sessioni GDR ITA — 7th Sea](https://www.youtube.com/playlist?list=PL9vaTVRvugG1VHL19QqhJl8W6hsT_V3Ly) |
+| Actual play / playlist | [GDR Live ITA — Natale a 7th Sea](https://www.youtube.com/watch?v=gFweb_7NM_s) |
+| Actual play / playlist | [7th Sea New Player Stream — All Stars](https://www.youtube.com/watch?v=ODOxplt93iI) |
+| Actual play / playlist | [7th Sea — Swashbuckling RPG with GM David Crennen](https://www.youtube.com/watch?v=lt_YvUkUjvk) |
+| Actual play / playlist | [Geek & Sundry — Starter Kit: 7th Sea Edition](https://www.youtube.com/playlist?list=PL7atuZxmT954EqboZ4VQjlo5kYNVoJ9Vi) |
+| Actual play / playlist | [7th Sea 2nd Edition RPG Actual Play, Live from the Sword Coast (28 luglio 2017)](https://www.youtube.com/watch?v=_-Hllban-w4) |
+| Actual play / playlist | [Thank Shot It's Friday — 01 — 7th Sea](https://www.youtube.com/watch?v=qontDlYmYr0) |
+| Actual play / playlist | [7th Sea Live — Oneshot — Sulle Tracce del Diavolo](https://www.youtube.com/watch?v=mW4nesNXuS0) |
+| Actual play / playlist | [7th Sea — La Furia di Neve Rossa — Pt1 — Incontrare i Demoni](https://www.youtube.com/watch?v=CrywfbZTdSo) |
+| Actual play / podcast | [Essential NPCs — 7th Sea, serie 7](https://www.essentialnpcs.com/7th-sea.html) |
+| Actual play / podcast | [Chaosium — Significant Streams: The Writer's Room](https://www.chaosium.com/blogsignificant-streams-1-the-writers-room-7th-sea-actual-play-podcast/) |
+| Actual play / podcast | [The Writer's Room — Podcast](https://podcasts.apple.com/us/podcast/the-writers-room-a-7th-sea-podcast/id1546946584) |
+| Actual play / podcast | [Chaosium — Forgive Me, audio drama di The Writer's Room](https://www.chaosium.com/bloglisten-to-forgive-me-7th-sea-audio-drama-by-the-writers-room/) |
+| Actual play / podcast | [Black Rose Society — Episode 31, Pirates and Privateers](https://www.youtube.com/watch?v=2v66ks3FCfw) |
+| Recensione / esperienza IT | [20 Facce — 7TH SEA: Il GDR che mi ha insegnato a ruolare! (Oltre il Velo #23)](https://www.youtube.com/watch?v=NzsmUt1HLxY) |
+| Recensione | [Tom's Hardware — 7th Sea, la recensione](https://www.tomshw.it/culturapop/7th-sea-la-recensione-del-gioco-di-ruolo) |
+| Recensione | [GameScore — 7th Sea, recensione](https://www.gamescore.it/2023/03/06/7th-sea-recensione/) |
+| Recensione | [Justnerd — 7th Sea: il ritorno del gioco cappa e spada](https://www.justnerd.it/7th-sea-recensione/) |
+| Recensione | [Torre Nera — 7th Sea](https://www.torrenera.it/4217-2/) |
+| Recensione | [FantasyMagazine — Impero della Mezzaluna](https://www.fantasymagazine.it/30904/7th-sea-impero-della-mezzaluna) |
+| Recensione | [Jared Rascher — What Do I Know About Reviews? 7th Sea 2nd Edition](https://whatdoiknowknighterrantjr.wordpress.com/2017/08/03/what-do-i-know-about-reviews-7th-sea-2nd-edition/) |
+| Recensione | [Who Dares Rolls — 7th Sea: Second Edition Review](https://whodaresrolls.com/rpgs/7th-sea-second-edition-review/) |
+| Recensione | [Division Nihil — 7th Sea Second Edition: A Review](https://divisionnihil.blogspot.com/2016/09/7th-sea-second-edition-review.html) |
+| Recensione | [RPGnet — Review of 7th Sea Core Rulebook](https://www.rpg.net/reviews/view-printable.phtml?reviewNumber=18229) |
+| Recensione | [7thSea2e — Prima e seconda edizione a confronto](https://www.7thsea2e.com/port/node/719) |
+| Recensione | [RPGnet — Why did 2e move away from roll and keep?](https://forum.rpg.net/index.php?threads%2F7th-sea-2e-why-did-it-move-away-from-roll-and-keep.928687%2F=) |
+| Community | [r/7thSea — Subreddit](https://www.reddit.com/r/7thSea/) |
+| Community | [7thSea2e — The Port](https://www.7thsea2e.com/port/) |
+| Community | [RPGnet — 7th Sea Fully Released, discussione sugli actual play](https://forum.rpg.net/index.php?threads%2F7th-sea-fully-released.913673%2Fpage-4=) |
+| Discussione Reddit | [Good game session video recommendation?](https://www.reddit.com/r/7thSea/comments/1wg5r27/) |
+| Discussione Reddit | [Good Actual Plays?](https://www.reddit.com/r/7thSea/comments/1hbsqw8/) |
+| Discussione Reddit | [7th Sea Live Play](https://www.reddit.com/r/7thSea/comments/10qvozz/) |
+| Discussione Reddit | [Romantic Nostalgia and 7th Sea](https://www.reddit.com/r/7thSea/comments/1k9xkxd/) |
+| Discussione Reddit | [I'm looking for someone to write my 7th sea adventure](https://www.reddit.com/r/7thSea/comments/1q44gyd/) |
+| Discussione Reddit | [I forgot my dice for a 7th Sea / Navigavia session, so I built a Web App to calculate Raises on the fly!](https://www.reddit.com/r/7thSea/comments/1tvnxxk/) |
+| Discussione Reddit | [Feasibility of Bourne Identity One-Shot / Character Creation Gimmick](https://www.reddit.com/r/7thSea/comments/1tx6ctp/) |
+| Discussione Reddit | [Need help for a new player](https://www.reddit.com/r/7thSea/comments/1u7x85w/) |
+| Discussione Reddit | [Has anyone else moved away from using the 7th Sea system?](https://www.reddit.com/r/7thSea/comments/1amkfqn/) |
+| Discussione Reddit | [New master needing help](https://www.reddit.com/r/7thSea/comments/fg4n0r/) |
+| Discussione Reddit | [2nd edition corebook lacking juice?](https://www.reddit.com/r/7thSea/comments/127d0vv/) |
+| Discussione Reddit | [How to handle a corrupted hero?](https://www.reddit.com/r/7thSea/comments/ud5g95/) |
+| Discussione Reddit | [Corruption Mechanic 2e](https://www.reddit.com/r/7thSea/comments/1dcrla6/) |
+| Discussione Reddit | [How do you use Corruption?](https://www.reddit.com/r/7thSea/comments/1dhdvyj/) |
+| Discussione Reddit | [Question about the Aragostan Ship History and raises](https://www.reddit.com/r/7thSea/comments/1128puh/) |
+| Discussione Reddit | [Villains & Influence: Spending vs Investing](https://www.reddit.com/r/7thSea/comments/stspjc/) |
+| Discussione Reddit | [Resolve trait: why?](https://www.reddit.com/r/7thSea/comments/hcb382/) |
+| Discussione Reddit | [Influence system rework](https://www.reddit.com/r/7thSea/comments/u0fgcp/) |
+| Discussione Reddit | [Newbie question: Ship battles and commandeering a crew](https://www.reddit.com/r/7thSea/comments/16qek44/) |
+| Discussione Reddit | [Question about danger points and combat](https://www.reddit.com/r/7thSea/comments/u4heab/) |
+| Discussione Reddit | [How exactly does Heka sorcery work with extra turns?](https://www.reddit.com/r/7thSea/comments/15rn5k2/) |
+| Discussione Reddit | [Heka sorcery 2.0: what is the point of Spells?](https://www.reddit.com/r/7thSea/comments/15sj5ui/) |
+| Discussione Reddit | [How does Sanderis work?](https://www.reddit.com/r/7thSea/comments/1at7i94/) |
+| Discussione Reddit | [Recommended Number of PCs](https://www.reddit.com/r/7thSea/comments/w3a12m/) |
+| Discussione Reddit | [What happened to the Khitai expansion books?](https://www.reddit.com/r/7thSea/comments/1lnzcp7/) |
+| Discussione Reddit | [Khitai: I guess that's the end](https://www.reddit.com/r/7thSea/comments/1ipkza9/) |
+| Discussione Reddit | [Firearm dueling styles](https://www.reddit.com/r/7thSea/comments/1ear6mf/) |
+| Discussione Reddit | [Additional things to learn in Heka sorcery](https://www.reddit.com/r/7thSea/comments/dgo69n/) |
+| Actual play (IT) | [Navigavia — Playlist indicata da InnTale](https://www.youtube.com/playlist?list=PLCq4tD7ENaso) |
+| Actual play (IT) | [Navigavia Scarlet — E1: Corsari](https://www.youtube.com/watch?v=IFOKKw49SMg) |
+| Ambientazione / risorse IT | [InnTale — Navigavia: catalogo della campagna](https://www.inntale.com/avventure/navigavia/) |
+| Ambientazione / risorse IT | [InnTale — Navigavia S1 E1: Tutto come previsto](https://www.youtube.com/watch?v=0lq6LI2kdkQ) |
+| Ambientazione / risorse IT | [InnTale — Navigavia, podcast](https://open.spotify.com/show/4opd7plVZWMwsbBK6ioQUv) |
+| Ambientazione / risorse IT | [Need Games — Navigavia, ambientazione](https://www.needgames.it/giochi/navigavia/) |
+| Ambientazione / risorse IT | [Need Games — Navigavia, manuale](https://www.needgames.it/prodotto/navigavia/) |
+| Ambientazione / risorse IT | [Need Games — Navigavia, Bundle del Nostromo e Kit del Master](https://www.needgames.it/prodotto/navigavia-bundle-del-nostromo/) |
+| Ambientazione / risorse IT | [Navigavia Wiki — Community](https://navigavia.fandom.com/it/wiki/Navigavia_Wiki) |
+| Ambientazione / risorse IT | [GameScore — Navigavia, recensione](https://www.gamescore.it/2023/11/15/navigavia-recensione/) |
+| Ambientazione / risorse IT | [Miguel K Velasquez — Songs for Navigavia, sea shanty](https://open.spotify.com/playlist/6C2IYSlSXwT9ZwuNX0uJ36) |
+| Gioco di carte (CCG) | [Learning the 7th Sea CCG](https://www.youtube.com/watch?v=EnGffJ3BH7Y) |
+| Edizioni storiche / 3e | [Chaosium — 7th Sea Compendium (prima edizione)](https://www.chaosium.com/7th-sea-compendium-pdf/) |
+| Edizioni storiche / 3e | [Chaosium — Studio Agate annuncia la nuova edizione](https://www.chaosium.com/blogstudio-agate-announces-7th-sea-is-getting-a-new-edition/) |
+| Edizioni storiche / 3e | [Chaosium — 7th Sea 3rd Edition Kickstarter](https://www.chaosium.com/blogthe-7th-sea-3rd-edition-kickstarter-is-live/) |
+| Edizioni storiche / 3e | [Chaosium — Conversion kit V2/V3 e campagna Kickstarter](https://www.chaosium.com/blogfinal-hours-of-the-7th-sea-3rd-edition-kickstarter/?setCurrencyId=1) |
+| Edizioni storiche / 3e | [Chaosium — Ultimi giorni del late pledge 3e](https://www.chaosium.com/bloglast-days-to-join-7th-sea-3rd-edition-kickstarter/) |
+| Edizioni storiche / 3e | [Chaosium — AMA: What's Happening with 7th Sea?](https://www.chaosium.com/blogama-coming-whats-happening-with-7th-sea/) |
+| Edizioni storiche / 3e | [Studio Agate — Quickstart 3e, anteprima](https://files.studio-agate.com/7thsea-freepreview) |
+| Storia / directory | [Enciclopedia dei Giochi di Ruolo — 7th Sea](https://www.enciclopediagdr.com/7th-sea/) |
+| Storia / directory | [Chaosium — John Wick Joins Chaosium](https://www.chaosium.com/blogjohn-wick-joins-chaosium/?setCurrencyId=1) |
+| Storia / directory | [7thSea2e — Kickstarter Update 48: risorse e wiki](https://7thsea2e.com/port/forum/kickstarter-update-48-production-notices-heroes-and-villains-print-ready) |
+| Storia / directory | [7thSea2e — Kickstarter Update 97: Secret Societies](https://www.7thsea2e.com/port/forum/kickstarter-update-97-secret-societies-layout/) |
+| Storia / directory | [Chaosium — Catalogo PDF 7th Sea](https://www.chaosium.com/7th-sea-pdfs/) |
+| Storia / directory | [Chaosium — Pirate Nations](https://www.chaosium.com/7th-sea-pirate-nations-hardcover/?setCurrencyId=1) |
+| Storia / directory | [Chaosium — The New World](https://www.chaosium.com/7th-sea-the-new-world-pdf/) |
+| Storia / directory | [Chaosium — Lands of Gold and Fire](https://www.chaosium.com/7th-sea-lands-of-gold-and-fire-pdf/) |
+| Storia / directory | [Chaosium — Secret Societies](https://www.chaosium.com/7th-sea-secret-societies-hardcover/) |
+| Storia / directory | [Need Games — Production Update](https://www.needgames.it/produzione/) |

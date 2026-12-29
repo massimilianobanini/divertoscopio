@@ -12,3 +12,8 @@ Identificazione: Ars Magica / 5e standard. Il riferimento bibliografico non è u
 - https://redcap.org/page/Ars_Magica_5E_Standard_Edition%2C_Chapter_Ten%3A_Long-Term_Events
 
 Solo le procedure matematiche indicate nella [guida](math/README.md) sono implementate.
+
+## Riferimenti mirati su richiesta
+Dopo il gate, solo se pertinenti alla fonte e alla versione del tavolo; non costituiscono nuove autorizzazioni, procedure RAW o prerequisiti di avvio.
+
+- [Atlas Games — Open Ars Magica, corpus e marchi distinti](https://www.atlas-games.com/arsmagica/openars/)

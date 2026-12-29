@@ -10,3 +10,7 @@ Un blackout mette in crisi una clinica di quartiere; un intermediario offre lavo
 
 ## Applicazione
 Usa le suggestioni come strumenti di tono e costruzione di scene, non come canone o regole. Crea nomi, luoghi, relazioni e dialoghi originali; evita imitazioni letterali, citazioni estese e riproduzioni di scene. Non sovrascrivere il contesto scelto dal tavolo.
+
+## Analogie culturali e regia originale
+- Blade Runner: identità e memoria; Neuromancer: dipendenze tecnologiche; Ghost in the Shell: autonomia; Akira: potere e marginalità; Brazil: burocrazia; Mr. Robot: fiducia e conseguenze; Edgerunners: prezzi delle aspirazioni; Strange Days: testimonianze.
+- Tecnica originale: due problemi contemporanei con decisioni indipendenti, collegati da un fatto condiviso. Alternare una scelta di ciascun protagonista prima di risolvere la seconda; nessuna procedura di intrusione reale. Registrare debito, promessa e reputazione separatamente.

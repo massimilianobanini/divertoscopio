@@ -13,3 +13,7 @@ Usa le suggestioni come strumenti di tono e costruzione di scene, non come canon
 
 ## Riferimenti facoltativi per la regia
 Stranger Things: misteri locali e differenze fra ciò che sanno giovani e adulti; I Goonies: amicizie, esplorazione e interessi divergenti; Stand by Me: relazioni e cambiamenti personali. Il grado di paura, l'epoca e i temi dipendono dal tavolo. Seme originale: una bacheca di paese contiene due annunci incompatibili sullo stesso evento. I personaggi possono confrontare testimonianze o scegliere un altro obiettivo; non imporre pericolo, trauma o un esito soprannaturale.
+
+## Analogie culturali e regia originale
+Stand by Me: legami; The Goonies: collaborazione; E.T.: scoperta; Gravity Falls: indizi; Super 8: mistero; Hilda: curiosità; Stranger Things: tensione (non adatto indistintamente ai bambini); The Iron Giant: fiducia. Seme originale: tre amici trovano indicazioni discordanti sul vecchio ponte, concordano cosa sanno e scelgono chi interrogare.
+Analogie tematiche, non attribuzioni agli autori; niente riproduzione letterale.

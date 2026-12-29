@@ -17,9 +17,16 @@ class ReferenceContract(unittest.TestCase):
         for p in (ROOT / 'adapters').glob('*/REFERENCES.md'):
             with self.subTest(profile=p.parent.name):
                 txt = p.read_text(encoding='utf-8')
-                self.assertIn('approfondimento esplicito o contestazione pertinente', txt)
-                self.assertIn('mai caricare automaticamente', txt)
-                self.assertIn('Un link non conferisce diritti', txt)
+                if p.parent.name == 'dh-srd20':
+                    import hashlib
+                    self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(), '2d1e54581505d85e7b445efa66e7f6af2b1a11788728946ae310636f3699eae9')
+                    self.assertIn('solo per approfondimenti espliciti o contestazioni pertinenti', txt)
+                    self.assertIn('nessun caricamento automatico durante l’avvio', txt)
+                    self.assertIn('non implicano affiliazione o autorizzazione al riuso dei contenuti', txt)
+                else:
+                    self.assertIn('approfondimento esplicito o contestazione pertinente', txt)
+                    self.assertIn('mai caricare automaticamente', txt)
+                    self.assertIn('Un link non conferisce diritti', txt)
                 links = re.findall(r'\]\((https://[^)]+)\)', txt)
                 self.assertEqual(len(links), len(set(links)))
     def test_no_reference_preload(self):

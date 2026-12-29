@@ -18,3 +18,6 @@ Dopo un evento di viaggio, separa ciò che è già accaduto dalla prossima fines
 
 ## Risoluzioni preventive e riconciliazione
 Quando un’opzione di personaggio deve essere scelta prima della conoscenza di un esito, conserva la finestra aperta e non rivelare anticipatamente il dato riservato. L’ordine di più opzioni deriva dalla regola accertata o dal ruling esplicito, non dall’ordine delle risposte in chat. Una risorsa spesa con effetto ancora incerto richiede riconciliazione della stessa ricevuta; non addebitare di nuovo né avanzare il trigger. Il titolare riceve soltanto l’offerta che gli compete. Se il tavolo stabilisce una durata in turni, non convertirla arbitrariamente in round o minuti; a ogni cambio di stato rivaluta solo gli effetti coinvolti. Riposo, scadenze e ripristini restano quelli della base e della fonte confermata, senza bonus o penalità introdotti dalla sola reputazione. Un valore di salute pari a zero non implica automaticamente morte: applicare la regola della base attiva o l’esito dichiarato.
+
+## Approfondimenti facoltativi
+Solo dopo il gate e su richiesta pertinente: [fonti](journey-to-ragnarok/SOURCES.md), [riferimenti culturali](journey-to-ragnarok/CULTURAL-REFERENCES.md) e [bibliografia](journey-to-ragnarok/REFERENCES.md). Non caricare automaticamente; nessun cambio di edizione, route o perimetro.

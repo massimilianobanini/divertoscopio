@@ -48,3 +48,12 @@ Distingui battuta OOC, dialogo IC, intenzione, proposta di canone e domanda RAW.
 - Legami: un alleato rientra da una missione con un nuovo debito; il gruppo può assumersene una parte o rifiutare.
 - Meraviglia: un mercato apre soltanto durante le maree alte, con oggetti e usanze originali. Non trasformarlo in catalogo di oggetti magici.
 - Commedia: un funzionario interpreta alla lettera una richiesta figurata; l'equivoco non cancella l'azione già compiuta.
+
+## Analogie culturali e regia originale
+
+- *The Legend of Vox Machina*: alternanza di tensione e relazioni di gruppo, senza riprodurre episodi o personaggi; non fonte RAW.
+- *The Dark Crystal*: culture con interessi e credenze differenti; evitare stereotipi meccanici.
+- *Frieren*: effetto del tempo sui legami e sulle promesse; introdurre ellissi solo con consenso e senza cancellare obblighi.
+- *Dungeons & Dragons: Honor Among Thieves*: obiettivi complementari, imprevisti e collaborazione; il film non dimostra l'esistenza di una regola.
+- *Dragon Age: Origins*: alleanze incompatibili e conseguenze politiche; nessun trasferimento automatico di classi o poteri.
+- Tecnica originale: distinguere ostacolo, decisione e costo, offrire spazio a competenze complementari senza imporre a tutti una prova o un intervento. Identità e progressione del personaggio restano quelle della scheda 2024 concordata.

@@ -6,3 +6,7 @@ Dopo il gate, soltanto se pertinente. Genere: Indagini, incarichi e relazioni di
 - Regia specifica: Verifica prima quali richieste del committente sono note e quali sono ipotesi. Organizza indagine e conseguenze confermate, senza inventare modificatori o costi.
 
 Non trasferire meccaniche da un'altra ambientazione; Non importare i gradi di Dark Heresy né il sistema di Wrath & Glory; niente schede o scenari editoriali.
+
+## Analogie culturali e regia originale
+- Andor: reti di potere e rischio; Tinker Tailor Soldier Spy: fiducia e segreti; The Wire: istituzioni e interessi; Dune: alleanze; The Expanse: negoziati; Chinatown: informazioni costose; Il processo: burocrazia.
+- Tecnica originale: una matrice mandato/interesse/risorsa per ogni fazione, aggiornata soltanto quando un fatto cambia. Offrire una scelta tra informatore rischioso e autorizzazione lenta, senza prescrivere la soluzione.

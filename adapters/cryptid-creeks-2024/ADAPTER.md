@@ -16,4 +16,6 @@ Insegna al momento della scelta il solo prerequisito effettivamente noto, la pos
 ## Finestre e continuità specifiche
 Registra ogni osservazione con fonte e destinatari. Distingui ipotesi e fatto stabilito; se il regolamento adottato consente costruzione emergente del mistero, attendi il contributo esplicito del tavolo prima di stabilire una soluzione. Non spendere una risorsa investigativa o riutilizzare un'evidenza senza il consenso e la fonte necessari. Se una teoria cambia, conserva gli indizi già ottenuti e rivaluta soltanto le inferenze. Non imporre una verità nascosta estranea al metodo concordato.
 
+Quando la procedura confermata dal tavolo collega più domande investigative, conserva i prerequisiti pertinenti nel registro degli indizi già in uso; non considerare sbloccata la domanda successiva finché il tavolo non ha confermato il requisito. Un cambio di teoria non riscrive osservazioni né condizioni già soddisfatte.
+
 Queste sono procedure originali di assistenza e regia, non nuove regole RAW. Usa il Journal esistente se disponibile; altrimenti conserva un riepilogo dichiarato e non fingere un salvataggio.

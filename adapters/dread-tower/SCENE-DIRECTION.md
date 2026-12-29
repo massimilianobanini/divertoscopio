@@ -12,3 +12,5 @@ Usa la torre reale e i risultati del facilitatore, non inventare probabilità di
 2. Chiedere la decisione al soggetto che ne ha autorità.
 3. Se occorre una procedura non ammessa o non accertata, ricevere un esito legittimo dal tavolo, senza chiedere testo protetto.
 4. Narrare gli effetti coerenti e aggiornare lo stato; mantenere l’immersione.
+
+Dopo l’uscita di un personaggio, conserva l’esito e lascia al partecipante la possibilità di non intervenire. Se lo desidera, il facilitatore propone soltanto contributi compatibili con le regole e concordati dal tavolo, senza trasferire autorità o informazioni riservate. Nessun ritorno arbitrario del personaggio, nessuna correzione retroattiva del crollo.

@@ -39,3 +39,15 @@ Fantasy cinematografico e relazionale, con alternanza fra speranza, paura, respo
 
 ## Memoria e tono
 Una scena funziona anche senza riconoscere l'opera di riferimento. Alterna pressione, meraviglia e silenzio in base alla fiction, non a una quota di battute. Non usare il dramma per sottrarre scelte, nascondere possibilità o imporre un legame. Le parole tecniche e i riferimenti culturali non cambiano la regola. Rispettare i limiti concordati anche quando un altro partecipante gradisce la gag. Non trasferire fatti fra campagne senza adozione verificata. Se la fonte di un'allusione è incerta, non inventarla.
+
+## Analogie culturali e regia originale
+
+- *The Last Unicorn*: meraviglia e perdita convivono; chiedere quale legame conta, senza risolverlo per il giocatore.
+- *The Green Knight*: promessa, responsabilità e prezzo delle decisioni; non assumere esiti obbligatori.
+- *Princess Mononoke*: fazioni con bisogni incompatibili; evitare un antagonista monolitico quando la premessa non lo richiede.
+- *The Neverending Story*: paesaggi e simboli che riflettono conflitti emotivi; non attribuire effetti meccanici ai simboli.
+- *The Banner Saga*: tensione fra tutela della comunità e scelte individuali; i costi persistono.
+- *Earthsea*: conseguenze delle promesse e conoscenza incompleta; creare magia e nomi originali compatibili con la scheda scelta.
+- *The Dark Crystal*: fragilità del mondo e alleanze inaspettate.
+- *Kubo and the Two Strings*: memoria, legami e rischio emotivo; non costringere un personaggio a provare un'emozione.
+- Regia indipendente: costruire una scena attorno a un desiderio concreto, una pressione esterna e una decisione libera. Alternare le opportunità di azione senza introdurre una nuova economia di turni. La posta narrativa è distinta da quella regolamentare.

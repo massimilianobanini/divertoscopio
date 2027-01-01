@@ -162,13 +162,13 @@ def lookup_bibliography(profile, *, trigger, expected_edition, scope_confirmed=F
 
 def lookup_generic_calculator(tool, *, scope_confirmed=False, root=ROOT):
     """Explicit, generic calculator only; no route, ruleset switch or execution."""
-    if tool!='gumshoe-one-2-one' or scope_confirmed is not True:
+    if tool not in ('gumshoe-one-2-one','partition-tools') or scope_confirmed is not True:
         raise ValueError('Ausilio generico o perimetro non confermati')
     root=Path(root).resolve()
     _index(root)
     data=json.loads((root/'library/RULES-INDEX.json').read_text(encoding='utf-8'))
     item=data.get('generic_calculators',{}).get(tool)
-    base=Path('library/calculators/gumshoe-one-2-one')
+    base=Path('library/calculators')/tool
     expected=(base/'calculator.py').as_posix(); notice=(base/'LICENSE-NOTICE.md').as_posix()
     if not isinstance(item,dict) or set(item)!={'path','sha256','notice','notice_sha256','scope'} or item['path']!=expected or item['notice']!=notice or item['scope']!='generic_only':
         raise ValueError('Metadati ausilio non validi')

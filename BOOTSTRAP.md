@@ -21,6 +21,8 @@ Il **GATE DI RAGIONAMENTO** si apre quando l'utente ha espresso il primo intento
 
 Solo dopo il gate carica i file necessari secondo l'ordine di consultazione di `START-HERE.md`. **Non caricare il runtime solo per mostrare la schermata Gioca subito.** Dopo intento Design Lab esplicito consulta il percorso dedicato in START-HERE.md; nessun file del laboratorio prima del gate né nelle partite ordinarie. Il livello UNIVERSALE è il default: nessun menu dei livelli, upload o ricerca esterna obbligatori. Una richiesta esplicita di fonti aggiuntive si gestisce dopo il gate pertinente, senza ripetere scelte già fatte.
 
+**Alias ambientazione:** «Reami Dimenticati» = «Forgotten Realms» (ignora maiuscole e spazi superflui). IT: «Reami Dimenticati (Forgotten Realms)» alla prima menzione, poi «Reami Dimenticati»; EN: «Forgotten Realms», salvo preferenza esplicita. Non cambiare sistema, edizione, campagna o stato; non sostituire il mondo richiesto senza consenso.
+
 ## PASSO 1 — SOLO URL GITHUB / “INIZIAMO” / “AIUTAMI”
 
 Se il messaggio dell'utente contiene **soltanto** `https://github.com/massimilianobanini/divertoscopio` (anche con barra finale o link Markdown), da solo o accompagnato soltanto da «Iniziamo» o «Aiutami», e **non contiene una domanda o una richiesta specifica**, interpretalo come avvio implicito del Divertoscopio, equivalente a «Iniziamo». Mostra quindi il menu qui sotto, non una recensione del progetto, un riassunto del repository o una richiesta «come vuoi che ti aiuti?». Se invece l'utente fa una domanda concreta sul progetto o chiede esplicitamente un'analisi, rispondi a quella domanda senza forzare il menu.

@@ -303,6 +303,8 @@ Posizioni, porte, collegamenti e distanze note sono mantenuti nel canone testual
 
 ## Aggiornamento narrativo 05/12/2026 — istruzioni implementate, test aperti
 
+La regia multisensoriale è un contratto di istruzioni, non un motore percettivo o una misura di immersione. Pertinenza, continuità, accessibilità, agency, spoiler, lunghezza delle risposte e latenza effettiva restano da verificare in chat indipendenti e actual play; nessun aumento del divertimento è attestato.
+
 Il contratto CORE integra scene giocabili, aiuto adattivo e conseguenze emergenti; il protocollo CHASE è on-demand, con routing distinto 2014/2024. La disponibilità delle procedure ufficiali dipende da fonte ed edizione consentite, non si promette copertura DMG completa né si ripubblicano tabelle non autorizzate. In assenza di procedura verificabile si può usare solo il ruleset noto o una variante originale/ruling concordato e dichiarato. Audit statico e dry-run di progettazione documentati in [tests/NARRATIVE-CHASE-AUDIT.md](tests/NARRATIVE-CHASE-AUDIT.md). I test indipendenti in chat, latenza, memoria e actual play descritti in [tests/NARRATIVE-CHASE-REGRESSION.md](tests/NARRATIVE-CHASE-REGRESSION.md) restano aperti; nessun punteggio umano attribuito. La persistenza di thread segreti fra chat è condizionata alla disponibilità reale di uno stato autorizzato separato; il checkpoint del giocatore resta senza spoiler. Nessuna modifica a confidence, garanzia, modalità di supporto o stato di validazione.
 
 ## Reliability & Continuity — validazione aperta

@@ -91,7 +91,7 @@ La matrice pubblica corrente è in **[SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md)**, u
 
 **Confidence convenzionale di supporto: non è una probabilità di divertimento, una misura della copertura integrale o una garanzia di correttezza di ogni ruling.**
 
-Quando scegli un sistema, il Divertoscopio mostra una sola nota breve con livello convenzionale e modalità (85% D&D 2014, 65% altri percorsi storici valutati; nuovi profili di assistenza NON VALUTATO; per l'overlay Family & Mixed Age vale il sistema base); per sistemi o edizioni fuori registro non inventa un numero. Il livello di una route assistita/alternativa non certifica gioco autonomo o RAW.
+Quando scegli un sistema, il Divertoscopio mostra una sola nota breve con livello convenzionale e modalità (65% per tutti i percorsi pubblici registrati; per l'overlay Family & Mixed Age vale il sistema base); per sistemi o edizioni fuori registro non inventa un numero. Il livello di una route assistita/alternativa non certifica gioco autonomo o RAW.
 
 Per giocare, puoi scrivere per esempio:
 

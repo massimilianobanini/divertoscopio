@@ -17,6 +17,14 @@ class ExpandedRoutes(unittest.TestCase):
                 key=alias.strip().casefold()
                 if key in aliases:self.assertEqual(aliases[key],id.strip())
                 aliases[key]=id.strip()
+    def test_uniform_public_confidence_without_new_routes(self):
+        support=(ROOT/'SYSTEM-SUPPORT.md').read_text(encoding='utf-8')
+        rows=re.findall(r'^\| ([\w-]+) \| (65%|85%|NON VALUTATO) \|',support,re.M)
+        self.assertEqual(len(rows),len(NEW|OLD))
+        self.assertEqual({id for id,value in rows},NEW|OLD)
+        self.assertTrue(all(value=='65%' for id,value in rows))
+        self.assertIn('Nessun valore per sistemi non pubblicati',support)
+        self.assertIn("Per l'overlay Family & Mixed Age vale il sistema base",support)
     def test_every_new_profile_assisted_only(self):
         for id in NEW:
             with self.subTest(id=id):
@@ -32,11 +40,27 @@ class ExpandedRoutes(unittest.TestCase):
         for id in NEW:
             with self.subTest(id=id):
                 p=ROOT/'adapters'/id
-                self.assertIn(f'| {id} | NON VALUTATO |',support)
+                self.assertIn(f'| {id} | 65% |',support)
                 for name in ('ADAPTER.md','QUICKSTART.md','CULTURAL-REFERENCES.md','SOURCES.md','NOTICE.md','REFERENCES.md'):
                     self.assertTrue((p/name).is_file())
                     self.assertNotRegex((p/name).read_text(),r'https://(?:drive|docs)\.google\.com/|/mnt/data/|PRIVATO\.zip')
                 self.assertFalse(any(p.glob('*.py')))
+    def test_scoped_help_is_not_blocked_by_play_mode(self):
+        idx=json.loads((ROOT/'library/RULES-INDEX.json').read_text())
+        affected=0
+        for p in idx['profiles']:
+            if p['id'] not in NEW: continue
+            q=(ROOT/p['quickstart']['path']).read_text()
+            self.assertNotIn('Il tavolo conferma la regola e i risultati effettivi nei limiti consentiti.',q)
+            self.assertIn('Completa direttamente le singole operazioni verificate e lecite',q)
+            self.assertIn('Restano i limiti specifici del profilo',q)
+            affected+=1
+        self.assertEqual(affected,44)
+        for path, phrase in [('core/CORE.md','Assistenza per singola operazione'),('library/RULES-LOOKUP.md','Operazione prima dell’etichetta'),('library/INDEPENDENT-ASSISTANCE.md','Capacità disponibili per operazione'),('SYSTEM-SUPPORT.md','Lo STOP sul PLAY autonomo non è un divieto generale')]:
+            self.assertIn(phrase,(ROOT/path).read_text())
+        swade=(ROOT/'adapters/swade/ADAPTER.md').read_text()
+        self.assertIn('Non inserire, chiedere, caricare, riassumere, elaborare o ricostruire',swade)
+        self.assertIn('senza arbitraggio RAW',swade)
     def test_settings_are_not_rulesets(self):
         for id in ('eberron','journey-to-ragnarok'):
             with self.assertRaises(ValueError):lookup(id,root=ROOT)

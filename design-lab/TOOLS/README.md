@@ -13,6 +13,7 @@ Conserva i file nella struttura originale, tutti dalla medesima revisione pubbli
 | Motore regole | rule_engine.py, project_io.py | Gli stessi schemi e jsonschema |
 | Audit/regressioni | playtest.py, rule_engine.py, project_io.py | Gli stessi schemi e jsonschema |
 | Schede/talenti/espansioni | creative_tools.py, project_io.py | Gli stessi schemi e jsonschema |
+| Controllo dichiarativo ibrido | hybrid_check.py, project_io.py | Solo libreria standard; nessuno schema di progetto per il controllo del piano |
 | Kit | export_kit.py, creative_tools.py, project_io.py | Gli stessi schemi e jsonschema |
 
 Se l’ambiente non consente di recuperare o eseguire questi file, continua con progettazione assistita, calcoli verificabili e salvataggio testuale copiabile, esplicitando il limite. Non inventare file, hash o simulazioni. Test pubblici sintetici: `python -m unittest discover -s design-lab/TESTS -p 'test_*.py' -v`. Non sono test con giocatori reali.

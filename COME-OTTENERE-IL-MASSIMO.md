@@ -73,7 +73,7 @@ Le preferenze possono cambiare. Non occorre configurare tutto prima della prima 
 
 ### Fonti: tre livelli facoltativi, stesso gioco
 
-- **Universale (default):** Core e adapter pubblici disponibili; niente upload o ricerca esterna obbligatori.
+- **Universale (default):** Core e adapter pubblici disponibili; niente upload o ricerca esterna obbligatori per te. Per una regola necessaria e non accertata, il Divertoscopio tenta una ricerca mirata se disponibile e consentita; puoi chiedere di non usare il web.
 - **Ottimizzato:** scegli tu fonti specifiche legittime (per esempio un chiarimento ufficiale) da consultare quando servono.
 - **Specializzato:** fornisci nella tua chat soltanto materiale pertinente per cui disponi dei diritti d’uso necessari, compreso l’uso tramite AI. L’acquisto non equivale automaticamente a tale autorizzazione.
 

@@ -86,7 +86,7 @@ Per i percorsi effettivi consulta [SYSTEM-SUPPORT.md](SYSTEM-SUPPORT.md). La dis
 Scegli un sistema con nome ed edizione dopo il gate, oppure «Altro» nel menu rapido. Nessuna sostituzione implicita. La valutazione della fedeltà resta distinta dall’accesso al profilo.
 
 
-Per avvio rapido specifico e scelta guidata consulta [SYSTEM-QUICKSTARTS.md](SYSTEM-QUICKSTARTS.md). Il livello convenzionale è quello del percorso nel registro SYSTEM-SUPPORT (85% D&D 2014, 65% per gli altri percorsi storici valutati; nuovi profili NON VALUTATO). La modalità reale e i prerequisiti prevalgono; per assistenza o scelta alternativa il numero non misura gioco autonomo.
+Per avvio rapido specifico e scelta guidata consulta [SYSTEM-QUICKSTARTS.md](SYSTEM-QUICKSTARTS.md). Il livello convenzionale è quello del percorso nel registro SYSTEM-SUPPORT (65% per tutti i percorsi pubblici registrati; per l’overlay Family & Mixed Age vale il sistema base). La modalità reale e i prerequisiti prevalgono; per assistenza o scelta alternativa il numero non misura gioco autonomo.
 
 Per capire le differenze attraverso esempi di gioco, consulta [Quale gioco di ruolo scegliere?](QUALE-GDR-SCEGLIERE.md), solo quando l’utente chiede consiglio o vuole confrontare i giochi. Le schede dei profili sono collegate dalla guida; nessuna nuova scelta obbligatoria.
 

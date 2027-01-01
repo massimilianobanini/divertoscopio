@@ -18,4 +18,26 @@ class RulesLookup(unittest.TestCase):
         idx=json.loads((ROOT/'library/RULES-INDEX.json').read_text());known={p['id']:p['source_metadata'] for p in idx['profiles'] if p['source_metadata'] is not None};self.assertEqual(set(known),{'dnd_2014','dnd_2024','daggerheart_srd20','everyone-is-john-2002'});self.assertEqual(known['dnd_2014']['version'],'SRD 5.1');self.assertEqual(known['dnd_2024']['version'],'SRD 5.2.1');self.assertEqual(known['daggerheart_srd20']['license'],'DPCGL 2.0')
     def test_no_preload(self):
         b=(ROOT/'BOOTSTRAP.md').read_text();self.assertNotIn('RULES-INDEX.json',b);self.assertNotIn('record_roll',b);self.assertNotIn('math_lab.py',b)
+    def test_selective_public_lookup_contract(self):
+        # Structural contract only; not a claim that a host searched the web.
+        t=(ROOT/'library/RULES-LOOKUP.md').read_text(encoding='utf-8')
+        for marker in ('Recupero autonomo mirato (post-gate)', 'mai prima del gate',
+                       'LIVE narrativo semplice', 'rifiuto esplicito del web',
+                       'Non usare REFERENCES per il lookup ordinario',
+                       'Un divieto applicabile non viene aggirato',
+                       'non ampliare la modalità in SYSTEM-SUPPORT',
+                       'RAW_VERIFICATO', 'NON_VERIFICATA', 'non attestano una licenza'):
+            with self.subTest(marker=marker): self.assertIn(marker,t)
+        core=(ROOT/'core/CORE.md').read_text(encoding='utf-8')
+        self.assertIn('senza imporre un cambio di livello',core)
+        self.assertIn('prima di rinunciare, senza delegare ricerche evitabili',core)
+        fast=(ROOT/'fast-master/RULES.md').read_text(encoding='utf-8')
+        self.assertIn('Nessuna ricerca automatica per LIVE narrativo',fast)
+        self.assertNotIn('Nessuna ricerca automatica o trasferimento',fast)
+    def test_lookup_preserves_specific_publisher_limits(self):
+        swade=(ROOT/'adapters/swade/ADAPTER.md').read_text(encoding='utf-8')
+        self.assertIn('Non inserire, chiedere, caricare, riassumere, elaborare o ricostruire contenuti di pubblicazioni Pinnacle',swade)
+        for profile in ('vampiri-v5','green-oaks-2022'):
+            self.assertIn('assistenza al tavolo', (ROOT/'adapters'/profile/'ADAPTER.md').read_text(encoding='utf-8'))
+        self.assertNotIn('RULES-LOOKUP.md',(ROOT/'BOOTSTRAP.md').read_text(encoding='utf-8'))
 if __name__=='__main__':unittest.main()

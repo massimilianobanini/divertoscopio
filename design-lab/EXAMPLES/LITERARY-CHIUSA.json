@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.2",
+  "project_id": "chiusa-promesse-demo",
+  "title": "La chiusa delle due promesse",
+  "rules_version": "0.1.1",
+  "revision": 1,
+  "goal": "Prototipo originale di conflitto tematico fra promesse e risorse condivise, senza adattamento di opere.",
+  "mode": "DESIGN",
+  "decisions": [
+    {
+      "id": "choices",
+      "area": "ME",
+      "status": "DECISA",
+      "text": "Due unità di acqua, due promesse. Ogni scelta consuma un turno: consegna 2 alla clinica oppure 1 alla clinica e 1 ai campi in azioni separate, oppure 2 ai campi; attendi o rinuncia. Massimo due turni. Una consegna per destinatario. Nessuna azione dopo la fine.",
+      "depends_on": []
+    }
+  ],
+  "pending": [],
+  "changelog": [
+    "Formalizzazione delle procedure approvata; prove precedenti restano congelate."
+  ],
+  "sections": {
+    "world": [],
+    "campaign": [],
+    "playtest": [],
+    "expansions": [],
+    "materials": [
+      {
+        "id": "dl-rule-engine-v1",
+        "title": "Procedure formalizzate approvate",
+        "content": "{\"actions\":{\"clinic1\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":1,\"field\":\"clinic\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.clinic\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"clinic2\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":2,\"field\":\"clinic\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.clinic\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"farm1\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":1,\"field\":\"farm\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.farm\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},1],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"farm2\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"sub\"},\"field\":\"water\"},{\"expr\":2,\"field\":\"farm\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"},{\"args\":[{\"ref\":\"state.farm\"},0],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},2],\"op\":\"ge\"}],\"inputs\":{},\"rule\":\"choices\"},\"leave\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"},{\"expr\":1,\"field\":\"abandon\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"}],\"inputs\":{},\"rule\":\"choices\"},\"wait\":{\"effects\":[{\"expr\":{\"args\":[{\"ref\":\"state.turn\"},1],\"op\":\"add\"},\"field\":\"turn\"}],\"guards\":[{\"args\":[{\"ref\":\"derived.terminal\"}],\"op\":\"not\"}],\"inputs\":{},\"rule\":\"choices\"}},\"approved_sha256\":\"13a869cf2f19ba39e79e85cfcd6e2093ab6cd5dacc24c1dc7c5d88ed4bedba8f\",\"derived\":[{\"expr\":{\"args\":[{\"args\":[{\"args\":[{\"ref\":\"state.turn\"},2],\"op\":\"eq\"},{\"args\":[{\"ref\":\"state.water\"},0],\"op\":\"eq\"}],\"op\":\"or\"},{\"args\":[{\"ref\":\"state.abandon\"},1],\"op\":\"eq\"}],\"op\":\"or\"},\"id\":\"terminal\",\"rule\":\"choices\"}],\"fields\":{\"abandon\":{\"initial\":0,\"max\":1,\"min\":0},\"clinic\":{\"initial\":0,\"max\":2,\"min\":0},\"farm\":{\"initial\":0,\"max\":2,\"min\":0},\"turn\":{\"initial\":0,\"max\":2,\"min\":0},\"water\":{\"initial\":2,\"max\":2,\"min\":0}},\"format\":\"DL-RULES-1\"}"
+      }
+    ]
+  },
+  "resume": {
+    "last_decision": null,
+    "next_step": "Dopo approvazione, prova la prima scelta.",
+    "warnings": []
+  },
+  "lineage": null
+}

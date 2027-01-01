@@ -342,3 +342,15 @@ Questa toolbox esiste per **ridurre lavoro che non crea divertimento e aumentare
 FAST LIVE: consegna prima lo spunto immediatamente utilizzabile; nessun caricamento preventivo. Il Core resta owner di agency, causalità, Actionable Information e stato. Non duplicare i contratti.
 
 **Revisione campagna su richiesta:** per un backup Integrità già disponibile, [Vault privato](../modules/INTEGRITA.md) può evidenziare cambi di fatti, audience e scadenze; non aprire durante FAST LIVE. Verificare a mano i legami causali e le timeline non strutturate. Appunti esterni sono proposte, non canone.
+
+## Regia comica selettiva — dialoghi, ascolto e rivelazioni
+Questi spunti sono facoltativi e utilizzabili in qualsiasi genere, nel perimetro del contratto REGIA COMICA del CORE; non sono regole né una nuova autorità. Il Master sceglie 1–3 tecniche pertinenti secondo la procedura on-demand esistente.
+
+### Parola interrotta e reinterpretazione
+Un PNG impulsivo comincia una frase inopportuna; un altro tenta di salvare la situazione attribuendo al frammento un significato diverso, plausibile e coerente con la propria motivazione. Esempio originale: «Il suo piano è assur—»; la collega interviene: «Assurdamente ambizioso, capitano». Il destinatario può accettare, sospettare o chiedere spiegazioni. Non completare al posto del giocatore una frase del suo PG; un tentativo di interruzione non gli toglie la parola. Nessun successo sociale garantito.
+
+### Equivoco percettivo e rivelazione differita
+Un cartografo usa tappi di feltro per proteggersi da un compagno prolisso, annuendo per abitudine durante un briefing. Più tardi, al bivio, può togliersi i tappi e chiedere quale strada sia stata concordata, proporre una soluzione autonoma fondata sulla propria carta, oppure agire secondo le informazioni che possiede davvero. Stabilisci prima l'impedimento, la sua portata e il periodo pertinente; non inventare dopo una causa per ottenere la battuta. Un gesto non dimostra comprensione, assenso o consenso. Non attribuire al PNG parole o segreti che non ha potuto percepire, a meno di una fonte indipendente stabilita. Non dedurre incapacità dal silenzio o dalla disabilità; il comico nasce dall'equivoco contestuale, non dalla disabilità.
+
+### Richiamo e conseguenze
+Il tratto può ricorrere o rimanere semplice colore. Una rivelazione può trasformare un malinteso in un'opportunità, un errore o un intervento competente: non impone un esito, non aggira regole, non obbliga il gruppo a seguire la soluzione e non deve avvenire se fuori tono. Riusa fatti, conoscenze e thread esistenti solo se materiali; conserva l'impedimento e il suo cambiamento anche dopo una ripresa, se lo stato è disponibile. In FAST LIVE offri al massimo lo spunto pertinente entro il budget già stabilito, senza caricamento preventivo.

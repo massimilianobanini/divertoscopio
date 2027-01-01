@@ -10,3 +10,5 @@ Ogni scena contiene una domanda e un indizio accessibile con un'azione pertinent
 
 ## La fiera delle invenzioni — variante rapida comica a carte
 Mazzo dimostrativo di sei carte numerate 1–6, mescolato; pesca senza reinserimento. 1–2 contrattempo, 3–4 risultato con costo, 5–6 successo. Se il mazzo è vuoto, rimescola gli scarti. Ogni turno dichiara un'invenzione e una conseguenza temuta, pesca e narra rispettando l'esito; gli altri propongono conseguenze, l'autore di turno sceglie quella compatibile. Chi dice «passo» conclude il proprio turno senza pescare né inventare un oggetto. Fine dopo tre turni per persona, contando anche i passaggi. Ipotesi: comicità da conseguenze impreviste, non da stereotipi imposti.
+
+Per un esempio specifico di fusione su percorso, soltanto dopo richiesta pertinente: [Il sentiero dei fari](HYBRID-PERCORSO.md). È un prototipo originale isolato, non un regolamento di terzi e non una prova con persone.

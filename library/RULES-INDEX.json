@@ -8,7 +8,7 @@
       "edition": "D&D 2014 / SRD 5.1",
       "mode": "SRD",
       "path": "adapters/5e-srd51/ADAPTER.md",
-      "sha256": "f46600d66706ba9dcef648984dc385e51f14defc764d4ace482ad8c69d0c40c4",
+      "sha256": "89d18fedfb1bf8c3ac43e07d02f0d4b09f5c0300f660d70be2c4b14043d47c73",
       "source_metadata": {
         "source": "https://dnd.wizards.com/resources/systems-reference-document",
         "version": "SRD 5.1",
@@ -33,7 +33,7 @@
       "edition": "D&D 2024 / SRD 5.2.1",
       "mode": "SRD",
       "path": "adapters/5e-srd521/ADAPTER.md",
-      "sha256": "aa96858f44f4f5711fd7851a258155f7708e9f9af3091396b10229ea67ffbbec",
+      "sha256": "3ebc713e0c44cd52e60a4dc276c134ecb154af453989478a5f2f2a665be16bc2",
       "source_metadata": {
         "source": "https://www.dndbeyond.com/srd",
         "version": "SRD 5.2.1",
@@ -58,7 +58,7 @@
       "edition": "Daggerheart / SRD 2.0",
       "mode": "LEGACY",
       "path": "adapters/dh-srd20/ADAPTER.md",
-      "sha256": "f3be2b5f0d873582d4bd9e65b1524b918830a9a558d71f2473d64c56acba2c61",
+      "sha256": "d440675ab94c1c5b28d8de45abb0eb2f7423112c42c308653062be9495d8f2ca",
       "source_metadata": {
         "source": "https://www.daggerheart.com/srd/",
         "version": "SRD 2.0",
@@ -84,7 +84,7 @@
       "edition": "Blades in the Dark / base 2017 / SRD",
       "mode": "SRD",
       "path": "adapters/blades-in-the-dark/ADAPTER.md",
-      "sha256": "0d910acd7d4e0852fe7d08de0aa9ecd9d309ccd80360945b93be2b3fa286b3d1",
+      "sha256": "eab2b76be1c333de8014097c3e1a4269df5c8586753abd5cd401265c58b38e9d",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated",
@@ -508,7 +508,7 @@
       "edition": "7th Sea / seconda edizione Core",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/7th-sea-2e/ADAPTER.md",
-      "sha256": "0e87e3371f0affcec257b5f30f3e36009896ae6b50dba0ea58d66ff8da5bc2c9",
+      "sha256": "014483d5a6230b07cdf2c5a13d305e177dfc91e77f6f5f74e1e3e664f1ea8b47",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated",
@@ -548,7 +548,7 @@
       "edition": "Cyberpunk RED / core RED con errata pertinente",
       "mode": "AUSILIO_ASSISTITO",
       "path": "adapters/cyberpunk-red/ADAPTER.md",
-      "sha256": "66385943fea17c0d3b98bab70c85b92e719e8c52a636adc91de4918cc16ca767",
+      "sha256": "b461415fcffb9f1aa35ef7459be9da57608b1f1e9b73201abb3718c2a2c12f22",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated",
@@ -588,7 +588,7 @@
       "edition": "Savage Worlds / Adventure Edition",
       "mode": "SCELTA_ALTERNATIVA",
       "path": "adapters/swade/ADAPTER.md",
-      "sha256": "0d884863c4c7656d13ec06bcc93175c6f2c94377f453f43bab29d8aba8f1b261",
+      "sha256": "a085b75484cbf22e2abc46118f1012139983651be469c6aae752f1020f402234",
       "source_metadata": null,
       "notice": "ADAPTER-NOTICES.md",
       "review": "existing repository metadata; external source not independently revalidated",
@@ -711,7 +711,7 @@
       "quickstart": {
         "path": "adapters/everyone-is-john-2002/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "7645af751d6727aeaef6d1c52dcaac21d7864a31e8850262c018f617a1666bc4"
+        "sha256": "2ee404a7f8ce54f97f74de4188f5ec31c48777f89202530c72b737438b7490d5"
       }
     },
     {
@@ -737,7 +737,7 @@
       "quickstart": {
         "path": "adapters/ars-magica-5e-standard/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "bab95ce584d0c89c247d97b5b2c1b9f892dbb29659985df466d59e87c8013aa6"
+        "sha256": "87e63ece7f1c290e3c952a76609138062f0bcae9c7cb1e20de4abc2a396413e3"
       }
     },
     {
@@ -763,7 +763,7 @@
       "quickstart": {
         "path": "adapters/breathless-2e/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "e7b9f99cf9ffe7155182084fc3eb8b345122d50509863815823b58b96d4f1dc7"
+        "sha256": "52af8cf0c9e873681288e28c8807e351bf20332d04a78840dec5e049eb21c035"
       }
     },
     {
@@ -789,7 +789,7 @@
       "quickstart": {
         "path": "adapters/wildsea-basic-2023/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "7de24016c2bb1007cf99a6d568d8800cfebebd9c7e992174288a7ef7de9759fe"
+        "sha256": "11e98a2114f40e846d87b010dac035630b19bec92d193e9a175758cee39b17f1"
       }
     },
     {
@@ -809,7 +809,7 @@
       "quickstart": {
         "path": "adapters/city-of-mist-original/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "ac9ff935f84e8e9973b033ef3d336f9e247a575bd8a8fa8ab0892540fdbcebd2"
+        "sha256": "4c099e1d810790b69ebd63545d24b2625d5508878fdb2e200ba7530c69c38f02"
       }
     },
     {
@@ -817,7 +817,7 @@
       "edition": "Pokérole / Corebook 2.0 WIP",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/pokerole-2e/ADAPTER.md",
-      "sha256": "388997569130af136d189c812b5931cbffe8ae0dd12c2b0cf7cf28e04f1d5d07",
+      "sha256": "b7fd66900bf28b887a01176715a77c8bcf11101c41fb8d320dab18fb9834b81e",
       "source_metadata": null,
       "notice": "adapters/pokerole-2e/NOTICE.md",
       "review": "scoped assistance; no autonomous RAW claim",
@@ -829,7 +829,7 @@
       "quickstart": {
         "path": "adapters/pokerole-2e/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "f95762e84a03f1e7436038ad3c86e776af50710f9a6c2eabde07c5b2166a99c2"
+        "sha256": "8c0db977f6ec65df68b4d1e0f237c0156d776452c2d24454df5bb09d3107b00b"
       }
     },
     {
@@ -849,7 +849,7 @@
       "quickstart": {
         "path": "adapters/mythic-gme-2e/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "85961c71ddce38e69fb356e1188f956d00af7c02e8f8545f3b424549fd0671a0"
+        "sha256": "57ca3f5d5bef837ebdd6a8d9ef415095e63c94b730559c07b87bfcdba6627091"
       }
     },
     {
@@ -869,7 +869,7 @@
       "quickstart": {
         "path": "adapters/ryuutama-en/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "7c9dfb9c1f1e279d8c71f6424a71777e203bd5b44c93c2abb0914d0bea6d41fe"
+        "sha256": "ab3f9dc2321e71f51ce76e4530326dc0b442792970b7730a95a57efe9be5d9c8"
       }
     },
     {
@@ -889,7 +889,7 @@
       "quickstart": {
         "path": "adapters/cryptid-creeks-2024/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "f8b9820170feba4105910f4a0fc6fd728d6819ce4e34d8dcd3c00b973d87a883"
+        "sha256": "6d41e4ae655028215143ca4adedf977122a2f53ea1e02b833bdab2bcfe19e26f"
       }
     },
     {
@@ -909,7 +909,7 @@
       "quickstart": {
         "path": "adapters/critical-sanctuary-en/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "20a2aa2e8b93d6170a98c9d00f4260a168752008e8afcca9c1cc024a81604288"
+        "sha256": "6026d9bf6cbcffb750dfbf9ef775ad8d13ec682e67bbf1c5fc9fb44e696b8a58"
       }
     },
     {
@@ -935,7 +935,7 @@
       "quickstart": {
         "path": "adapters/fate-of-cthulhu/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "816a9109c95edd69e2c75dde5a5b8a2ce3d4c59ad6892f9f8d971385324dbd4a"
+        "sha256": "83ef9a1095dff7d0d30b7a589f4ad72a9e6bbdf471dad9dfd7730a16e6fecf6f"
       }
     },
     {
@@ -961,7 +961,7 @@
       "quickstart": {
         "path": "adapters/pathfinder-2e-remaster/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "5ac6b0aad26815a3483f64876e2f3e39796dec9f4958ec9b19e6bd42ed360910"
+        "sha256": "46fca3f4249299af7bb6061dd7eefc7f9c0b9ae74526b2e3fc3052b32f530fe6"
       }
     },
     {
@@ -981,7 +981,7 @@
       "quickstart": {
         "path": "adapters/cthulhu-confidential/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "aaefab175492a958b9b53dc286a189eb46b1262023e3fbad71fa96d925aff8ed"
+        "sha256": "bd44c1eb9fe72cbccb409936f06dcdec9425f6923c772307a98552d021eaa9b7"
       }
     },
     {
@@ -1001,7 +1001,7 @@
       "quickstart": {
         "path": "adapters/broken-compass-2020/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "6f7ee17da3cdebdf53b2e23131f718e803d64f0a6070cd917901892f117b106d"
+        "sha256": "ec42fd8f63760dc44bee4b13cf53100619b6f11925f91e47f390e5eef1138019"
       }
     },
     {
@@ -1021,7 +1021,7 @@
       "quickstart": {
         "path": "adapters/bluebeards-bride/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "d53e8ab97713461e2b8bf17197c9ad58aa67685d79629b378e9f2aff52cbdf13"
+        "sha256": "b850960e31723e339e77c8a12e977779c9a846bbc66807cae9dc5fae155f616f"
       }
     },
     {
@@ -1041,7 +1041,7 @@
       "quickstart": {
         "path": "adapters/spire-core/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "2523e7f0e3a5ba53cf12b4428319f2ecd36811e9db47367af319492d3eac8a90"
+        "sha256": "9cdbe78c2ceb6aae3efdec7848b4c1f49a68a185ec4b4ccedb48a1d371d69e99"
       }
     },
     {
@@ -1061,7 +1061,7 @@
       "quickstart": {
         "path": "adapters/one-ring-2e/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "8550738bbc681cd5bc00d1880efbf5cd39cf2324094ce3c96d51011b05cb85c2"
+        "sha256": "adec69d7249ffed83f74b6c8c9fb9154ca1ce793f965a9a089658de3bcc4ff95"
       }
     },
     {
@@ -1081,7 +1081,7 @@
       "quickstart": {
         "path": "adapters/dolmenwood/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "50e456d55d2cfd14271384a1dc934deb4d56eebb283af5a924bfb1abdd73dfd6"
+        "sha256": "f148d6472371e2fb79c83ec85463f138b6c68296af3d45626d412499986272b2"
       }
     },
     {
@@ -1101,7 +1101,7 @@
       "quickstart": {
         "path": "adapters/end-of-the-world-ffg/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "4646a52623d87b1189a89b4ccd41b4c833a95328c2151fc4465e940488cba0dd"
+        "sha256": "8b8dadfc25aef91e7df551f5e7a9979db246f28fbe32547cb3564ac448ebb8d8"
       }
     },
     {
@@ -1121,7 +1121,7 @@
       "quickstart": {
         "path": "adapters/vaesen-2020/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "db205e75cd1c6e8d80424acc5bc0b7a26069d469c4871067bbb934030dfb6918"
+        "sha256": "ebde6a676d7d297f669e61149f50b8f1589d04266eb1b9d7fe06b8ed800b52e4"
       }
     },
     {
@@ -1141,7 +1141,7 @@
       "quickstart": {
         "path": "adapters/wilderfeast-qs14/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "33c9266e82bea456bdb3baa813dedf31522116d6030490a83e101469a47c0c64"
+        "sha256": "d25fdcb57b06a06d3cfbca187f620e920235681b692354daed1c3d4f1eb37ab0"
       }
     },
     {
@@ -1161,7 +1161,7 @@
       "quickstart": {
         "path": "adapters/heart-core/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "20e6f2837629c8b02af4043a85c552c0851ee9d80b0fa8efe263a1fee8f28ea8"
+        "sha256": "8d5b02cf57d45738a23e7afacc8b42a2a0f18c5b5364efabf6a6bf9bb56348e5"
       }
     },
     {
@@ -1181,7 +1181,7 @@
       "quickstart": {
         "path": "adapters/nobi-nobi-thriller-en/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "c90ad14c9d7aa8d248d211621f50be992f966b4930b788d682d81da833afa690"
+        "sha256": "d5313753db4af582c62603713d2871e3d72e06eee0b3e091974d8eff7645d75a"
       }
     },
     {
@@ -1201,7 +1201,7 @@
       "quickstart": {
         "path": "adapters/cowboy-bebop-quickstart/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "8d8635b701dca1a7b17c41f0876629490113647a4e9828b8ab30998f7076b562"
+        "sha256": "cb6554a3fb1250b70f67230434b6b99969de4363ea073afc7ee5123793a7e4e7"
       }
     },
     {
@@ -1221,7 +1221,7 @@
       "quickstart": {
         "path": "adapters/brindlewood-bay-short/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "d6d8d9f07f8616884d9910600d05e721c7bcc630de6c98a591b2657978669459"
+        "sha256": "d6392ce0064a842c055bd0471cfeca80c176313e656a0dd7e35411df2deb2811"
       }
     },
     {
@@ -1241,7 +1241,7 @@
       "quickstart": {
         "path": "adapters/lovecraftesque-1e/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "62f419faee41252b1e03748cc88fbad627d8a84e2023d1448d174e2c03df7a72"
+        "sha256": "970a4000d71b8777b87f802e1be304bb790ac609d7f6decff0dd6554fe0d334d"
       }
     },
     {
@@ -1261,7 +1261,7 @@
       "quickstart": {
         "path": "adapters/wanderhome/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "906cb1033c767f62c02e187209eaad76f1a00eb55324bd1fb0945913147ef915"
+        "sha256": "21fdbc60c9ac6c01c21ac89cbbfb05dde6641e0c6a90defb71536a239187ebd9"
       }
     },
     {
@@ -1281,7 +1281,7 @@
       "quickstart": {
         "path": "adapters/household-2e/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "08fd70125d6191cd2e188359de9e2344dc85dd85c247d0f557b80361719c7b87"
+        "sha256": "b5f9b2f9380e7c7b995edd1db827d7f1a6210b9f79542af6dd4af66a48bec7e5"
       }
     },
     {
@@ -1301,7 +1301,7 @@
       "quickstart": {
         "path": "adapters/wfrp4/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "e645a973f486f755c3e589d01203cddf53fe88319bc2fe7c95c44066a4b91506"
+        "sha256": "57f4f657b43f0084ae65a2c8dbb13a944ec514d7b4a85c42f902c0bf4016747f"
       }
     },
     {
@@ -1321,7 +1321,7 @@
       "quickstart": {
         "path": "adapters/dark-heresy2e/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "2c516f1b568e86b8ff7b96ec4b365da8b277c6a8c583595d09ca0baec86adfd0"
+        "sha256": "de15416dff91ebaa7f32fd22d759e3bc863c6f2069a08c8542c1e9d99ef6089f"
       }
     },
     {
@@ -1341,7 +1341,7 @@
       "quickstart": {
         "path": "adapters/wrath-glory-2020/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "28cf87f2ec5851d6e1f88046b876cb976eb35a6302affb0fa6f709e56bc78c24"
+        "sha256": "e1a0e1e6ffc1b2f76018f4976ff161a917658701a61fba1de01bb203a92953fb"
       }
     },
     {
@@ -1361,7 +1361,7 @@
       "quickstart": {
         "path": "adapters/imperium-maledictum-2023/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "6af37e9ec837d3b7772cf5bdf89a5d65ca9b3392308842bbd6e5f7f44eb1bffc"
+        "sha256": "26a843990022008303846069a8e4a3ffaf5b594f9ef1bd4c189281505a48e57c"
       }
     },
     {
@@ -1381,7 +1381,7 @@
       "quickstart": {
         "path": "adapters/shadowdark/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "adf54f5cb6a1ee249397c35dce87fa6667d3cc9b162cc2328942bfd31109fa02"
+        "sha256": "7b4871559fd419343ec41afa77d00489e1710ae3fa78eda5442b8ff48e21437b"
       }
     },
     {
@@ -1401,7 +1401,7 @@
       "quickstart": {
         "path": "adapters/root-rpg/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "c31e53a7131635e48dd0e134f07f334042a0a77aed95fdda5a9299fd4cebabd9"
+        "sha256": "e4198bcc858afd8ed9915f92e926d10a31c96e62eddc5418cbf9f4d3a9cc2cf5"
       }
     },
     {
@@ -1421,7 +1421,7 @@
       "quickstart": {
         "path": "adapters/non-cedere-al-sonno-2006/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "0c3ed66ed1490b86c468fe60de43e0d74bce728398ad6148fe482182796c982a"
+        "sha256": "e308bcbf6d0d4ddac5a88e68fa4e59fea28bfbf7c35e7d421b6ff6859bc97dfa"
       }
     },
     {
@@ -1441,7 +1441,7 @@
       "quickstart": {
         "path": "adapters/star-wars-ffg/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "3309c6f93b2c8057ec84a35c2a4a40f8e345746b42dec069627258752fc89363"
+        "sha256": "f72e6b5eb5af1414ebd97a58772c216ee3c7eecc76a29e0b8c538286bcacec7e"
       }
     },
     {
@@ -1461,7 +1461,7 @@
       "quickstart": {
         "path": "adapters/ronin/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "a88c36fb7f0ea5e7220681ebc54e7fe57e851fca7152ff31eb74faf9bbaed2dd"
+        "sha256": "719b82572c93edc27be7f393dcefee05ed3317daccef26e74653f6a085a18596"
       }
     },
     {
@@ -1469,7 +1469,7 @@
       "edition": "Vampiri: The Masquerade / quinta edizione V5",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/vampiri-v5/ADAPTER.md",
-      "sha256": "960388eb81c7c936a7b152190f6d2607d92e4082d378e31c9a3265b0510816df",
+      "sha256": "02992386e4605d547790c825bc55c0f35efd23e19e5f51cb8e3f6bd50e78343f",
       "source_metadata": null,
       "notice": "adapters/vampiri-v5/NOTICE.md",
       "review": "scoped assistance; no autonomous RAW claim",
@@ -1481,7 +1481,7 @@
       "quickstart": {
         "path": "adapters/vampiri-v5/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "d4ebdcb0cd6ede87adb5f3ef79d949e793b46ed990bd1cf34bfbdfae4cb293d1"
+        "sha256": "b96f7a06b5eab880ad9c8cde62af954ecaa1916cea4d2647b8c37d3ba5357b2b"
       }
     },
     {
@@ -1501,7 +1501,7 @@
       "quickstart": {
         "path": "adapters/hunter-h5/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "290f59283945f19c15033535398a5b5e61bf9ed161062db45cf14e06233cd534"
+        "sha256": "66ba4bb180a275afb17255e5dce99b8686ef603a2ba0175325f4567b785eac22"
       }
     },
     {
@@ -1521,7 +1521,7 @@
       "quickstart": {
         "path": "adapters/werewolf-w5/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "e4fb3e2c0325d8dc31208a636002cd9203fb7d55f9d2728f393610a85ccb4572"
+        "sha256": "8e37019b626bb59ec7d128f70d427ebccac6228b682e76f6e073453a393071e4"
       }
     },
     {
@@ -1529,7 +1529,7 @@
       "edition": "Green Oaks / base Briscola / Super Tombola solo su scelta",
       "mode": "INDIPENDENTE_ASSISTITO",
       "path": "adapters/green-oaks-2022/ADAPTER.md",
-      "sha256": "4729546309fdabcdb43eec90a1b6f63c22fc7c0e4694b72910397e7435ccfda5",
+      "sha256": "a4a50c9648a657cca098737de24b7e27a0efd3b16043f35fb25ce01e34c977ec",
       "source_metadata": null,
       "notice": "adapters/green-oaks-2022/NOTICE.md",
       "review": "scoped assistance; no autonomous RAW claim",
@@ -1541,7 +1541,7 @@
       "quickstart": {
         "path": "adapters/green-oaks-2022/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "5913ca2e0f2ad6424ded7807c09d63ef82871002dc01604dfc73c5c55592444f"
+        "sha256": "c0df60e9afd6a38af1b57d061f2c39d0255b8b9b5930f23060838198eb96bc02"
       }
     },
     {
@@ -1561,7 +1561,7 @@
       "quickstart": {
         "path": "adapters/fabula-ultima/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "ddf01f0cc1307769a507bb599a058caf8e47f45739d489a9d3566852e431caf3"
+        "sha256": "ae9d44881470a00a716dc17441ab54dabaf1977ac8ecb419c66a8d187c7afa74"
       }
     },
     {
@@ -1581,7 +1581,7 @@
       "quickstart": {
         "path": "adapters/dragonbane/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "55649031dbf136b1fcf5b21e7317e81fe7f1b319ce768aa62395359bf4baf28b"
+        "sha256": "2eaaef57afde9d38526cff994a46c5ab91aa1b0a864d84e6e0fb7afcc431fce0"
       }
     },
     {
@@ -1601,7 +1601,7 @@
       "quickstart": {
         "path": "adapters/troika/QUICKSTART.md",
         "mode": "assist",
-        "sha256": "d1d8edcf6bb0e75428e1a8158e6fb055b4c4b8dcad9b4fc589e000cad9aa3e0f"
+        "sha256": "49902d72675f3b36985e063facea86cea988efd7c73a62aa5e1af4f870a05903"
       }
     }
   ],
@@ -1611,6 +1611,13 @@
       "sha256": "8bb4155f527b6a621ad080c76e67b0af2f521518d3dbc457c67da9340b5cc751",
       "notice": "library/calculators/gumshoe-one-2-one/LICENSE-NOTICE.md",
       "notice_sha256": "9918c54ef1be33c65d34cd1ec66a03d552b5a0895f8e1d62f6e5617bc6b46a45",
+      "scope": "generic_only"
+    },
+    "partition-tools": {
+      "path": "library/calculators/partition-tools/calculator.py",
+      "sha256": "b447f095c22953390868c4f6980e9d3454cd5929fda542b20645c1cbfd713d27",
+      "notice": "library/calculators/partition-tools/LICENSE-NOTICE.md",
+      "notice_sha256": "fb135e1c23c0905ca04c56647bfad72573e7c2e137788af5e9777f73541fc6cf",
       "scope": "generic_only"
     }
   },

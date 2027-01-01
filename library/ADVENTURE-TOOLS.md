@@ -35,3 +35,6 @@ Se serve un seme originale dopo il gate, consulta [Regia per generi](GENRE-CRAFT
 
 ## Verifica di una scelta durante una missione articolata
 Prima di confermare una decisione con costo, verifica che l'informazione e le risorse che la rendevano possibile siano ancora attuali. Se un altro attore modifica il presupposto, lascia intatti i tiri e i costi già registrati e chiedi soltanto una nuova scelta per il ramo interessato. Per un impegno collettivo non confondere assenso di un attore e consenso degli altri; il Journal riceve soltanto il risultato autorizzato. Distingui scadenza fittizia, tempo reale e tempo di esecuzione del messaggio; nessun avanzamento automatico perché è arrivato un nuovo messaggio. Per ambientazioni e versioni consulta, se necessario, [Assistenza alle ambientazioni](SETTING-ASSISTANCE.md).
+
+## Conflitti tematici originali
+Se l'utente richiede un riferimento letterario, usa il percorso facoltativo [LITERARY/START.md](../design-lab/LITERARY/START.md); senza tale richiesta non introdurre citazioni o imitazioni. Trasforma un tema in scelte, costi e conseguenze giocabili, non in una lezione o in un finale obbligato. Una fonte di ispirazione non autorizza nuovi effetti RAW.

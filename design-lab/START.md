@@ -35,3 +35,9 @@ Per «prova a rompere il mio GDR», «cerca difetti», «testa le regole», «qu
 Per esplorare una singola area usa DESIGN-TREE.md e BRANCHES/INDEX.json; carica solo il file specialistico pertinente. Per schede, talenti ed espansioni, consulta CREATIVE-TOOLS.md. Le capacità creative sono guide, non promesse di automazione. Nessuna attivazione di espansioni o modifica di regole senza consenso.
 
 Per «preparami tutto per giocare», manuali, schede da condividere, kit e materiali per amici carica solo EXPORT/START.md (TEMPLATES.md e SPEC.md al bisogno). Distingui sempre backup privato da kit condivisibile. Anteprima separata per destinatario, consenso sui contenuti esatti, file verificato; nessun nuovo menu obbligatorio.
+
+Per un progetto ibrido espresso in linguaggio naturale (GDR + gioco da tavolo, carte, puzzle o altro gioco), consulta HYBRID/START.md dopo il gate. Titolo noto o sconosciuto: stessa scoperta mirata, niente menu aggiuntivo, nessuna delega evitabile della ricerca; conserva salvataggi e consenso.
+
+Per un progetto letterario richiesto esplicitamente, consulta LITERARY/START.md dopo il gate. Non aprire un menu aggiuntivo; se è soltanto preparazione di avventura per un sistema esistente, resta nel Master.
+
+Per un progetto gastronomico esplicito, consulta EATING/START.md dopo il gate; proponi la modalità simbolica con la stessa efficacia della rappresentazione reale. Nessun acquisto o consumo necessario.

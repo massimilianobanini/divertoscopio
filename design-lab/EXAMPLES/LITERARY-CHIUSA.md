@@ -1,0 +1,8 @@
+# La chiusa delle due promesse — prototipo originale
+
+Una siccità ha ridotto l'acqua della cisterna a due unità. Alla chiusa, la custode ha promesso acqua sia alla clinica sia ai campi. La ruota di legno cigola, le pietre sono calde. La clinica può utilizzare una unità per i bisogni urgenti, due per la riserva; i campi una per le piantine, due per l'intero appezzamento. Il PG può scegliere a chi consegnarle: nessun esito è la risposta morale corretta. Non imporre il ruolo di custode, emozioni o obblighi non accettati. Non è un adattamento di un'opera.
+
+## Procedura astratta di prova
+Due unità d'acqua, due turni. In un turno puoi destinare 1 o 2 unità alla clinica o ai campi (una consegna per destinatario, finché c'è disponibilità), attendere oppure abbandonare il compito. Il turno avanza di uno. La prova termina con esaurimento dell'acqua, due turni completati o rinuncia. L'acqua non destinata rimane nella cisterna. Gli esiti sono quantità effettive consegnate e scelta compiuta, non punteggi morali. Il Master descrive conseguenze coerenti con quanto consegnato, senza decidere emozioni o inventare catastrofi per punire una scelta. In una partita reale il rifiuto può aprire altri sviluppi, non obbliga a ripetere il minigioco.
+
+Progetto dimostrativo [LITERARY-CHIUSA.json](LITERARY-CHIUSA.json), regole formalizzate nella copia di esempio. Usa Rule Engine e Project IO esistenti solo dopo consenso alla prova; nessun nuovo sistema o cambio RAW automatico. `clinic1`, `clinic2`, `farm1`, `farm2`, `wait`, `leave`; input vuoti. Valori fissati per il prototipo, non misure realistiche di necessità idrica. Nessun tiro richiesto. Il tema resta una scelta aperta; non dichiarare divertimento validato.

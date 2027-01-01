@@ -113,6 +113,35 @@ class Journal:
         return {'threads': sorted(k for k,t in s['threads'].items() if t['status'] in ('ACTIVE','DORMANT') and t['due'] is not None and t['due'] <= s['clock']),
                 'conditions': sorted(k for k,c in s['conditions'].items() if c['active'] and c['expires'] is not None and c['expires'] <= s['clock'])}
 
+    def review_world_threads(self, thread_ids, *, authorized=False):
+        """Private Master-only projection of selected threads; never execute triggers."""
+        require(authorized is True, 'serve un Master autorizzato')
+        require(type(thread_ids) in (tuple, list) and len(thread_ids) <= 32
+                and all(neutral_id(k) for k in thread_ids), 'selezione non valida')
+        require(len(set(thread_ids)) == len(thread_ids), 'ID duplicato')
+        s = self._state
+        rows = []
+        for key in thread_ids:
+            t = s['threads'].get(key)
+            if t is None:
+                rows.append({'id': key, 'review': 'UNKNOWN'})
+                continue
+            if t['status'] in ('RESOLVED', 'DISCARDED'):
+                review = 'CLOSED'
+            elif t['certainty'] == 'CANDIDATE':
+                review = 'REVIEW_CANDIDATE'
+            elif t['due'] is not None and t['due'] > s['clock']:
+                review = 'WAIT_TIME'
+            elif t['trigger'] is not None:
+                review = 'REVIEW_TRIGGER'
+            elif t['due'] is None:
+                review = 'UNSCHEDULED'
+            else:
+                review = 'REVIEW_DUE'
+            rows.append({'id': key, 'review': review, 'thread': copy.deepcopy(t)})
+        return {'clock': s['clock'], 'clock_unit': s['clock_unit'],
+                'revision': self.revision, 'threads': rows}
+
     @property
     def revision(self):
         return len(self._events)
@@ -256,6 +285,13 @@ class Journal:
             return {'id':event_id,'base':base,'kind':'adjudication','actor':None,'owner':None,'reason':reason,
                     'changes':[{'op':'roll','key':roll_id,'value':r}]}
         if event_id in self._receipts:
+            # Preserve the exact recorded reason, including a different language.
+            # Only the historical event identified by this receipt may supply it.
+            fingerprint, rev = self._receipts[event_id]
+            require(type(rev) is int and 1 <= rev <= self.revision, 'ricevuta incoerente')
+            recorded = self._events[rev-1]
+            require(recorded['id']==event_id and digest(recorded)==fingerprint, 'ricevuta incoerente')
+            reason = recorded['reason']
             existing = self._state['rolls'].get(roll_id)
             require(existing is not None, 'ID evento in conflitto')
             require(existing['actor']==actor and existing['sides']==sides and len(existing['results'])==count and existing['source']==source and existing['audience']==audience)
@@ -289,6 +325,30 @@ class Journal:
                 'pc_known':{a:[k for k in s['knowledge'].get(a,[]) if k in facts] for a in owned},
                 'facts': facts, 'your_turn': s['turn'] in owned if s['turn'] is not None else None}
         return {**view, 'visible_revision': digest(view)}
+
+    def decision_view(self, owner, actor, *, fact_ids=(), resource_keys=(), roll_ids=(), condition_ids=(), authorized=False):
+        """Minimal in-character projection, not an authorization or semantic oracle.
+        Caller establishes recipient, actor and relevant IDs. Absent and hidden
+        records are omitted indistinguishably. Never call with untrusted scope.
+        """
+        require(authorized is True and isinstance(owner,str) and owner in self._owners
+                and isinstance(actor,str) and actor in self._state['actors']
+                and self._state['actors'][actor]['owner']==owner, 'destinatario non valido')
+        def selection(ids):
+            require(type(ids) in (tuple,list) and len(ids)<=32 and all(word(k) for k in ids), 'selezione non valida')
+            require(len(set(ids))==len(ids), 'selezione non valida')
+            return sorted(ids)
+        fact_ids,resource_keys,roll_ids,condition_ids = map(selection,(fact_ids,resource_keys,roll_ids,condition_ids))
+        s=self._state
+        def allowed(row):return '*' in row['audience'] or owner in row['audience']
+        known=set(s['knowledge'].get(actor,[]))
+        resources=s['actors'][actor]['resources']
+        v={'actor':actor,'resources':{k:resources[k] for k in resource_keys if k in resources},
+           'facts':{k:s['facts'][k]['text'] for k in fact_ids if k in known and k in s['facts'] and allowed(s['facts'][k])},
+           'rolls':{k:{f:s['rolls'][k][f] for f in ('sides','results','source')} for k in roll_ids if k in s['rolls'] and s['rolls'][k]['actor']==actor and allowed(s['rolls'][k])},
+           'conditions':{k:s['conditions'][k]['label'] for k in condition_ids if k in s['conditions'] and s['conditions'][k]['actor']==actor and s['conditions'][k]['active'] and allowed(s['conditions'][k])},
+           'your_turn':None if s['turn'] is None else s['turn']==actor}
+        return copy.deepcopy({**v,'visible_revision':digest(v)})
 
     def snapshot(self):
         data = copy.deepcopy({'schema': 2, 'initial': self._initial, 'events': self._events})

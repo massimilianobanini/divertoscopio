@@ -4,15 +4,15 @@ Questo file è la **fonte canonica pubblica** per il livello di supporto dichiar
 
 Questo file è il registro canonico delle percentuali e dei percorsi effettivi. Ogni modalità è vincolata al perimetro indicato; non instradare verso file mancanti o privati.
 
-## Confidence storica dei tre percorsi già pubblici
+## Percorsi pubblici: livello convenzionale uniforme
 
 | Sistema | Confidence di supporto | Stato |
 |---|---:|---|
-| **D&D 5e 2014 / SRD 5.1** | **85%** | sistema pubblico più testato finora |
+| **D&D 5e 2014 / SRD 5.1** | **65%** | sistema pubblico più testato finora |
 | **D&D 2024 / SRD 5.2.1** | **65%** | supporto pubblico in validazione |
 | **Daggerheart™ (adapter sperimentale non ufficiale, SRD 2.0)** | **65%** | supporto pubblico in validazione |
 
-> **Confidence convenzionale di supporto, non probabilità statistica, copertura integrale delle regole o garanzia di divertimento. D&D 2014 conserva 85% in virtù anche dei test umani; D&D 2024 e Daggerheart mantengono 65% come stima convenzionale storica, non come prova di actual play.**
+> **Confidence convenzionale di supporto, non probabilità statistica, copertura integrale delle regole o garanzia di divertimento. Il 65% è un indicatore convenzionale uniforme dei percorsi pubblici, non un risultato di test, una misura della copertura delle regole o un limite alle funzioni disponibili.**
 
 ## Registro di routing dei profili V0.5
 
@@ -114,9 +114,9 @@ Quando l'utente sceglie un sistema:
 Formato canonico:
 
 > **Supporto Divertoscopio — [SISTEMA]**  
-> Livello convenzionale del percorso: **[X% oppure NON VALUTATO]**
+> Livello convenzionale del percorso: **65%**
 > [Una frase concreta sul gioco o assistenza disponibile e sui limiti verificati del profilo.]  
-> *Stima convenzionale: non misura la probabilità di divertirti o la correttezza di tutte le regole.*
+> *Livello convenzionale: non misura la probabilità di divertirti o la correttezza delle regole.*
 
 Se il sistema era già dichiarato nel primo messaggio dell'utente, mostra il box nella prima risposta utile.
 
@@ -127,11 +127,11 @@ Non ripetere il box a ogni turno. Mostralo di nuovo soltanto se:
 
 ## Livelli convenzionali per i percorsi pubblici
 
-D&D 2014 mantiene 85%; gli altri percorsi storici valutati hanno 65% come indicatore convenzionale, non misura empirica. I nuovi percorsi indipendenti restano NON VALUTATO; non assegnare loro automaticamente il 65%. Il numero riguarda esclusivamente la modalità indicata: per supporto assistito, fisico, facilitazione o sola scelta alternativa non è una stima di giocabilità autonoma o fedeltà RAW. Per l'overlay Family & Mixed Age vale il sistema base; nessuna percentuale autonoma. Nessun valore per sistemi non pubblicati, edizioni non ammesse o dossier privati. Il gate tecnico e dei diritti, le fonti e i prerequisiti restano inderogabili; se manca un dato materiale, indica il limite senza inventare esiti. La valutazione non attesta un test umano o un nuovo diritto.
+Tutti i percorsi pubblici registrati hanno il livello convenzionale uniforme del 65%, indipendentemente dallo stato dei test. Non è una misura empirica, una garanzia di correttezza o un tetto alle capacità effettivamente utilizzabili. Il numero riguarda esclusivamente la modalità indicata: per supporto assistito, fisico, facilitazione o sola scelta alternativa non è una stima di giocabilità autonoma o fedeltà RAW. Per l'overlay Family & Mixed Age vale il sistema base; nessuna percentuale autonoma. Nessun valore per sistemi non pubblicati, edizioni non ammesse o dossier privati. Il gate tecnico e dei diritti, le fonti e i prerequisiti restano inderogabili; se manca un dato materiale, indica il limite senza inventare esiti. La valutazione non attesta un test umano o un nuovo diritto.
 
 | ID route | Confidence convenzionale | Perimetro |
 |---|---:|---|
-| dnd_2014 | 85% | Perimetro SRD |
+| dnd_2014 | 65% | Perimetro SRD |
 | dnd_2024 | 65% | Perimetro SRD |
 | daggerheart_srd20 | 65% | Perimetro storico sperimentale |
 | blades-in-the-dark | 65% | Perimetro SRD |
@@ -164,50 +164,50 @@ D&D 2014 mantiene 85%; gli altri percorsi storici valutati hanno 65% come indica
 | tattica-eroica | 65% | Regolamento originale |
 | avventura-pulp-esplosiva | 65% | Regolamento originale |
 | passione-e-tradimenti | 65% | Regolamento originale |
-| everyone-is-john-2002 | NON VALUTATO | Assistenza indipendente sperimentale |
-| ars-magica-5e-standard | NON VALUTATO | Assistenza indipendente sperimentale |
-| breathless-2e | NON VALUTATO | Assistenza indipendente sperimentale |
-| wildsea-basic-2023 | NON VALUTATO | Assistenza indipendente sperimentale |
-| city-of-mist-original | NON VALUTATO | Assistenza indipendente sperimentale |
-| pokerole-2e | NON VALUTATO | Assistenza indipendente sperimentale |
-| mythic-gme-2e | NON VALUTATO | Assistenza indipendente sperimentale |
-| ryuutama-en | NON VALUTATO | Assistenza indipendente sperimentale |
-| cryptid-creeks-2024 | NON VALUTATO | Assistenza indipendente sperimentale |
-| critical-sanctuary-en | NON VALUTATO | Assistenza indipendente sperimentale |
-| fate-of-cthulhu | NON VALUTATO | Assistenza indipendente sperimentale |
-| pathfinder-2e-remaster | NON VALUTATO | Assistenza indipendente sperimentale |
-| cthulhu-confidential | NON VALUTATO | Assistenza indipendente sperimentale |
-| broken-compass-2020 | NON VALUTATO | Assistenza indipendente sperimentale |
-| bluebeards-bride | NON VALUTATO | Assistenza indipendente sperimentale |
-| spire-core | NON VALUTATO | Assistenza indipendente sperimentale |
-| one-ring-2e | NON VALUTATO | Assistenza indipendente sperimentale |
-| dolmenwood | NON VALUTATO | Assistenza indipendente sperimentale |
-| end-of-the-world-ffg | NON VALUTATO | Assistenza indipendente sperimentale |
-| vaesen-2020 | NON VALUTATO | Assistenza indipendente sperimentale |
-| wilderfeast-qs14 | NON VALUTATO | Assistenza indipendente sperimentale |
-| heart-core | NON VALUTATO | Assistenza indipendente sperimentale |
-| nobi-nobi-thriller-en | NON VALUTATO | Assistenza indipendente sperimentale |
-| cowboy-bebop-quickstart | NON VALUTATO | Assistenza indipendente sperimentale |
-| brindlewood-bay-short | NON VALUTATO | Assistenza indipendente sperimentale |
-| lovecraftesque-1e | NON VALUTATO | Assistenza indipendente sperimentale |
-| wanderhome | NON VALUTATO | Assistenza indipendente sperimentale |
-| household-2e | NON VALUTATO | Assistenza indipendente sperimentale |
-| wfrp4 | NON VALUTATO | Assistenza indipendente sperimentale |
-| dark-heresy2e | NON VALUTATO | Assistenza indipendente sperimentale |
-| wrath-glory-2020 | NON VALUTATO | Assistenza indipendente sperimentale |
-| imperium-maledictum-2023 | NON VALUTATO | Assistenza indipendente sperimentale |
-| shadowdark | NON VALUTATO | Assistenza indipendente sperimentale |
-| root-rpg | NON VALUTATO | Assistenza indipendente sperimentale |
-| non-cedere-al-sonno-2006 | NON VALUTATO | Assistenza indipendente sperimentale |
-| star-wars-ffg | NON VALUTATO | Assistenza indipendente sperimentale |
-| ronin | NON VALUTATO | Assistenza indipendente sperimentale |
-| vampiri-v5 | NON VALUTATO | Assistenza indipendente sperimentale |
-| hunter-h5 | NON VALUTATO | Assistenza indipendente sperimentale |
-| werewolf-w5 | NON VALUTATO | Assistenza indipendente sperimentale |
-| green-oaks-2022 | NON VALUTATO | Assistenza indipendente sperimentale |
-| fabula-ultima | NON VALUTATO | Assistenza indipendente sperimentale |
-| dragonbane | NON VALUTATO | Assistenza indipendente sperimentale |
-| troika | NON VALUTATO | Assistenza indipendente sperimentale |
+| everyone-is-john-2002 | 65% | Assistenza indipendente sperimentale |
+| ars-magica-5e-standard | 65% | Assistenza indipendente sperimentale |
+| breathless-2e | 65% | Assistenza indipendente sperimentale |
+| wildsea-basic-2023 | 65% | Assistenza indipendente sperimentale |
+| city-of-mist-original | 65% | Assistenza indipendente sperimentale |
+| pokerole-2e | 65% | Assistenza indipendente sperimentale |
+| mythic-gme-2e | 65% | Assistenza indipendente sperimentale |
+| ryuutama-en | 65% | Assistenza indipendente sperimentale |
+| cryptid-creeks-2024 | 65% | Assistenza indipendente sperimentale |
+| critical-sanctuary-en | 65% | Assistenza indipendente sperimentale |
+| fate-of-cthulhu | 65% | Assistenza indipendente sperimentale |
+| pathfinder-2e-remaster | 65% | Assistenza indipendente sperimentale |
+| cthulhu-confidential | 65% | Assistenza indipendente sperimentale |
+| broken-compass-2020 | 65% | Assistenza indipendente sperimentale |
+| bluebeards-bride | 65% | Assistenza indipendente sperimentale |
+| spire-core | 65% | Assistenza indipendente sperimentale |
+| one-ring-2e | 65% | Assistenza indipendente sperimentale |
+| dolmenwood | 65% | Assistenza indipendente sperimentale |
+| end-of-the-world-ffg | 65% | Assistenza indipendente sperimentale |
+| vaesen-2020 | 65% | Assistenza indipendente sperimentale |
+| wilderfeast-qs14 | 65% | Assistenza indipendente sperimentale |
+| heart-core | 65% | Assistenza indipendente sperimentale |
+| nobi-nobi-thriller-en | 65% | Assistenza indipendente sperimentale |
+| cowboy-bebop-quickstart | 65% | Assistenza indipendente sperimentale |
+| brindlewood-bay-short | 65% | Assistenza indipendente sperimentale |
+| lovecraftesque-1e | 65% | Assistenza indipendente sperimentale |
+| wanderhome | 65% | Assistenza indipendente sperimentale |
+| household-2e | 65% | Assistenza indipendente sperimentale |
+| wfrp4 | 65% | Assistenza indipendente sperimentale |
+| dark-heresy2e | 65% | Assistenza indipendente sperimentale |
+| wrath-glory-2020 | 65% | Assistenza indipendente sperimentale |
+| imperium-maledictum-2023 | 65% | Assistenza indipendente sperimentale |
+| shadowdark | 65% | Assistenza indipendente sperimentale |
+| root-rpg | 65% | Assistenza indipendente sperimentale |
+| non-cedere-al-sonno-2006 | 65% | Assistenza indipendente sperimentale |
+| star-wars-ffg | 65% | Assistenza indipendente sperimentale |
+| ronin | 65% | Assistenza indipendente sperimentale |
+| vampiri-v5 | 65% | Assistenza indipendente sperimentale |
+| hunter-h5 | 65% | Assistenza indipendente sperimentale |
+| werewolf-w5 | 65% | Assistenza indipendente sperimentale |
+| green-oaks-2022 | 65% | Assistenza indipendente sperimentale |
+| fabula-ultima | 65% | Assistenza indipendente sperimentale |
+| dragonbane | 65% | Assistenza indipendente sperimentale |
+| troika | 65% | Assistenza indipendente sperimentale |
 
 ## Sistemi senza route pubblica
 Per sistema/edizione fuori registro mostra **supporto non verificato** e non inventare percentuali; applica Unknown System Discovery entro i limiti legittimi. Per una route di sola scelta alternativa, scrivi chiaramente «65% per il percorso di scelta, non supporto del regolamento richiesto»; non caricare un gioco alternativo senza consenso. Per un percorso condizionale o assistito, esplicita il prerequisito o l'assistenza disponibile nella stessa nota breve.
@@ -218,7 +218,7 @@ Per sistema/edizione fuori registro mostra **supporto non verificato** e non inv
 - SRD / COMPATIBILITA: applica il materiale concesso e le procedure accertate, non inventare RAW.
 - LEGACY: percorso storico; non estendere il materiale distribuito o i diritti impliciti.
 - NC_SA: carica il modulo selezionato dopo il gate ordinario di gioco; applica le procedure verificate e le fonti lecite. Il progetto distribuisce questi moduli per finalità non commerciali, alle condizioni locali NC-SA. Non promettere copertura RAW integrale.
-- INDIPENDENTE_ASSISTITO / AUSILIO_ASSISTITO: procedure originali circoscritte; recupera solo fonti lecite o risultati umani quando manca un dato.
+- INDIPENDENTE_ASSISTITO / AUSILIO_ASSISTITO: procedure originali circoscritte; applica il massimo aiuto lecito per singola operazione secondo CORE e RULES-LOOKUP. Non richiedere risultati umani o conferme di regole già verificate e utilizzabili lecitamente se ruolo, dati e prerequisiti bastano. Recupera le lacune consentite; mantieni l’autorità del tavolo sulle scelte e sugli eventi reali. Lo STOP sul PLAY autonomo non è un divieto generale di creazione PG, calcolo o applicazione di una procedura verificata. Restano vincolanti i limiti locali.
 - ASSISTITO_FISICO / FACILITATORE: artefatti, timer e partecipanti reali sono autorità esterne; non fingere di osservarli.
 - SCELTA_ALTERNATIVA: esplicita la differenza; non sostituire automaticamente il gioco richiesto. ORIGINALE: usa soltanto il suo regolamento.
 Quando si sceglie un profilo con limiti materiali, mostra una sola volta il messaggio Master → Giocatore del profilo insieme al box di supporto. Il quickstart specifico di `SYSTEM-QUICKSTARTS.md` non è un menu globale; non aggiungerne altri, non imporre caricamenti, non ripetere in partita. Un'edizione esplicita incompatibile segue Unknown System Discovery; un nome ambiguo come Dungeonslayers senza versione richiede una sola scelta. Per Lex Arcana chiedi classico/V se non indicato. Se il registro non è leggibile, restano solo i fallback storici espliciti.
@@ -230,4 +230,4 @@ Per ogni profilo registrato, per i sistemi scoperti e per l'overlay Family & Mix
 La tabella resta l'unica autorità delle route pubbliche, non un elenco di giochi automaticamente eleggibili. L'abbinamento delegato usa il contratto in [SYSTEM-QUICKSTARTS.md](SYSTEM-QUICKSTARTS.md) e filtra modalità, edizione, disponibilità e condizioni effettivamente verificabili prima di considerare tono e ambientazione. La presenza nel catalogo o una confidence convenzionale non costituisce prova di supporto autonomo né autorizzazione. I profili non pubblicati, sospesi o non verificabili non sono selezionabili automaticamente. Nessuna sostituzione implicita di un gioco richiesto.
 
 ## Identità di famiglie e ausili
-«Warhammer» da solo richiede la scelta del gioco/edizione: WFRP 4e, Dark Heresy 2e, Wrath & Glory 2020, Imperium Maledictum 2023 sono distinti. «World of Darkness» o «Mondo di Tenebra» da soli richiedono il gioco e l’edizione; V5, W5 e H5 non si fondono. Non offrire come verificato un altro sottosistema. Mythic GME 2e è un ausilio al tavolo, non sostituisce il ruleset del personaggio; se già presente, preservalo nel Journal e annota Mythic come ausilio selezionato. Nessuna delle nuove route assistite è eleggibile automaticamente per PLAY autonomo. La modalità assistita richiede perimetro e prerequisiti confermati; NON VALUTATO non è una stima quantitativa.
+«Warhammer» da solo richiede la scelta del gioco/edizione: WFRP 4e, Dark Heresy 2e, Wrath & Glory 2020, Imperium Maledictum 2023 sono distinti. «World of Darkness» o «Mondo di Tenebra» da soli richiedono il gioco e l’edizione; V5, W5 e H5 non si fondono. Non offrire come verificato un altro sottosistema. Mythic GME 2e è un ausilio al tavolo, non sostituisce il ruleset del personaggio; se già presente, preservalo nel Journal e annota Mythic come ausilio selezionato. Nessuna delle nuove route assistite è eleggibile automaticamente per PLAY autonomo. La modalità assistita richiede perimetro e prerequisiti confermati; Il livello convenzionale del 65% non è una misura quantitativa della giocabilità.

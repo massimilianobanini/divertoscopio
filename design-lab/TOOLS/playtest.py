@@ -97,8 +97,14 @@ def choices(spec):
         result.extend((action,dict(zip(keys,v))) for v in vectors)
     return result,sampled
 
-def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempts=10000):
+def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempts=10000, identity_field=None, identities=None):
     spec=r.get_spec(project); require_predicates(spec,invariants); require_predicates(spec,terminal)
+    investigation = identity_field is not None or identities is not None
+    if investigation:
+        r.need(type(identity_field) is str and identity_field in spec["fields"] and bool(terminal), "Campo conclusione e condizioni terminali richiesti")
+        field=spec["fields"][identity_field]
+        r.need(type(identities) is list and 1<=len(identities)<=128 and all(type(i) is int and field["min"]<=i<=field["max"] for i in identities) and len(set(identities))==len(identities), "Identità candidate non valide")
+    identity_witnesses={}; invalid_identity=False
     r.need(type(depth) is int and 0<=depth<=32,'Profondità fuori limite')
     r.need(type(max_states) is int and 1<=max_states<=2048,'Numero stati fuori limite')
     r.need(type(max_attempts) is int and 1<=max_attempts<=MAX_ATTEMPTS,'Numero tentativi fuori limite')
@@ -124,7 +130,16 @@ def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempt
         try: end=any([predicate(spec,state,p['expr']) for p in terminal])
         except r.Invalid:
             record('invalid-terminal','terminal',state,path); limits.add('invalid-terminal'); continue
-        if end: counts['terminal-states']+=1; continue
+        if end:
+            counts['terminal-states']+=1
+            if investigation:
+                value=state[identity_field]
+                if value not in identities:
+                    invalid_identity=True
+                    record('invalid-identity','terminal identity outside declared candidates',state,path)
+                elif value not in identity_witnesses:
+                    identity_witnesses[value]=path
+            continue
         available=0; fully_inspected=True
         for action,args in inputs:
             if attempts>=max_attempts: limits.add('attempt-budget'); fully_inspected=False; break
@@ -166,7 +181,13 @@ def audit(project, *, invariants, terminal, depth=6, max_states=512, max_attempt
                 limits.add('cycle-witness-budget')
             elif v not in color:
                 color[v]=1; active[v]=len(stack); moves.append(move); stack.append((v,iter(edges[v])))
-    return {'format':'DL-AUDIT-1','project_id':project['project_id'],'rules_version':project['rules_version'],'spec_sha256':r.fingerprint(spec),'method':'reachable-state search, deterministic inputs','scope':{'depth':depth,'max_states':max_states,'max_attempts':max_attempts,'terminal':terminal,'invariants':invariants},'sampled_actions':sampled,'complete_within_formal_model':not limits,'limitations':sorted(limits),'states_seen':len(seen),'states_inspected':inspected,'attempts':attempts,'work_units':work,'outcomes':dict(counts),'findings':list(findings.values()),'caveat':'Only the formal model; no claim about fun, narrative options, global balance or infinite resources.'}
+    report = {'format':'DL-AUDIT-1','project_id':project['project_id'],'rules_version':project['rules_version'],'spec_sha256':r.fingerprint(spec),'method':'reachable-state search, deterministic inputs','scope':{'depth':depth,'max_states':max_states,'max_attempts':max_attempts,'terminal':terminal,'invariants':invariants},'sampled_actions':sampled,'complete_within_formal_model':not limits,'limitations':sorted(limits),'states_seen':len(seen),'states_inspected':inspected,'attempts':attempts,'work_units':work,'outcomes':dict(counts),'findings':list(findings.values()),'caveat':'Only the formal model; no claim about fun, narrative options, global balance or infinite resources.'}
+    if investigation:
+        found_ids=sorted(identity_witnesses)
+        complete=not limits and not invalid_identity and not any(k[0] in ('rule-error','invalid-check','invalid-terminal','invariant-violation') for k in findings)
+        status=('incomplete' if not complete else 'none' if not found_ids else 'unique' if len(found_ids)==1 else 'ambiguous')
+        report['investigation']={'identity_field':identity_field,'declared_identities':identities,'observed_identities':found_ids,'status':status,'complete_within_formal_model':complete,'witnesses':[{'identity':i,'path':identity_witnesses[i]} for i in found_ids[:3]],'scope':'Declared candidate identities in the approved formal model only; not a natural-language clue solver.'}
+    return report
 
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('project'); p.add_argument('request'); p.add_argument('--compare-with'); p.add_argument('--output'); a=p.parse_args()
@@ -177,6 +198,9 @@ def main():
             r.shape(request,{'format','kind','cases'}); out=compare(project,io.read(a.compare_with),request['cases']) if a.compare_with else regress(project,request['cases'])
         elif cmd=='audit':
             r.shape(request,{'format','kind','invariants','terminal','depth','max_states','max_attempts'}); r.need(a.compare_with is None,'Confronto disponibile solo per casi di regressione'); out=audit(project,**{k:v for k,v in request.items() if k not in ('format','kind')})
+        elif cmd=='investigation':
+            r.need(type(request.get('identity_field')) is str and type(request.get('identities')) is list,'Identità e campo richiesti')
+            r.shape(request,{'format','kind','invariants','terminal','depth','max_states','max_attempts','identity_field','identities'}); r.need(a.compare_with is None,'Confronto disponibile solo per casi di regressione'); out=audit(project,**{k:v for k,v in request.items() if k not in ('format','kind')})
         else: raise r.Invalid('Tipo di test non supportato')
         raw=io.canonical(out)
         if a.output: io.write_new(a.output,raw)

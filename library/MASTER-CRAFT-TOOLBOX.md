@@ -354,3 +354,9 @@ Un cartografo usa tappi di feltro per proteggersi da un compagno prolisso, annue
 
 ### Richiamo e conseguenze
 Il tratto può ricorrere o rimanere semplice colore. Una rivelazione può trasformare un malinteso in un'opportunità, un errore o un intervento competente: non impone un esito, non aggira regole, non obbliga il gruppo a seguire la soluzione e non deve avvenire se fuori tono. Riusa fatti, conoscenze e thread esistenti solo se materiali; conserva l'impedimento e il suo cambiamento anche dopo una ripresa, se lo stato è disponibile. In FAST LIVE offri al massimo lo spunto pertinente entro il budget già stabilito, senza caricamento preventivo.
+
+### Intimità presunta e giustificazione paradossale
+Due PNG possono avere valutazioni opposte della vicinanza del loro rapporto. Un nuovo collaboratore considera un archivista suo confidente; l'archivista usa una spiegazione solenne per evitare una conversazione, e la replica letterale ne mette in luce l'incongruenza. Esempio: «Siamo ormai oltre le presentazioni formali». «Ma non conosco nemmeno il tuo nome». «Appunto: nessuna formalità». Il contrasto nasce dalle motivazioni e dal ritmo del dialogo, non dalla specie o dalla classe. Non dedurre affetto o consenso del PG e non ripetere la battuta a ogni incontro.
+
+### Contrasto e inversione contestuali
+Un pericolo epico può convivere con un problema quotidiano, una figura intimidatoria con un'abitudine innocua, un oggetto ordinario con un'importanza inattesa: stabilisci perché e conserva la credibilità della minaccia. Una prima impressione può essere smentita da un comportamento osservabile, non da una verità inventata retroattivamente. Usa il richiamo già previsto solo quando il precedente è stabilito e il tono lo permette. Una scena seria resta seria se il tavolo lo desidera; nessuna quota comica, nessuna soluzione garantita.

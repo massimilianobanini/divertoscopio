@@ -14,15 +14,8 @@ def _require(ok, message):
 def _id(value):
     return isinstance(value, str) and 0 < len(value) <= 128 and bool(value.strip())
 
-def draw(state, event_id, count, *, authorized=False, consent=False):
-    """Return a new adapter-owned state; caller atomically persists it before display.
-
-    Each physical item has a unique opaque ID, even if its face/color repeats.
-    Pass the current committed state on retry; never retry from stale state.
-    No publication of private pool/order, and no caller-supplied RNG outcomes.
-    """
-    _require(authorized is True and consent is True, "authorization/consent required")
-    _require(_id(event_id) and type(count) is int and 1 <= count <= MAX_POOL, "invalid request")
+def validate_state(state):
+    """Validate the finite pool and all receipts without invoking RNG."""
     _require(isinstance(state, dict) and set(state) == {"pool", "events"}, "invalid state")
     pool, events = state["pool"], state["events"]
     _require(isinstance(pool, list) and len(pool) <= MAX_POOL and all(_id(i) for i in pool), "invalid pool")
@@ -36,6 +29,18 @@ def draw(state, event_id, count, *, authorized=False, consent=False):
         n, selected = record["count"], record["selected"]
         _require(record["id"] == key and type(n) is int and 1 <= n <= MAX_POOL and record["source"] == "OS_RANDOM", "invalid recorded draw")
         _require(isinstance(selected, list) and len(selected) == n and all(_id(i) for i in selected) and len(set(selected)) == n, "invalid recorded draw")
+    return pool, events
+
+def draw(state, event_id, count, *, authorized=False, consent=False):
+    """Return a new adapter-owned state; caller atomically persists it before display.
+
+    Each physical item has a unique opaque ID, even if its face/color repeats.
+    Pass the current committed state on retry; never retry from stale state.
+    No publication of private pool/order, and no caller-supplied RNG outcomes.
+    """
+    _require(authorized is True and consent is True, "authorization/consent required")
+    _require(_id(event_id) and type(count) is int and 1 <= count <= MAX_POOL, "invalid request")
+    pool, events = validate_state(state)
     if event_id in events:
         record = events[event_id]
         _require(record["count"] == count, "conflicting retry")
